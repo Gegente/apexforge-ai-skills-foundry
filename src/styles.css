@@ -1667,11 +1667,13 @@ body.page-ready .fade-up-init {
 /* Architectural Visual Showcase Cover inside Every Card */
 .card-cover {
   position: relative;
-  height: 98px;
-  padding: 16px 18px;
+  min-height: 112px;
+  height: auto;
+  padding: 15px 17px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: 12px;
   overflow: hidden;
   border-bottom: 1px solid var(--border-subtle);
   background:
@@ -1794,14 +1796,15 @@ body.page-ready .fade-up-init {
 .access-pill {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 4px 9px;
+  gap: 4px;
+  padding: 3.5px 8px;
   border-radius: 999px;
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: 0.62rem;
   font-weight: 800;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .access-pill.free {
