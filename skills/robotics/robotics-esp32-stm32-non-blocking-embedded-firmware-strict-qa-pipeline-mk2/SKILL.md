@@ -1,7 +1,7 @@
 ---
 name: robotics-esp32-stm32-non-blocking-embedded-firmware-strict-qa-pipeline-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về ESP32 / STM32 Non-Blocking Embedded Firmware (Hardware & Robotics) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/esp32-fw, /pid-tune, /ros2-node, /bom-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3136
+id: SKL-3516
 domain: Hardware & Robotics
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # ESP32 / STM32 NON-BLOCKING EMBEDDED FIRMWARE — STRICT QA PIPELINE MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3136 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3516 | PRO TIER)**
 > Lĩnh vực: **Hardware & Robotics** | Stack thực thi: `PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

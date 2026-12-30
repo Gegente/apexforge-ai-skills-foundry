@@ -1,7 +1,7 @@
 ---
 name: roblox_dev-npc-ai-pathfinding-boss-phases-state-machine-strict-qa-pipeline
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về NPC AI Pathfinding, Boss Phases & State Machine (Roblox Luau Systems) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/luau-combat, /profile-store, /ui-tween, /anti-exploit), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0938
+id: SKL-1098
 domain: Roblox Luau Systems
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # NPC AI PATHFINDING, BOSS PHASES & STATE MACHINE — STRICT QA PIPELINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0938 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1098 | PRO TIER)**
 > Lĩnh vực: **Roblox Luau Systems** | Stack thực thi: `Roblox Studio + Luau Strict + Rojo + Wally + ProfileService`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

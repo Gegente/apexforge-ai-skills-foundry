@@ -1,7 +1,7 @@
 ---
 name: animation-kinetic-svg-typography-path-morphing-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Kinetic SVG Typography & Path Morphing (Animation & Motion) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/choreo-entrance, /gsap-scroll, /shader-pass, /render-manim), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0393
+id: SKL-0433
 domain: Animation & Motion
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # KINETIC SVG TYPOGRAPHY & PATH MORPHING — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0393 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0433 | ELITE TIER)**
 > Lĩnh vực: **Animation & Motion** | Stack thực thi: `GSAP 3.12 + ScrollTrigger + Three.js GLSL + Python Manim + After Effects JSX`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

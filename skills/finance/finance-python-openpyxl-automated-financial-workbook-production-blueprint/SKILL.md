@@ -1,7 +1,7 @@
 ---
 name: finance-python-openpyxl-automated-financial-workbook-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Python openpyxl Automated Financial Workbook (Excel & Finance Ops) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/excel-engine, /dcf-model, /kpi-board, /quant-backtest), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2752
+id: SKL-3132
 domain: Excel & Finance Ops
 tier: APEX
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # PYTHON OPENPYXL AUTOMATED FINANCIAL WORKBOOK — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2752 | APEX TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3132 | APEX TIER)**
 > Lĩnh vực: **Excel & Finance Ops** | Stack thực thi: `Excel 365 XLOOKUP/VBA + Python openpyxl + NumPy`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

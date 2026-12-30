@@ -1,7 +1,7 @@
 ---
 name: image-photorealistic-commercial-product-photography-interactive-pack
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Photorealistic Commercial Product Photography (AI Image & Branding) theo chuẩn Interactive Pack. Tích hợp 4 siêu lệnh (/concept-sheet, /thumb-ctr, /studio-shot, /brand-pack), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1941
+id: SKL-2251
 domain: AI Image & Branding
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # PHOTOREALISTIC COMMERCIAL PRODUCT PHOTOGRAPHY — INTERACTIVE PACK
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1941 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2251 | ELITE TIER)**
 > Lĩnh vực: **AI Image & Branding** | Stack thực thi: `Nano Banana / Imagen 4 / Flux Pro / Midjourney`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

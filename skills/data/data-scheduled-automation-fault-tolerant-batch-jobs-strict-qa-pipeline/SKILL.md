@@ -1,7 +1,7 @@
 ---
 name: data-scheduled-automation-fault-tolerant-batch-jobs-strict-qa-pipeline
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Scheduled Automation & Fault-Tolerant Batch Jobs (Python & Data Ops) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/etl-fast, /auto-report, /sql-optimize, /extract-clean), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2145
+id: SKL-2485
 domain: Python & Data Ops
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # SCHEDULED AUTOMATION & FAULT-TOLERANT BATCH JOBS — STRICT QA PIPELINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2145 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2485 | ELITE TIER)**
 > Lĩnh vực: **Python & Data Ops** | Stack thực thi: `Python 3.12 + Polars + DuckDB + Pydantic + SQL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

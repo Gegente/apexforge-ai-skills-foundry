@@ -1,6 +1,6 @@
 # APEXFORGE V6 — ARCHITECTURE STUDIO MEGA-PROMPTS (40 Prompts)
 
-# [PRM-1781] [Architect] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2171] [Architect] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -54,7 +54,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1782] [Architect] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2172] [Architect] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -108,7 +108,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1783] [Architect] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2173] [Architect] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -162,7 +162,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1784] [Architect] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2174] [Architect] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -216,7 +216,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1785] [Architect] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2175] [Architect] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -270,7 +270,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1786] [Generator] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2176] [Generator] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -324,7 +324,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1787] [Generator] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2177] [Generator] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -378,7 +378,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1788] [Generator] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2178] [Generator] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -432,7 +432,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1789] [Generator] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2179] [Generator] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -486,7 +486,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1790] [Generator] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2180] [Generator] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -540,7 +540,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1791] [Director] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2181] [Director] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -594,7 +594,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1792] [Director] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2182] [Director] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -648,7 +648,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1793] [Director] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2183] [Director] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -702,7 +702,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1794] [Director] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2184] [Director] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -756,7 +756,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1795] [Director] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2185] [Director] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -810,7 +810,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1796] [Auditor] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2186] [Auditor] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -864,7 +864,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1797] [Auditor] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2187] [Auditor] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -918,7 +918,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1798] [Auditor] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2188] [Auditor] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -972,7 +972,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1799] [Auditor] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2189] [Auditor] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1026,7 +1026,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1800] [Auditor] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2190] [Auditor] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1080,7 +1080,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1801] [Automator] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2191] [Automator] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1134,7 +1134,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1802] [Automator] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2192] [Automator] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1188,7 +1188,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1803] [Automator] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2193] [Automator] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1242,7 +1242,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1804] [Automator] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2194] [Automator] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1296,7 +1296,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1805] [Automator] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2195] [Automator] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1350,7 +1350,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1806] [Optimizer] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2196] [Optimizer] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1404,7 +1404,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1807] [Optimizer] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2197] [Optimizer] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1458,7 +1458,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1808] [Optimizer] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2198] [Optimizer] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1512,7 +1512,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1809] [Optimizer] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2199] [Optimizer] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1566,7 +1566,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1810] [Optimizer] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2200] [Optimizer] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1620,7 +1620,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1811] [Mentor] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2201] [Mentor] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1674,7 +1674,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1812] [Mentor] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2202] [Mentor] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1728,7 +1728,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1813] [Mentor] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2203] [Mentor] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1782,7 +1782,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1814] [Mentor] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2204] [Mentor] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1836,7 +1836,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1815] [Mentor] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2205] [Mentor] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1890,7 +1890,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1816] [Architect] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2206] [Architect] Photorealistic ArchViz Exterior & Golden Hour — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1944,7 +1944,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1817] [Architect] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2207] [Architect] Luxury Interior Space Planning & Ergonomics — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1998,7 +1998,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1818] [Architect] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2208] [Architect] 3-Layer Architectural Lighting & Kelvin Harmony — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2052,7 +2052,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1819] [Architect] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2209] [Architect] BIM / SketchUp / Blender ArchViz Workflow — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2106,7 +2106,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1820] [Architect] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2210] [Architect] Material Moodboard, Acoustic & Biophilic Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Architecture & Interior
 - **Toolchain**: Blender Cycles / D5 Render / SketchUp / Revit
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint

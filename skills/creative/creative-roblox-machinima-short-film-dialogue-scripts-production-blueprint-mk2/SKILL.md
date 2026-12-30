@@ -1,7 +1,7 @@
 ---
 name: creative-roblox-machinima-short-film-dialogue-scripts-production-blueprint-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Roblox Machinima & Short Film Dialogue Scripts (Screenwriting & Worlds) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/write-script, /world-bible, /dialogue-punch, /plot-twist), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3214
+id: SKL-3594
 domain: Screenwriting & Worlds
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # ROBLOX MACHINIMA & SHORT FILM DIALOGUE SCRIPTS — PRODUCTION BLUEPRINT MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3214 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3594 | PRO TIER)**
 > Lĩnh vực: **Screenwriting & Worlds** | Stack thực thi: `3-Act Beats + Fountain Format + Character Voice`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

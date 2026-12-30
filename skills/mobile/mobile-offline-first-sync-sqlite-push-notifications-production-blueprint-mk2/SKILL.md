@@ -1,7 +1,7 @@
 ---
 name: mobile-offline-first-sync-sqlite-push-notifications-production-blueprint-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Offline-First Sync, SQLite & Push Notifications (Mobile Engineering) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/flutter-120, /native-ux, /offline-sync, /store-release), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2659
+id: SKL-3039
 domain: Mobile Engineering
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # OFFLINE-FIRST SYNC, SQLITE & PUSH NOTIFICATIONS — PRODUCTION BLUEPRINT MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2659 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3039 | ELITE TIER)**
 > Lĩnh vực: **Mobile Engineering** | Stack thực thi: `Flutter 3 + React Native Reanimated + SwiftUI + Compose`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

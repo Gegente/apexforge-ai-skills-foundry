@@ -1,7 +1,7 @@
 ---
 name: roblox-impact-frames-hitstop-perlin-camera-shake-strict-qa-pipeline
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Impact Frames, Hitstop & Perlin Camera Shake (Roblox Video & VFX) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/director-cut, /impact-frame, /vfx-burst, /blender-gfx), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0704
+id: SKL-0824
 domain: Roblox Video & VFX
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # IMPACT FRAMES, HITSTOP & PERLIN CAMERA SHAKE — STRICT QA PIPELINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0704 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0824 | PRO TIER)**
 > Lĩnh vực: **Roblox Video & VFX** | Stack thực thi: `Roblox Studio + Luau Strict + Moon Animator 2 + Future Lighting + Blender 4.2 Cycles`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

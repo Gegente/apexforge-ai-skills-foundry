@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>APEXFORGE V6 — 3,220+ AI Skills, 2,010+ Studio Mega-Prompts &amp; Auto-Install Foundry</title>
-  <meta name="description" content="APEXFORGE V6 — Siêu kho 3,220+ AI Skills thực chiến tách rời chuẩn SKILL.md, 2,010+ Studio Mega-Prompts chuẩn sản xuất và 48+ Bộ Cài 1-Click cho PowerPoint, Animation, AI Video, Roblox Video &amp; VFX cùng 20 lĩnh vực chuyên sâu." />
+  <title>APEXFORGE V7 — 3,600+ AI Skills, 2,400+ Studio Mega-Prompts &amp; PRO VIP Foundry</title>
+  <meta name="description" content="APEXFORGE V7 — Siêu kho 3,600+ AI Skills tách rời chuẩn SKILL.md, 2,400+ Studio Mega-Prompts chống lỗi, phiên bản PRO VIP độc quyền, tài khoản đánh giá &amp; góp ý và bộ cài tự động 1-Click cho Antigravity, Gemini, Claude &amp; Cursor." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230A0A0E'/%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='none' stroke='%23F5C518' stroke-width='2.5'/%3E%3Cpolygon points='32,12 12,48 52,48' fill='none' stroke='%23F5C518' stroke-width='4' stroke-linejoin='round'/%3E%3Cpolygon points='32,26 22,44 42,44' fill='%23F5C518'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -24,7 +24,7 @@
     </div>
     <div class="preloader-brand">APEX<span>FORGE</span></div>
     <div class="preloader-bar-wrap"><div class="preloader-bar-fill" id="preloaderFill"></div></div>
-    <div class="preloader-meta" id="preloaderMeta">INITIALIZING 3,220 SKILLS • 2,010 PROMPTS • 0%</div>
+    <div class="preloader-meta" id="preloaderMeta">INITIALIZING 3,600 SKILLS • 2,400 PROMPTS • V7 STUDIO • 0%</div>
   </div>
 
   <!-- ==================== STICKY NAVBAR (ONLY STICKY BAR!) ==================== -->
@@ -46,18 +46,22 @@
       <nav class="nav-tabs" aria-label="Primary sections">
         <button class="nav-tab active" data-view="skills">
           <span data-i18n="tabSkills">Thư Viện Skills</span>
-          <span class="tab-pill" id="navSkillCount">3,220</span>
+          <span class="tab-pill" id="navSkillCount">3,600</span>
         </button>
         <button class="nav-tab" data-view="prompts">
           <span data-i18n="tabPrompts">Siêu Prompts</span>
-          <span class="tab-pill" id="navPromptCount">2,010</span>
+          <span class="tab-pill" id="navPromptCount">2,400</span>
         </button>
         <button class="nav-tab" data-view="installers">
-          <span data-i18n="tabInstallers">Bộ Cài Skill</span>
+          <span data-i18n="tabInstallers">Bộ Cài</span>
           <span class="tab-pill" id="navKitCount">48</span>
         </button>
+        <button class="nav-tab" data-view="community">
+          <span data-i18n="tabCommunity">Cộng Đồng</span>
+          <span class="tab-pill" id="navCommunityCount">6</span>
+        </button>
         <button class="nav-tab" data-view="guide">
-          <span data-i18n="tabGuide">Hướng Dẫn Cài</span>
+          <span data-i18n="tabGuide">Hướng Dẫn</span>
         </button>
         <button class="nav-tab" data-view="saved">
           <span data-i18n="tabSaved">Đã Lưu</span>
@@ -66,6 +70,14 @@
       </nav>
 
       <div class="nav-actions">
+        <button class="vip-nav-btn" id="openVipModalBtn" title="Kích hoạt hoặc mua mã PRO VIP">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+          <span id="vipNavLabel">Mã VIP</span>
+        </button>
+        <button class="account-nav-btn" id="accountNavBtn" title="Tài khoản, Đánh giá &amp; Góp ý">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span id="accountNavLabel">Đăng Nhập</span>
+        </button>
         <button class="icon-btn" id="langToggleBtn" title="Switch Vietnamese / English">
           <svg class="ui-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
           <span id="langLabel">VI</span>
@@ -75,7 +87,6 @@
         </button>
         <button class="stack-btn" id="openStackBtn">
           <svg class="ui-icon" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
-          <span data-i18n="stackBtn">Bộ Cài Của Tôi</span>
           <span class="stack-count" id="stackCountBadge">0</span>
         </button>
       </div>
@@ -83,11 +94,12 @@
   </header>
 
   <div class="mobile-tabs">
-    <button class="nav-tab active" data-view="skills"><span data-i18n="tabSkills">Skills</span> <span class="tab-pill">3,220</span></button>
-    <button class="nav-tab" data-view="prompts"><span data-i18n="tabPrompts">Prompts</span> <span class="tab-pill">2,010</span></button>
-    <button class="nav-tab" data-view="installers"><span data-i18n="tabInstallers">Bộ Cài</span> <span class="tab-pill">48</span></button>
-    <button class="nav-tab" data-view="guide"><span data-i18n="tabGuide">Hướng Dẫn Cài</span></button>
-    <button class="nav-tab" data-view="saved"><span data-i18n="tabSaved">Đã Lưu</span></button>
+    <button class="nav-tab active" data-view="skills"><span>Skills</span> <span class="tab-pill">3,600</span></button>
+    <button class="nav-tab" data-view="prompts"><span>Prompts</span> <span class="tab-pill">2,400</span></button>
+    <button class="nav-tab" data-view="installers"><span>Bộ Cài</span> <span class="tab-pill">48</span></button>
+    <button class="nav-tab" data-view="community"><span>Cộng Đồng</span></button>
+    <button class="nav-tab" data-view="guide"><span>Hướng Dẫn</span></button>
+    <button class="nav-tab" data-view="saved"><span>Đã Lưu</span></button>
   </div>
 
   <!-- ==================== MAIN HOME / CATALOG VIEW ==================== -->
@@ -99,28 +111,28 @@
         <div>
           <div class="hero-eyebrow fade-up-init">
             <span class="pulse-dot"></span>
-            <span data-i18n="heroBadge">APEXFORGE V6.0 • STUDIO-VERIFIED AI FOUNDRY</span>
+            <span data-i18n="heroBadge">APEXFORGE V7.0 • LUXURY AI SKILL &amp; PRO VIP FOUNDRY</span>
           </div>
           <h1 class="hero-title" id="heroTitle">
-            <span class="reveal-mask"><span class="reveal-line reveal-d1">Kho <span class="gold-shimmer">3,220+ AI Skills</span></span></span><br />
-            <span class="reveal-mask"><span class="reveal-line reveal-d2"><span class="white-highlight">2,010+ Siêu Prompts</span> &amp;</span></span><br />
-            <span class="reveal-mask"><span class="reveal-line reveal-d3">Tự Động Cài Chuẩn AI</span></span>
+            <span class="reveal-mask"><span class="reveal-line reveal-d1">Kho <span class="gold-shimmer">3,600+ AI Skills</span></span></span><br />
+            <span class="reveal-mask"><span class="reveal-line reveal-d2"><span class="white-highlight">2,400+ Siêu Prompts</span> &amp;</span></span><br />
+            <span class="reveal-mask"><span class="reveal-line reveal-d3">Phiên Bản PRO VIP</span></span>
           </h1>
           <p class="hero-desc fade-up-init delay-2" data-i18n="heroDesc">
-            Mỗi bộ skill và prompt được chế tác ở tiêu chuẩn <strong>sản xuất thực chiến không lỗi</strong>: khóa cứng thông số kỹ thuật, mã nguồn chạy thật, hàng rào chống lỗi, <strong>4 Siêu Lệnh (/command)</strong> và hướng dẫn tự động cài cho <strong>Antigravity, Google Gemini, Claude Code &amp; Cursor</strong> trên toàn bộ 24 lĩnh vực.
+            Mỗi bộ skill và prompt được chế tác theo chuẩn <strong>sản xuất thực chiến không lỗi</strong>: khóa cứng thông số kỹ thuật, mã nguồn chạy thật, hàng rào chống lỗi, <strong>4 Siêu Lệnh (/command)</strong> cùng hệ sinh thái <strong>PRO VIP Độc Quyền</strong>, tài khoản đánh giá &amp; góp ý cho <strong>Antigravity, Gemini, Claude Code &amp; Cursor</strong>.
           </p>
           <div class="hero-cta-row fade-up-init delay-3">
-            <button class="btn-primary" id="ctaExploreSkills">
+            <button class="btn-primary shimmer-btn" id="ctaExploreSkills">
               <svg class="ui-icon" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-              <span data-i18n="ctaSkills">Khám Phá 3,220 Skills</span>
+              <span data-i18n="ctaSkills">Khám Phá 3,600 Skills</span>
             </button>
-            <button class="btn-contrast" id="ctaExplorePrompts">
+            <button class="btn-contrast shimmer-btn" id="ctaExplorePrompts">
               <svg class="ui-icon" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-              <span data-i18n="ctaPrompts">Mở 2,010 Prompts</span>
+              <span data-i18n="ctaPrompts">Mở 2,400 Prompts</span>
             </button>
-            <button class="btn-outline" id="ctaOpenGuide">
-              <svg class="ui-icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-              <span data-i18n="ctaGuide">Hướng Dẫn Cài &amp; Test AI</span>
+            <button class="btn-outline" id="ctaOpenVip">
+              <svg class="ui-icon" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span>Kích Hoạt PRO VIP</span>
             </button>
           </div>
           <div class="compat-strip fade-up-init delay-4">
@@ -136,23 +148,23 @@
         <div class="hero-bento fade-up-init delay-2">
           <div class="metric-card gold-card">
             <div class="metric-label" data-i18n="mSkillsLbl">Bộ Skill Tách Rời</div>
-            <div class="metric-value count-up" id="heroSkillStat" data-target="3220">0</div>
-            <div class="metric-sub" data-i18n="mSkillsSub">Kèm Siêu Lệnh + Code + Prompt</div>
+            <div class="metric-value count-up" id="heroSkillStat" data-target="3600">0</div>
+            <div class="metric-sub" data-i18n="mSkillsSub">Free Studio + 600 PRO VIP</div>
           </div>
           <div class="metric-card white-card">
             <div class="metric-label" data-i18n="mPromptsLbl">Studio Mega-Prompts</div>
-            <div class="metric-value count-up" id="heroPromptStat" data-target="2010">0</div>
-            <div class="metric-sub" data-i18n="mPromptsSub">Chuẩn sản xuất không lỗi</div>
+            <div class="metric-value count-up" id="heroPromptStat" data-target="2400">0</div>
+            <div class="metric-sub" data-i18n="mPromptsSub">Chuẩn 7-9 tầng không lỗi</div>
           </div>
           <div class="metric-card span-2">
-            <div class="metric-label" data-i18n="mCoreLbl">24 Lĩnh Vực Toàn Diện • 48 Bộ Cài 1-Click</div>
-            <div class="metric-value" style="font-size:1.34rem;">PowerPoint • Animation • AI Video • Roblox Video &amp; 20 Ngành Khác</div>
+            <div class="metric-label" data-i18n="mCoreLbl">24 Lĩnh Vực Toàn Diện • 48 Bộ Cài • Hỗ Trợ Zalo 0969.283.163</div>
+            <div class="metric-value" style="font-size:1.3rem;">PowerPoint • Animation • AI Video • Roblox Video &amp; 20 Ngành Khác</div>
             <div class="spotlight-pills">
-              <span class="mini-tag">240 PowerPoint</span>
-              <span class="mini-tag">220 Animation</span>
-              <span class="mini-tag">220 AI Video</span>
-              <span class="mini-tag">420 Roblox Video &amp; Luau</span>
-              <span class="mini-tag">+2,120 Đa Ngành</span>
+              <span class="mini-tag">280 PowerPoint</span>
+              <span class="mini-tag">260 Animation</span>
+              <span class="mini-tag">260 AI Video</span>
+              <span class="mini-tag">490 Roblox Video &amp; Luau</span>
+              <span class="mini-tag">+2,310 Đa Ngành</span>
             </div>
           </div>
         </div>
@@ -169,7 +181,7 @@
           </div>
           <button class="mini-btn" id="resetFiltersTopBtn">
             <svg class="ui-icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
-            <span data-i18n="showAllDomains">Xem Tất Cả 24 Lĩnh Vực (3,220 Skills)</span>
+            <span data-i18n="showAllDomains">Xem Tất Cả 24 Lĩnh Vực (3,600 Skills)</span>
           </button>
         </div>
         <div class="pillars-grid" id="pillarsGrid"></div>
@@ -179,17 +191,23 @@
     <!-- NON-STICKY SEARCH BAR & 24-DOMAIN MAP -->
     <section class="controls-shell" id="catalogControls">
       <div class="container">
-        <div class="search-bar-row">
+        <div class="search-bar-row v7-search-grid">
           <div class="search-input-wrap">
             <svg class="search-icon ui-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-            <input type="text" id="searchInput" class="search-input" placeholder="Tìm trong 3,220 Skills &amp; 2,010 Prompts (VD: PowerPoint Morph, Roblox VFX, /cutscene, FFmpeg, GSAP, Bảo mật, Excel...)" />
+            <input type="text" id="searchInput" class="search-input" placeholder="Tìm trong 3,600 Skills &amp; 2,400 Prompts (VD: PowerPoint Morph, Roblox Domain, Veo 3, PRO VIP, GSAP, Bảo mật...)" />
             <span class="search-kbd">Ctrl + K</span>
           </div>
 
+          <select id="accessFilter" class="filter-select" aria-label="Filter by Free or VIP">
+            <option value="all">Tất Cả (Free + PRO VIP)</option>
+            <option value="free">Miễn Phí (Free Studio)</option>
+            <option value="vip">Độc Quyền (PRO VIP)</option>
+          </select>
+
           <select id="tierFilter" class="filter-select" aria-label="Filter by tier">
             <option value="all">Mọi Cấp Độ (All Tiers)</option>
-            <option value="APEX">APEX (Flagship + Bộ Prompt)</option>
-            <option value="MASTER">MASTER (Chuyên Gia + Prompt)</option>
+            <option value="APEX">APEX (Flagship + Prompt)</option>
+            <option value="MASTER">MASTER (Chuyên Gia)</option>
             <option value="ELITE">ELITE (Nâng Cao)</option>
             <option value="PRO">PRO (Thực Chiến)</option>
           </select>
@@ -204,7 +222,8 @@
           </select>
 
           <select id="sortFilter" class="filter-select" aria-label="Sort items">
-            <option value="featured">Ưu Tiên Siêu Đỉnh (Flagship)</option>
+            <option value="featured">Ưu Tiên Siêu Đỉnh</option>
+            <option value="vip_first">PRO VIP Lên Đầu</option>
             <option value="popular">Nhiều Lượt Cài Nhất</option>
             <option value="rating">Đánh Giá Cao Nhất</option>
             <option value="newest">Mã Mới Nhất</option>
@@ -221,9 +240,13 @@
         <div class="results-toolbar">
           <div class="results-summary" id="resultsSummary"></div>
           <div class="quick-actions-row">
+            <button class="mini-btn" id="quickFilterVipBtn">
+              <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <span>Lọc PRO VIP</span>
+            </button>
             <button class="mini-btn" id="quickAddPageBtn">
               <svg class="ui-icon" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-              <span>Thêm Trang Này Vào Bộ Cài</span>
+              <span>Thêm Free Trang Này Vào Stack</span>
             </button>
             <button class="mini-btn" id="exportCatalogJsonBtn">
               <svg class="ui-icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -237,26 +260,30 @@
     </main>
   </div>
 
-  <!-- ==================== DEDICATED FULL-PAGE VIEW (SKILL / PROMPT / GUIDE) ==================== -->
+  <!-- ==================== DEDICATED FULL-PAGE VIEW (SKILL / PROMPT / GUIDE / COMMUNITY) ==================== -->
   <section id="dedicatedPageShell" class="detail-page" style="display:none;"></section>
 
   <!-- ==================== FOOTER ==================== -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <div class="brand-name" style="font-size:1.1rem;">APEX<span>FORGE</span> V6</div>
+        <div class="brand-name" style="font-size:1.1rem;">APEX<span>FORGE</span> V7</div>
         <p style="font-size:0.82rem; color:var(--text-muted); margin-top:4px;" data-i18n="footerCopy">
-          3,220+ Executable AI Skills • 2,010+ Studio Mega-Prompts • 48+ 1-Click Installers • Auto-Install for Antigravity &amp; Gemini.
+          3,600+ Executable AI Skills • 2,400+ Studio Mega-Prompts • PRO VIP Edition • Hỗ trợ &amp; Mua Mã VIP qua Zalo: 0969.283.163.
         </p>
       </div>
       <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a class="mini-btn" href="https://zalo.me/0969283163" target="_blank" rel="noopener">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span>Zalo: 0969.283.163</span>
+        </a>
         <button class="mini-btn" id="footerGuideBtn">
           <svg class="ui-icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
           <span>Hướng Dẫn Cài Skill</span>
         </button>
         <button class="mini-btn" id="footerDownloadStarterBtn">
           <svg class="ui-icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          <span>Tải Starter Pack 30 APEX Skills (.ps1)</span>
+          <span>Tải Starter Pack Free (.ps1)</span>
         </button>
         <button class="mini-btn" id="footerBackTopBtn">
           <svg class="ui-icon" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
@@ -265,6 +292,93 @@
       </div>
     </div>
   </footer>
+
+  <!-- ==================== LUXURY ANIMATED ZALO CONCIERGE DOCK (0969.283.163) ==================== -->
+  <div class="zalo-dock" id="zaloDock">
+    <div class="zalo-popover" id="zaloPopover" aria-hidden="true">
+      <div class="zalo-pop-head">
+        <div class="zalo-pop-badge">
+          <span class="zalo-live-dot"></span>
+          <span>ZALO HỖ TRỢ TRỰC TIẾP</span>
+        </div>
+        <button class="zalo-pop-close" id="closeZaloPopBtn" aria-label="Đóng">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="zalo-pop-body">
+        <h4>Mua Mã Kích Hoạt PRO VIP</h4>
+        <p>Mở khóa trọn đời toàn bộ <strong>600+ PRO VIP Skills</strong> &amp; <strong>400+ Mega-Prompts Độc Quyền</strong> chuẩn thương mại cao cấp nhất.</p>
+        <div class="zalo-phone-box">
+          <div>
+            <div class="zalo-phone-lbl">ZALO CHÍNH CHỦ</div>
+            <div class="zalo-phone-num">0969.283.163</div>
+          </div>
+          <button class="mini-btn" id="copyZaloPhoneBtn" title="Copy số Zalo">
+            <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span>Copy</span>
+          </button>
+        </div>
+        <div class="zalo-pop-actions">
+          <a class="zalo-cta-link shimmer-btn" href="https://zalo.me/0969283163" target="_blank" rel="noopener">
+            <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <span>Nhắn Zalo Ngay (0969283163)</span>
+          </a>
+          <button class="btn-sm-outline btn-full" id="zaloOpenVipKeyBtn" style="justify-content:center; height:38px;">
+            <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+            <span>Đã Có Mã? Nhập Kích Hoạt Ngay</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <button class="zalo-fab" id="zaloFabBtn" aria-label="Liên hệ Zalo 0969283163">
+      <span class="zalo-wave wave-1" aria-hidden="true"></span>
+      <span class="zalo-wave wave-2" aria-hidden="true"></span>
+      <span class="zalo-orbit" aria-hidden="true"></span>
+      <span class="zalo-core">
+        <svg class="zalo-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          <polyline points="8.5 9.5 15.5 9.5 8.5 15.5 15.5 15.5"/>
+        </svg>
+      </span>
+      <span class="zalo-fab-label">
+        <strong>Zalo VIP Support</strong>
+        <small>0969.283.163</small>
+      </span>
+    </button>
+  </div>
+
+  <!-- ==================== USER ACCOUNT & AUTH MODAL ==================== -->
+  <div class="modal-backdrop" id="authModal" role="dialog" aria-modal="true">
+    <div class="modal-dialog modal-compact">
+      <div class="modal-header">
+        <div>
+          <div class="section-kicker" style="margin-bottom:3px;">APEXFORGE MEMBER ACCOUNT</div>
+          <h3 id="authModalTitle" style="font-family:var(--font-display); font-size:1.22rem;">Tài Khoản Thành Viên</h3>
+        </div>
+        <button class="modal-close" id="closeAuthModalBtn" aria-label="Close">
+          <svg class="ui-icon" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="authModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ==================== PRO VIP LICENSE ACTIVATION MODAL ==================== -->
+  <div class="modal-backdrop" id="vipModal" role="dialog" aria-modal="true">
+    <div class="modal-dialog modal-compact">
+      <div class="modal-header">
+        <div>
+          <div class="section-kicker" style="margin-bottom:3px;">PRO VIP LICENSE ACTIVATION</div>
+          <h3 style="font-family:var(--font-display); font-size:1.22rem;">Kích Hoạt Tài Khoản PRO VIP</h3>
+        </div>
+        <button class="modal-close" id="closeVipModalBtn" aria-label="Close">
+          <svg class="ui-icon" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="vipModalBody"></div>
+    </div>
+  </div>
 
   <!-- ==================== AUTO-INSTALL DISPATCH MODAL ==================== -->
   <div class="modal-backdrop" id="autoInstallModal" role="dialog" aria-modal="true">

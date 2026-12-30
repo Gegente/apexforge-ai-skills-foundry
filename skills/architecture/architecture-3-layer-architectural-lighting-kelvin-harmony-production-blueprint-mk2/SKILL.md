@@ -1,7 +1,7 @@
 ---
 name: architecture-3-layer-architectural-lighting-kelvin-harmony-production-blueprint-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về 3-Layer Architectural Lighting & Kelvin Harmony (Architecture & Interior) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/archviz-prompt, /space-plan, /lighting-plan, /material-board), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2903
+id: SKL-3283
 domain: Architecture & Interior
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # 3-LAYER ARCHITECTURAL LIGHTING & KELVIN HARMONY — PRODUCTION BLUEPRINT MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2903 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3283 | ELITE TIER)**
 > Lĩnh vực: **Architecture & Interior** | Stack thực thi: `Blender Cycles / D5 Render / SketchUp / Revit`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

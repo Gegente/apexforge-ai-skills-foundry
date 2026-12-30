@@ -1,7 +1,7 @@
 ---
 name: webdev-zero-dependency-standalone-single-html-web-apps-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Zero-Dependency Standalone Single-HTML Web Apps (Web & Full-Stack) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/scaffold-app, /perf-100, /api-contract, /e2e-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1102
+id: SKL-1292
 domain: Web & Full-Stack
 tier: APEX
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # ZERO-DEPENDENCY STANDALONE SINGLE-HTML WEB APPS — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1102 | APEX TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1292 | APEX TIER)**
 > Lĩnh vực: **Web & Full-Stack** | Stack thực thi: `TypeScript 5 + Next.js/React + PostgreSQL + Playwright`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

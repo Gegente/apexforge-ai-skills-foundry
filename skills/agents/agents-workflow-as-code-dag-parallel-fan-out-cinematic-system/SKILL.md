@@ -1,7 +1,7 @@
 ---
 name: agents-workflow-as-code-dag-parallel-fan-out-cinematic-system
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Workflow-as-Code DAG & Parallel Fan-Out (AI Agents & MCP) theo chuẩn Cinematic System. Tích hợp 4 siêu lệnh (/forge-skill, /build-mcp, /eval-agent, /rag-pipeline), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1514
+id: SKL-1754
 domain: AI Agents & MCP
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # WORKFLOW-AS-CODE DAG & PARALLEL FAN-OUT — CINEMATIC SYSTEM
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1514 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1754 | PRO TIER)**
 > Lĩnh vực: **AI Agents & MCP** | Stack thực thi: `Python FastMCP / TypeScript MCP SDK + google-genai + Vector RAG`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

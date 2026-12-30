@@ -1,7 +1,7 @@
 ---
 name: webdev-edge-caching-cdn-core-web-vitals-100-100-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Edge Caching, CDN & Core Web Vitals 100/100 (Web & Full-Stack) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/scaffold-app, /perf-100, /api-contract, /e2e-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1204
+id: SKL-1394
 domain: Web & Full-Stack
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # EDGE CACHING, CDN & CORE WEB VITALS 100/100 — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1204 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1394 | PRO TIER)**
 > Lĩnh vực: **Web & Full-Stack** | Stack thực thi: `TypeScript 5 + Next.js/React + PostgreSQL + Playwright`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

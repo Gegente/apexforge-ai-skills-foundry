@@ -1,7 +1,7 @@
 ---
 name: finance-python-openpyxl-automated-financial-workbook-cinematic-system
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Python openpyxl Automated Financial Workbook (Excel & Finance Ops) theo chuẩn Cinematic System. Tích hợp 4 siêu lệnh (/excel-engine, /dcf-model, /kpi-board, /quant-backtest), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2788
+id: SKL-3168
 domain: Excel & Finance Ops
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # PYTHON OPENPYXL AUTOMATED FINANCIAL WORKBOOK — CINEMATIC SYSTEM
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2788 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3168 | PRO TIER)**
 > Lĩnh vực: **Excel & Finance Ops** | Stack thực thi: `Excel 365 XLOOKUP/VBA + Python openpyxl + NumPy`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

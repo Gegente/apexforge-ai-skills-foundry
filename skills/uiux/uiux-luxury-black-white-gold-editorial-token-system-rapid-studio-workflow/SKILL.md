@@ -1,7 +1,7 @@
 ---
 name: uiux-luxury-black-white-gold-editorial-token-system-rapid-studio-workflow
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Luxury Black-White-Gold Editorial Token System (UI/UX & Design) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/design-tokens, /bento-layout, /ux-audit, /micro-polish), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1301
+id: SKL-1521
 domain: UI/UX & Design
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # LUXURY BLACK-WHITE-GOLD EDITORIAL TOKEN SYSTEM — RAPID STUDIO WORKFLOW
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1301 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1521 | ELITE TIER)**
 > Lĩnh vực: **UI/UX & Design** | Stack thực thi: `CSS Variables + Fluid Clamp + Figma Variables + WCAG AAA`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

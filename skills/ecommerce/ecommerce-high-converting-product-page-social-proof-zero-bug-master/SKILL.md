@@ -1,7 +1,7 @@
 ---
 name: ecommerce-high-converting-product-page-social-proof-zero-bug-master
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về High-Converting Product Page & Social Proof (E-Commerce & SaaS) theo chuẩn Zero-Bug Master. Tích hợp 4 siêu lệnh (/cro-audit, /pricing-tier, /checkout-flow, /winback-seq), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2731
+id: SKL-3111
 domain: E-Commerce & SaaS
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # HIGH-CONVERTING PRODUCT PAGE & SOCIAL PROOF — ZERO-BUG MASTER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2731 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3111 | MASTER TIER)**
 > Lĩnh vực: **E-Commerce & SaaS** | Stack thực thi: `GA4 Funnels + Stripe/Shopify + A/B Conversion`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

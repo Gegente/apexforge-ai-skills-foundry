@@ -1,7 +1,7 @@
 ---
 name: data-automated-excel-pdf-word-executive-reports-production-blueprint-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Automated Excel/PDF/Word Executive Reports (Python & Data Ops) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/etl-fast, /auto-report, /sql-optimize, /extract-clean), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2228
+id: SKL-2568
 domain: Python & Data Ops
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # AUTOMATED EXCEL/PDF/WORD EXECUTIVE REPORTS — PRODUCTION BLUEPRINT MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2228 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2568 | PRO TIER)**
 > Lĩnh vực: **Python & Data Ops** | Stack thực thi: `Python 3.12 + Polars + DuckDB + Pydantic + SQL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

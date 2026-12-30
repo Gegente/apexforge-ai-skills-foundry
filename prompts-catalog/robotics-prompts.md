@@ -1,6 +1,6 @@
 # APEXFORGE V6 — ROBOTICS STUDIO MEGA-PROMPTS (40 Prompts)
 
-# [PRM-1916] [Architect] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2306] [Architect] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -54,7 +54,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1917] [Architect] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2307] [Architect] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -108,7 +108,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1918] [Architect] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2308] [Architect] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -162,7 +162,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1919] [Architect] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2309] [Architect] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -216,7 +216,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1920] [Architect] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2310] [Architect] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -270,7 +270,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1921] [Generator] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2311] [Generator] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -324,7 +324,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1922] [Generator] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2312] [Generator] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -378,7 +378,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1923] [Generator] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2313] [Generator] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -432,7 +432,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1924] [Generator] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2314] [Generator] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -486,7 +486,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1925] [Generator] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2315] [Generator] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -540,7 +540,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1926] [Director] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2316] [Director] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -594,7 +594,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1927] [Director] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2317] [Director] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -648,7 +648,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1928] [Director] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2318] [Director] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -702,7 +702,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1929] [Director] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2319] [Director] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -756,7 +756,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1930] [Director] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2320] [Director] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -810,7 +810,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1931] [Auditor] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2321] [Auditor] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -864,7 +864,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1932] [Auditor] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2322] [Auditor] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -918,7 +918,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1933] [Auditor] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2323] [Auditor] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -972,7 +972,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1934] [Auditor] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2324] [Auditor] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1026,7 +1026,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1935] [Auditor] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2325] [Auditor] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1080,7 +1080,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1936] [Automator] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2326] [Automator] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1134,7 +1134,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1937] [Automator] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2327] [Automator] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1188,7 +1188,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1938] [Automator] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2328] [Automator] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1242,7 +1242,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1939] [Automator] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2329] [Automator] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1296,7 +1296,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1940] [Automator] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2330] [Automator] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1350,7 +1350,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1941] [Optimizer] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2331] [Optimizer] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1404,7 +1404,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1942] [Optimizer] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2332] [Optimizer] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1458,7 +1458,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1943] [Optimizer] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2333] [Optimizer] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1512,7 +1512,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1944] [Optimizer] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2334] [Optimizer] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1566,7 +1566,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1945] [Optimizer] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2335] [Optimizer] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1620,7 +1620,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1946] [Mentor] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2336] [Mentor] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1674,7 +1674,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1947] [Mentor] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2337] [Mentor] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1728,7 +1728,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1948] [Mentor] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2338] [Mentor] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1782,7 +1782,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1949] [Mentor] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2339] [Mentor] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1836,7 +1836,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1950] [Mentor] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2340] [Mentor] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1890,7 +1890,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1951] [Architect] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2341] [Architect] ESP32 / STM32 Non-Blocking Embedded Firmware — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1944,7 +1944,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1952] [Architect] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2342] [Architect] ROS 2 Robotics Kinematics, TF2 & Navigation — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1998,7 +1998,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1953] [Architect] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2343] [Architect] PID Control Loops & Sensor Fusion (IMU/Kalman) — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2052,7 +2052,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1954] [Architect] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2344] [Architect] MQTT / Edge IoT Telemetry & OTA Updates — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2106,7 +2106,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1955] [Architect] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2345] [Architect] PCB Schematic Checklist & Power Budget Design — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Hardware & Robotics
 - **Toolchain**: PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint

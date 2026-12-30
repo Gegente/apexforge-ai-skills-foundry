@@ -1,7 +1,7 @@
 ---
 name: business-high-stakes-executive-memo-board-decks-strict-qa-pipeline
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về High-Stakes Executive Memo & Board Decks (Business, PRD & Ops) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/write-prd, /sop-builder, /pitch-narrative, /contract-review), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3002
+id: SKL-3382
 domain: Business, PRD & Ops
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # HIGH-STAKES EXECUTIVE MEMO & BOARD DECKS — STRICT QA PIPELINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3002 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3382 | PRO TIER)**
 > Lĩnh vực: **Business, PRD & Ops** | Stack thực thi: `Pyramid Principle + RICE + OKR Trees + SOP Specs`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,7 +1,7 @@
 ---
 name: security-cloud-iam-least-privilege-secret-rotation-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Cloud IAM Least-Privilege & Secret Rotation (Cybersecurity & AppSec) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/owasp-audit, /harden-headers, /threat-model, /patch-vuln), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2486
+id: SKL-2856
 domain: Cybersecurity & AppSec
 tier: APEX
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # CLOUD IAM LEAST-PRIVILEGE & SECRET ROTATION — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2486 | APEX TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2856 | APEX TIER)**
 > Lĩnh vực: **Cybersecurity & AppSec** | Stack thực thi: `OWASP ASVS + Semgrep + Trivy + CSP + OAuth2/PKCE`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

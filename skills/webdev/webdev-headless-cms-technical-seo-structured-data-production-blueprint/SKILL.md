@@ -1,7 +1,7 @@
 ---
 name: webdev-headless-cms-technical-seo-structured-data-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Headless CMS, Technical SEO & Structured Data (Web & Full-Stack) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/scaffold-app, /perf-100, /api-contract, /e2e-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1110
+id: SKL-1300
 domain: Web & Full-Stack
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # HEADLESS CMS, TECHNICAL SEO & STRUCTURED DATA — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1110 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1300 | MASTER TIER)**
 > Lĩnh vực: **Web & Full-Stack** | Stack thực thi: `TypeScript 5 + Next.js/React + PostgreSQL + Playwright`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

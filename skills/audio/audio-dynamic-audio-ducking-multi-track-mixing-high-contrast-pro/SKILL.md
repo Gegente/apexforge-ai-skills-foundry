@@ -1,7 +1,7 @@
 ---
 name: audio-dynamic-audio-ducking-multi-track-mixing-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Dynamic Audio Ducking & Multi-Track Mixing (Audio, Music & TTS) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/master-vocal, /layer-sfx, /duck-bgm, /score-bpm), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2090
+id: SKL-2420
 domain: Audio, Music & TTS
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # DYNAMIC AUDIO DUCKING & MULTI-TRACK MIXING — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2090 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2420 | MASTER TIER)**
 > Lĩnh vực: **Audio, Music & TTS** | Stack thực thi: `Gemini TTS / Lyria / ElevenLabs + FFmpeg Loudnorm`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

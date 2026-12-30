@@ -1,7 +1,7 @@
 ---
 name: roblox_dev-roblox-ui-tweenservice-responsive-scaling-strict-qa-pipeline
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Roblox UI TweenService & Responsive Scaling (Roblox Luau Systems) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/luau-combat, /profile-store, /ui-tween, /anti-exploit), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0937
+id: SKL-1097
 domain: Roblox Luau Systems
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # ROBLOX UI TWEENSERVICE & RESPONSIVE SCALING — STRICT QA PIPELINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0937 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1097 | ELITE TIER)**
 > Lĩnh vực: **Roblox Luau Systems** | Stack thực thi: `Roblox Studio + Luau Strict + Rojo + Wally + ProfileService`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

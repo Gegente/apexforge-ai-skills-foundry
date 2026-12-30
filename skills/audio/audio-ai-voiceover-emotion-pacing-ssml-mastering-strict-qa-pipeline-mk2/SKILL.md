@@ -1,7 +1,7 @@
 ---
 name: audio-ai-voiceover-emotion-pacing-ssml-mastering-strict-qa-pipeline-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về AI Voiceover, Emotion Pacing & SSML Mastering (Audio, Music & TTS) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/master-vocal, /layer-sfx, /duck-bgm, /score-bpm), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2125
+id: SKL-2455
 domain: Audio, Music & TTS
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # AI VOICEOVER, EMOTION PACING & SSML MASTERING — STRICT QA PIPELINE MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2125 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2455 | ELITE TIER)**
 > Lĩnh vực: **Audio, Music & TTS** | Stack thực thi: `Gemini TTS / Lyria / ElevenLabs + FFmpeg Loudnorm`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

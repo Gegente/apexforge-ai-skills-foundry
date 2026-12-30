@@ -1,7 +1,7 @@
 ---
 name: education-gamified-classroom-lessons-interactive-quizzes-strict-qa-pipeline
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Gamified Classroom Lessons & Interactive Quizzes (Education & Courses) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/syllabus-pro, /lesson-deck, /quiz-bank, /socratic-tutor), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2918
+id: SKL-3298
 domain: Education & Courses
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # GAMIFIED CLASSROOM LESSONS & INTERACTIVE QUIZZES — STRICT QA PIPELINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2918 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3298 | PRO TIER)**
 > Lĩnh vực: **Education & Courses** | Stack thực thi: `Bloom Taxonomy + Backward Design + Interactive PPTX`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

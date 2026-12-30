@@ -1,7 +1,7 @@
 ---
 name: audio-spatial-3d-ambience-procedural-foley-scripts-director-edition
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Spatial 3D Ambience & Procedural Foley Scripts (Audio, Music & TTS) theo chuẩn Director Edition. Tích hợp 4 siêu lệnh (/master-vocal, /layer-sfx, /duck-bgm, /score-bpm), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2115
+id: SKL-2445
 domain: Audio, Music & TTS
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # SPATIAL 3D AMBIENCE & PROCEDURAL FOLEY SCRIPTS — DIRECTOR EDITION
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2115 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2445 | ELITE TIER)**
 > Lĩnh vực: **Audio, Music & TTS** | Stack thực thi: `Gemini TTS / Lyria / ElevenLabs + FFmpeg Loudnorm`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,7 +1,7 @@
 ---
 name: devops-kubernetes-autoscaling-healthcheck-mastery-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Kubernetes Autoscaling & Healthcheck Mastery (DevOps & Cloud) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/docker-slim, /ci-deploy, /ps1-automate, /cloud-iac), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2452
+id: SKL-2812
 domain: DevOps & Cloud
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # KUBERNETES AUTOSCALING & HEALTHCHECK MASTERY — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2452 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2812 | PRO TIER)**
 > Lĩnh vực: **DevOps & Cloud** | Stack thực thi: `Docker + GitHub Actions + Terraform + Cloudflare/Vercel`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

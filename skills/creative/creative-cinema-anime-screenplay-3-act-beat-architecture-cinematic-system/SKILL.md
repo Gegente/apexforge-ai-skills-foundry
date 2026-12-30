@@ -1,7 +1,7 @@
 ---
 name: creative-cinema-anime-screenplay-3-act-beat-architecture-cinematic-system
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Cinema & Anime Screenplay 3-Act Beat Architecture (Screenwriting & Worlds) theo chuẩn Cinematic System. Tích hợp 4 siêu lệnh (/write-script, /world-bible, /dialogue-punch, /plot-twist), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3177
+id: SKL-3557
 domain: Screenwriting & Worlds
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # CINEMA & ANIME SCREENPLAY 3-ACT BEAT ARCHITECTURE — CINEMATIC SYSTEM
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3177 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3557 | MASTER TIER)**
 > Lĩnh vực: **Screenwriting & Worlds** | Stack thực thi: `3-Act Beats + Fountain Format + Character Voice`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

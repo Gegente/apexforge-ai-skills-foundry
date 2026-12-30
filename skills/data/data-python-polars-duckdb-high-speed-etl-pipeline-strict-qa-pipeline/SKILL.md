@@ -1,7 +1,7 @@
 ---
 name: data-python-polars-duckdb-high-speed-etl-pipeline-strict-qa-pipeline
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Python Polars & DuckDB High-Speed ETL Pipeline (Python & Data Ops) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/etl-fast, /auto-report, /sql-optimize, /extract-clean), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2139
+id: SKL-2479
 domain: Python & Data Ops
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # PYTHON POLARS & DUCKDB HIGH-SPEED ETL PIPELINE — STRICT QA PIPELINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2139 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2479 | ELITE TIER)**
 > Lĩnh vực: **Python & Data Ops** | Stack thực thi: `Python 3.12 + Polars + DuckDB + Pydantic + SQL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

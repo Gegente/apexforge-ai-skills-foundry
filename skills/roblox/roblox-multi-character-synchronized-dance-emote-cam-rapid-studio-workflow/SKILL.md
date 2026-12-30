@@ -1,7 +1,7 @@
 ---
 name: roblox-multi-character-synchronized-dance-emote-cam-rapid-studio-workflow
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Multi-Character Synchronized Dance & Emote Cam (Roblox Video & VFX) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/director-cut, /impact-frame, /vfx-burst, /blender-gfx), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0740
+id: SKL-0860
 domain: Roblox Video & VFX
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # MULTI-CHARACTER SYNCHRONIZED DANCE & EMOTE CAM — RAPID STUDIO WORKFLOW
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0740 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0860 | PRO TIER)**
 > Lĩnh vực: **Roblox Video & VFX** | Stack thực thi: `Roblox Studio + Luau Strict + Moon Animator 2 + Future Lighting + Blender 4.2 Cycles`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

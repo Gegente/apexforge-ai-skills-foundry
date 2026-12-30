@@ -1,7 +1,7 @@
 ---
 name: roblox-anime-aura-domain-expansion-lightning-vfx-cinematic-system
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Anime Aura, Domain Expansion & Lightning VFX (Roblox Video & VFX) theo chuẩn Cinematic System. Tích hợp 4 siêu lệnh (/director-cut, /impact-frame, /vfx-burst, /blender-gfx), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0812
+id: SKL-0932
 domain: Roblox Video & VFX
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # ANIME AURA, DOMAIN EXPANSION & LIGHTNING VFX — CINEMATIC SYSTEM
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0812 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0932 | PRO TIER)**
 > Lĩnh vực: **Roblox Video & VFX** | Stack thực thi: `Roblox Studio + Luau Strict + Moon Animator 2 + Future Lighting + Blender 4.2 Cycles`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

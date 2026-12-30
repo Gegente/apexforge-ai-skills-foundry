@@ -1,7 +1,7 @@
 ---
 name: image-editorial-fashion-studio-lighting-portraits-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Editorial Fashion & Studio Lighting Portraits (AI Image & Branding) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/concept-sheet, /thumb-ctr, /studio-shot, /brand-pack), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1976
+id: SKL-2286
 domain: AI Image & Branding
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # EDITORIAL FASHION & STUDIO LIGHTING PORTRAITS — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1976 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2286 | PRO TIER)**
 > Lĩnh vực: **AI Image & Branding** | Stack thực thi: `Nano Banana / Imagen 4 / Flux Pro / Midjourney`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

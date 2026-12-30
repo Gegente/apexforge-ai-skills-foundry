@@ -1,7 +1,7 @@
 ---
 name: business-high-stakes-executive-memo-board-decks-auto-scaling-core
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về High-Stakes Executive Memo & Board Decks (Business, PRD & Ops) theo chuẩn Auto-Scaling Core. Tích hợp 4 siêu lệnh (/write-prd, /sop-builder, /pitch-narrative, /contract-review), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3038
+id: SKL-3418
 domain: Business, PRD & Ops
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # HIGH-STAKES EXECUTIVE MEMO & BOARD DECKS — AUTO-SCALING CORE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3038 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3418 | PRO TIER)**
 > Lĩnh vực: **Business, PRD & Ops** | Stack thực thi: `Pyramid Principle + RICE + OKR Trees + SOP Specs`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

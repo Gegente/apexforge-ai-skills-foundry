@@ -1,7 +1,7 @@
 ---
 name: creative-cinema-anime-screenplay-3-act-beat-architecture-production-blueprint-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Cinema & Anime Screenplay 3-Act Beat Architecture (Screenwriting & Worlds) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/write-script, /world-bible, /dialogue-punch, /plot-twist), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3213
+id: SKL-3593
 domain: Screenwriting & Worlds
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # CINEMA & ANIME SCREENPLAY 3-ACT BEAT ARCHITECTURE — PRODUCTION BLUEPRINT MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3213 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3593 | MASTER TIER)**
 > Lĩnh vực: **Screenwriting & Worlds** | Stack thực thi: `3-Act Beats + Fountain Format + Character Voice`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

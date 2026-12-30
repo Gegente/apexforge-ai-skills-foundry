@@ -1,7 +1,7 @@
 ---
 name: data-time-series-forecasting-anomaly-detection-rapid-studio-workflow
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Time-Series Forecasting & Anomaly Detection (Python & Data Ops) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/etl-fast, /auto-report, /sql-optimize, /extract-clean), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2154
+id: SKL-2494
 domain: Python & Data Ops
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # TIME-SERIES FORECASTING & ANOMALY DETECTION — RAPID STUDIO WORKFLOW
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2154 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2494 | PRO TIER)**
 > Lĩnh vực: **Python & Data Ops** | Stack thực thi: `Python 3.12 + Polars + DuckDB + Pydantic + SQL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

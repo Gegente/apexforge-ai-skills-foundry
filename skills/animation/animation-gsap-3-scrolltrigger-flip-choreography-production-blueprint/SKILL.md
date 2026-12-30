@@ -1,7 +1,7 @@
 ---
 name: animation-gsap-3-scrolltrigger-flip-choreography-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về GSAP 3 ScrollTrigger & Flip Choreography (Animation & Motion) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/choreo-entrance, /gsap-scroll, /shader-pass, /render-manim), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0242
+id: SKL-0282
 domain: Animation & Motion
 tier: APEX
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # GSAP 3 SCROLLTRIGGER & FLIP CHOREOGRAPHY — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0242 | APEX TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0282 | APEX TIER)**
 > Lĩnh vực: **Animation & Motion** | Stack thực thi: `GSAP 3.12 + ScrollTrigger + Three.js GLSL + Python Manim + After Effects JSX`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

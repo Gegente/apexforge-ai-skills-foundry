@@ -1,6 +1,6 @@
 # APEXFORGE V6 — BUSINESS STUDIO MEGA-PROMPTS (45 Prompts)
 
-# [PRM-1871] [Architect] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2261] [Architect] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -54,7 +54,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1872] [Architect] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2262] [Architect] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -108,7 +108,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1873] [Architect] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2263] [Architect] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -162,7 +162,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1874] [Architect] OKR Alignment, KPI Trees & Review Cadence — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2264] [Architect] OKR Alignment, KPI Trees & Review Cadence — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -216,7 +216,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1875] [Architect] Contract Risk Redlining & Negotiation Prep — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2265] [Architect] Contract Risk Redlining & Negotiation Prep — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -270,7 +270,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1876] [Architect] High-Stakes Executive Memo & Board Decks — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2266] [Architect] High-Stakes Executive Memo & Board Decks — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -324,7 +324,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1877] [Generator] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2267] [Generator] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -378,7 +378,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1878] [Generator] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2268] [Generator] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -432,7 +432,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1879] [Generator] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2269] [Generator] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -486,7 +486,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1880] [Generator] OKR Alignment, KPI Trees & Review Cadence — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2270] [Generator] OKR Alignment, KPI Trees & Review Cadence — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -540,7 +540,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1881] [Generator] Contract Risk Redlining & Negotiation Prep — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2271] [Generator] Contract Risk Redlining & Negotiation Prep — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -594,7 +594,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1882] [Generator] High-Stakes Executive Memo & Board Decks — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2272] [Generator] High-Stakes Executive Memo & Board Decks — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -648,7 +648,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1883] [Director] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2273] [Director] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -702,7 +702,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1884] [Director] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2274] [Director] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -756,7 +756,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1885] [Director] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2275] [Director] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -810,7 +810,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1886] [Director] OKR Alignment, KPI Trees & Review Cadence — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2276] [Director] OKR Alignment, KPI Trees & Review Cadence — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -864,7 +864,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1887] [Director] Contract Risk Redlining & Negotiation Prep — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2277] [Director] Contract Risk Redlining & Negotiation Prep — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -918,7 +918,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1888] [Director] High-Stakes Executive Memo & Board Decks — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2278] [Director] High-Stakes Executive Memo & Board Decks — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -972,7 +972,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1889] [Auditor] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2279] [Auditor] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1026,7 +1026,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1890] [Auditor] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2280] [Auditor] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1080,7 +1080,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1891] [Auditor] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2281] [Auditor] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1134,7 +1134,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1892] [Auditor] OKR Alignment, KPI Trees & Review Cadence — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2282] [Auditor] OKR Alignment, KPI Trees & Review Cadence — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1188,7 +1188,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1893] [Auditor] Contract Risk Redlining & Negotiation Prep — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2283] [Auditor] Contract Risk Redlining & Negotiation Prep — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1242,7 +1242,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1894] [Auditor] High-Stakes Executive Memo & Board Decks — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2284] [Auditor] High-Stakes Executive Memo & Board Decks — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1296,7 +1296,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1895] [Automator] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2285] [Automator] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1350,7 +1350,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1896] [Automator] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2286] [Automator] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1404,7 +1404,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1897] [Automator] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2287] [Automator] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1458,7 +1458,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1898] [Automator] OKR Alignment, KPI Trees & Review Cadence — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2288] [Automator] OKR Alignment, KPI Trees & Review Cadence — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1512,7 +1512,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1899] [Automator] Contract Risk Redlining & Negotiation Prep — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2289] [Automator] Contract Risk Redlining & Negotiation Prep — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1566,7 +1566,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1900] [Automator] High-Stakes Executive Memo & Board Decks — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2290] [Automator] High-Stakes Executive Memo & Board Decks — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1620,7 +1620,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1901] [Optimizer] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2291] [Optimizer] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1674,7 +1674,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1902] [Optimizer] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2292] [Optimizer] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1728,7 +1728,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1903] [Optimizer] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2293] [Optimizer] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1782,7 +1782,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1904] [Optimizer] OKR Alignment, KPI Trees & Review Cadence — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2294] [Optimizer] OKR Alignment, KPI Trees & Review Cadence — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1836,7 +1836,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1905] [Optimizer] Contract Risk Redlining & Negotiation Prep — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2295] [Optimizer] Contract Risk Redlining & Negotiation Prep — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1890,7 +1890,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1906] [Optimizer] High-Stakes Executive Memo & Board Decks — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2296] [Optimizer] High-Stakes Executive Memo & Board Decks — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1944,7 +1944,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1907] [Mentor] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2297] [Mentor] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1998,7 +1998,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1908] [Mentor] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2298] [Mentor] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2052,7 +2052,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1909] [Mentor] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2299] [Mentor] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2106,7 +2106,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1910] [Mentor] OKR Alignment, KPI Trees & Review Cadence — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2300] [Mentor] OKR Alignment, KPI Trees & Review Cadence — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2160,7 +2160,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1911] [Mentor] Contract Risk Redlining & Negotiation Prep — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2301] [Mentor] Contract Risk Redlining & Negotiation Prep — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2214,7 +2214,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1912] [Mentor] High-Stakes Executive Memo & Board Decks — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2302] [Mentor] High-Stakes Executive Memo & Board Decks — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2268,7 +2268,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1913] [Architect] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2303] [Architect] Executive PRD, RFC & Product Roadmap Authoring — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2322,7 +2322,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1914] [Architect] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2304] [Architect] Standard Operating Procedures (SOP) & Playbooks — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2376,7 +2376,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1915] [Architect] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2305] [Architect] Competitive Intelligence & Market Sizing — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Business, PRD & Ops
 - **Toolchain**: Pyramid Principle + RICE + OKR Trees + SOP Specs
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint

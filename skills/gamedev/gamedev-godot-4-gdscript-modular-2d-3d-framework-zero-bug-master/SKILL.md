@@ -1,7 +1,7 @@
 ---
 name: gamedev-godot-4-gdscript-modular-2d-3d-framework-zero-bug-master
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Godot 4 GDScript Modular 2D/3D Framework (Game Dev Engines) theo chuẩn Zero-Bug Master. Tích hợp 4 siêu lệnh (/combat-fsm, /pool-system, /shader-fx, /netcode-sync), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1845
+id: SKL-2135
 domain: Game Dev Engines
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # GODOT 4 GDSCRIPT MODULAR 2D/3D FRAMEWORK — ZERO-BUG MASTER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1845 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2135 | ELITE TIER)**
 > Lĩnh vực: **Game Dev Engines** | Stack thực thi: `Unity 6 C# / Unreal Engine 5.4 / Godot 4.3 + HLSL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

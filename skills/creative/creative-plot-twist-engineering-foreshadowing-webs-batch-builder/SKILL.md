@@ -1,7 +1,7 @@
 ---
 name: creative-plot-twist-engineering-foreshadowing-webs-batch-builder
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Plot Twist Engineering & Foreshadowing Webs (Screenwriting & Worlds) theo chuẩn Batch Builder. Tích hợp 4 siêu lệnh (/write-script, /world-bible, /dialogue-punch, /plot-twist), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3199
+id: SKL-3579
 domain: Screenwriting & Worlds
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # PLOT TWIST ENGINEERING & FORESHADOWING WEBS — BATCH BUILDER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3199 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3579 | ELITE TIER)**
 > Lĩnh vực: **Screenwriting & Worlds** | Stack thực thi: `3-Act Beats + Fountain Format + Character Voice`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

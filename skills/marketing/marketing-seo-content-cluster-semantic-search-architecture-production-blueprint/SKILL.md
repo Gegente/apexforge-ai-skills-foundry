@@ -1,7 +1,7 @@
 ---
 name: marketing-seo-content-cluster-semantic-search-architecture-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về SEO Content Cluster & Semantic Search Architecture (Viral & Marketing) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/viral-hook, /yt-package, /sales-copy, /seo-cluster), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2264
+id: SKL-2614
 domain: Viral & Marketing
 tier: APEX
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # SEO CONTENT CLUSTER & SEMANTIC SEARCH ARCHITECTURE — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2264 | APEX TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2614 | APEX TIER)**
 > Lĩnh vực: **Viral & Marketing** | Stack thực thi: `Retention Curve Matrix + PAS/StoryBrand + Semantic SEO`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

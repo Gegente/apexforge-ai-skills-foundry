@@ -1,7 +1,7 @@
 ---
 name: mobile-app-store-play-store-aso-fastlane-release-interactive-pack
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về App Store / Play Store ASO & Fastlane Release (Mobile Engineering) theo chuẩn Interactive Pack. Tích hợp 4 siêu lệnh (/flutter-120, /native-ux, /offline-sync, /store-release), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2612
+id: SKL-2992
 domain: Mobile Engineering
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # APP STORE / PLAY STORE ASO & FASTLANE RELEASE — INTERACTIVE PACK
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2612 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2992 | PRO TIER)**
 > Lĩnh vực: **Mobile Engineering** | Stack thực thi: `Flutter 3 + React Native Reanimated + SwiftUI + Compose`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

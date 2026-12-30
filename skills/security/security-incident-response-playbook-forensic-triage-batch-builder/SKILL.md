@@ -1,7 +1,7 @@
 ---
 name: security-incident-response-playbook-forensic-triage-batch-builder
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Incident Response Playbook & Forensic Triage (Cybersecurity & AppSec) theo chuẩn Batch Builder. Tích hợp 4 siêu lệnh (/owasp-audit, /harden-headers, /threat-model, /patch-vuln), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2550
+id: SKL-2920
 domain: Cybersecurity & AppSec
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # INCIDENT RESPONSE PLAYBOOK & FORENSIC TRIAGE — BATCH BUILDER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2550 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2920 | MASTER TIER)**
 > Lĩnh vực: **Cybersecurity & AppSec** | Stack thực thi: `OWASP ASVS + Semgrep + Trivy + CSP + OAuth2/PKCE`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

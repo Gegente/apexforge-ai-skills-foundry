@@ -1,7 +1,7 @@
 ---
 name: business-competitive-intelligence-market-sizing-multi-layer-spec
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Competitive Intelligence & Market Sizing (Business, PRD & Ops) theo chuẩn Multi-Layer Spec. Tích hợp 4 siêu lệnh (/write-prd, /sop-builder, /pitch-narrative, /contract-review), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3017
+id: SKL-3397
 domain: Business, PRD & Ops
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # COMPETITIVE INTELLIGENCE & MARKET SIZING — MULTI-LAYER SPEC
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3017 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3397 | ELITE TIER)**
 > Lĩnh vực: **Business, PRD & Ops** | Stack thực thi: `Pyramid Principle + RICE + OKR Trees + SOP Specs`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

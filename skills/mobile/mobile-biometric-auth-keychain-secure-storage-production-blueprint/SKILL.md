@@ -1,7 +1,7 @@
 ---
 name: mobile-biometric-auth-keychain-secure-storage-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Biometric Auth, Keychain & Secure Storage (Mobile Engineering) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/flutter-120, /native-ux, /offline-sync, /store-release), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2576
+id: SKL-2956
 domain: Mobile Engineering
 tier: APEX
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # BIOMETRIC AUTH, KEYCHAIN & SECURE STORAGE — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2576 | APEX TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2956 | APEX TIER)**
 > Lĩnh vực: **Mobile Engineering** | Stack thực thi: `Flutter 3 + React Native Reanimated + SwiftUI + Compose`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

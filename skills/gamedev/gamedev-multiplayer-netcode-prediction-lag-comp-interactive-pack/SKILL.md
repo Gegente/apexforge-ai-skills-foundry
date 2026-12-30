@@ -1,7 +1,7 @@
 ---
 name: gamedev-multiplayer-netcode-prediction-lag-comp-interactive-pack
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Multiplayer Netcode, Prediction & Lag Comp (Game Dev Engines) theo chuẩn Interactive Pack. Tích hợp 4 siêu lệnh (/combat-fsm, /pool-system, /shader-fx, /netcode-sync), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1797
+id: SKL-2087
 domain: Game Dev Engines
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # MULTIPLAYER NETCODE, PREDICTION & LAG COMP — INTERACTIVE PACK
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1797 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2087 | ELITE TIER)**
 > Lĩnh vực: **Game Dev Engines** | Stack thực thi: `Unity 6 C# / Unreal Engine 5.4 / Godot 4.3 + HLSL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

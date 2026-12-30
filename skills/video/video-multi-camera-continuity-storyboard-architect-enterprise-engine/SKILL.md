@@ -1,7 +1,7 @@
 ---
 name: video-multi-camera-continuity-storyboard-architect-enterprise-engine
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Multi-Camera Continuity & Storyboard Architect (AI Video & Cinema) theo chuẩn Enterprise Engine. Tích hợp 4 siêu lệnh (/shot-bible, /write-shots, /ffmpeg-master, /karaoke-ass), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0529
+id: SKL-0609
 domain: AI Video & Cinema
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # MULTI-CAMERA CONTINUITY & STORYBOARD ARCHITECT — ENTERPRISE ENGINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0529 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0609 | ELITE TIER)**
 > Lĩnh vực: **AI Video & Cinema** | Stack thực thi: `Gemini Omni / Veo 3 / Kling / Sora + FFmpeg 7 + Loudnorm -14 LUFS + ASS Subtitles`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

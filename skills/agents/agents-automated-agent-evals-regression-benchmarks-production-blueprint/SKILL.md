@@ -1,7 +1,7 @@
 ---
 name: agents-automated-agent-evals-regression-benchmarks-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Automated Agent Evals & Regression Benchmarks (AI Agents & MCP) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/forge-skill, /build-mcp, /eval-agent, /rag-pipeline), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1437
+id: SKL-1677
 domain: AI Agents & MCP
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # AUTOMATED AGENT EVALS & REGRESSION BENCHMARKS — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1437 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1677 | MASTER TIER)**
 > Lĩnh vực: **AI Agents & MCP** | Stack thực thi: `Python FastMCP / TypeScript MCP SDK + google-genai + Vector RAG`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

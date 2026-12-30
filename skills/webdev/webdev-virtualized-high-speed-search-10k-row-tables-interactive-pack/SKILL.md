@@ -1,7 +1,7 @@
 ---
 name: webdev-virtualized-high-speed-search-10k-row-tables-interactive-pack
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Virtualized High-Speed Search & 10k-Row Tables (Web & Full-Stack) theo chuẩn Interactive Pack. Tích hợp 4 siêu lệnh (/scaffold-app, /perf-100, /api-contract, /e2e-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1164
+id: SKL-1354
 domain: Web & Full-Stack
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # VIRTUALIZED HIGH-SPEED SEARCH & 10K-ROW TABLES — INTERACTIVE PACK
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1164 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1354 | MASTER TIER)**
 > Lĩnh vực: **Web & Full-Stack** | Stack thực thi: `TypeScript 5 + Next.js/React + PostgreSQL + Playwright`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

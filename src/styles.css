@@ -1532,3 +1532,934 @@ body.page-ready .fade-up-init {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* =========================================================================
+   APEXFORGE V7 — LUXURY PRODUCT GALLERY CARDS, HYPER-ANIMATED ZALO DOCK,
+   USER AUTH, 5-STAR REVIEWS, COMMUNITY HUB & PRO VIP LOCK GATE
+   ========================================================================= */
+
+.v7-search-grid {
+  grid-template-columns: 1fr auto auto auto auto !important;
+}
+
+/* Navbar Account & VIP Buttons */
+.vip-nav-btn,
+.account-nav-btn {
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: all var(--transition);
+}
+
+.vip-nav-btn {
+  background: linear-gradient(135deg, rgba(245, 197, 24, 0.16), rgba(200, 146, 0, 0.08));
+  border: 1px solid var(--gold-border);
+  color: var(--gold);
+}
+
+.vip-nav-btn:hover {
+  background: var(--gold);
+  color: #060608;
+  border-color: var(--gold);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(200, 146, 0, 0.25);
+}
+
+.vip-nav-btn.unlocked {
+  background: linear-gradient(135deg, #0B0B0F, #1E1A0E);
+  color: #F5C518;
+  border-color: #F5C518;
+}
+
+.account-nav-btn {
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+}
+
+.account-nav-btn:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  transform: translateY(-1px);
+}
+
+.user-avatar-chip {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0B0B0F, #2A2310);
+  color: #F5C518;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 800;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid rgba(245, 197, 24, 0.65);
+}
+
+/* Shimmer Sweep Micro-Animation for Key Buttons */
+.shimmer-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-btn::after {
+  content: '';
+  position: absolute;
+  top: -40%;
+  left: -60%;
+  width: 45%;
+  height: 180%;
+  background: linear-gradient(105deg, transparent 20%, rgba(255, 255, 255, 0.42) 50%, transparent 80%);
+  transform: skewX(-18deg);
+  transition: left 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.shimmer-btn:hover::after {
+  left: 135%;
+}
+
+/* ==================== V7 LUXURY EDITORIAL PRODUCT CARDS ==================== */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.item-card {
+  padding: 0 !important;
+  gap: 0 !important;
+  border-radius: 20px !important;
+  border: 1px solid var(--border-subtle) !important;
+  background: var(--bg-card) !important;
+  box-shadow: 0 2px 6px rgba(10, 10, 14, 0.03), 0 12px 28px rgba(10, 10, 14, 0.045) !important;
+  transition: transform 0.34s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease, box-shadow 0.34s ease !important;
+}
+
+.item-card::before {
+  display: none !important;
+}
+
+.item-card:hover {
+  transform: translateY(-6px) !important;
+  border-color: var(--gold-border) !important;
+  box-shadow: 0 16px 40px rgba(10, 10, 14, 0.11), 0 0 0 1px rgba(200, 146, 0, 0.22) !important;
+}
+
+.item-card.vip-card {
+  border-color: rgba(200, 146, 0, 0.42) !important;
+  box-shadow: 0 4px 14px rgba(10, 10, 14, 0.06), 0 14px 34px rgba(200, 146, 0, 0.09) !important;
+}
+
+.item-card.vip-card:hover {
+  border-color: #C89200 !important;
+  box-shadow: 0 20px 48px rgba(10, 10, 14, 0.15), 0 0 0 1.5px rgba(245, 197, 24, 0.55) !important;
+}
+
+/* Architectural Visual Showcase Cover inside Every Card */
+.card-cover {
+  position: relative;
+  height: 98px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-subtle);
+  background:
+    radial-gradient(circle at 88% 18%, rgba(200, 146, 0, 0.14), transparent 55%),
+    linear-gradient(135deg, #FAFAF6 0%, #F1EFE7 100%);
+}
+
+[data-theme="dark"] .card-cover {
+  background:
+    radial-gradient(circle at 88% 18%, rgba(245, 197, 24, 0.14), transparent 55%),
+    linear-gradient(135deg, #12121A 0%, #191924 100%);
+}
+
+.card-cover::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(11, 11, 15, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 11, 15, 0.045) 1px, transparent 1px);
+  background-size: 20px 20px;
+  pointer-events: none;
+}
+
+[data-theme="dark"] .card-cover::before {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+}
+
+/* Luxury Obsidian + Gold Foil Cover for PRO VIP Products */
+.item-card.vip-card .card-cover {
+  background:
+    radial-gradient(circle at 88% 15%, rgba(245, 197, 24, 0.28), transparent 52%),
+    radial-gradient(circle at 10% 95%, rgba(245, 197, 24, 0.14), transparent 45%),
+    linear-gradient(135deg, #0B0B10 0%, #1B1710 62%, #111117 100%);
+  border-bottom-color: rgba(245, 197, 24, 0.28);
+}
+
+.item-card.vip-card .card-cover::before {
+  background-image:
+    linear-gradient(rgba(245, 197, 24, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 197, 24, 0.08) 1px, transparent 1px);
+}
+
+.cover-top {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cover-bottom {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.cover-medallion {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  color: var(--gold);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(10, 10, 14, 0.06);
+  transition: transform 0.3s ease;
+}
+
+.item-card:hover .cover-medallion {
+  transform: scale(1.06) rotate(-3deg);
+}
+
+.item-card.vip-card .cover-medallion {
+  background: rgba(245, 197, 24, 0.14);
+  border-color: rgba(245, 197, 24, 0.5);
+  color: #F5C518;
+}
+
+.cover-domain-meta {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cover-domain-name {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.item-card.vip-card .cover-domain-name {
+  color: #F5C518;
+}
+
+.cover-sub-id {
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  color: var(--text-muted);
+}
+
+.item-card.vip-card .cover-sub-id {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.access-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.access-pill.free {
+  background: rgba(11, 11, 15, 0.06);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+}
+
+[data-theme="dark"] .access-pill.free {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.access-pill.vip {
+  background: linear-gradient(135deg, #FFE066 0%, #F5C518 65%, #D99B00 100%);
+  color: #060608;
+  border: 1px solid rgba(255, 232, 130, 0.8);
+  box-shadow: 0 3px 12px rgba(245, 197, 24, 0.35);
+}
+
+.access-pill.vip-unlocked {
+  background: rgba(22, 163, 74, 0.16);
+  color: #4ADE80;
+  border: 1px solid rgba(74, 222, 128, 0.45);
+}
+
+.item-card.vip-card .bookmark-btn {
+  border-color: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.item-card.vip-card .bookmark-btn:hover,
+.item-card.vip-card .bookmark-btn.saved {
+  border-color: #F5C518;
+  background: rgba(245, 197, 24, 0.18);
+  color: #F5C518;
+}
+
+.card-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  flex: 1;
+}
+
+.card-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.018em;
+  line-height: 1.32;
+  color: var(--text-primary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-summary {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.54;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex: 1;
+}
+
+.card-metrics-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: 11px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+}
+
+.card-metrics-bar .metric-grp {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.card-metrics-bar .star-accent {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.btn-inspect {
+  height: 41px !important;
+  border-radius: 11px !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-inspect.vip-cta {
+  background: linear-gradient(135deg, #0B0B10 0%, #241D0B 100%) !important;
+  color: #F5C518 !important;
+  border: 1px solid rgba(245, 197, 24, 0.5) !important;
+}
+
+.btn-inspect.vip-cta:hover {
+  background: linear-gradient(135deg, #FFE066 0%, #F5C518 75%) !important;
+  color: #060608 !important;
+}
+
+.btn-card-sub {
+  height: 41px !important;
+  border-radius: 11px !important;
+}
+
+/* ==================== HYPER-ANIMATED ZALO FLOATING CONCIERGE DOCK ==================== */
+.zalo-dock {
+  position: fixed;
+  left: 22px;
+  bottom: 22px;
+  z-index: 260;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.zalo-fab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  padding: 6px;
+  border-radius: 999px;
+  background: #0B0B10;
+  color: #FFFFFF;
+  box-shadow: 0 14px 36px rgba(11, 11, 15, 0.34), 0 0 0 1px rgba(245, 197, 24, 0.45);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), padding 0.38s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+  cursor: pointer;
+}
+
+.zalo-fab:hover,
+.zalo-dock.open .zalo-fab {
+  padding-right: 18px;
+  gap: 11px;
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 20px 44px rgba(11, 11, 15, 0.42), 0 0 0 1.5px #F5C518;
+}
+
+.zalo-wave {
+  position: absolute;
+  left: 6px;
+  top: 6px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(245, 197, 24, 0.7);
+  pointer-events: none;
+  animation: zaloSonar 2.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.zalo-wave.wave-2 {
+  border-color: rgba(0, 104, 255, 0.55);
+  animation-delay: 1.3s;
+}
+
+@keyframes zaloSonar {
+  0% { transform: scale(1); opacity: 0.85; }
+  100% { transform: scale(1.95); opacity: 0; }
+}
+
+.zalo-orbit {
+  position: absolute;
+  left: 3px;
+  top: 3px;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, #F5C518, #0068FF, #FFFFFF, #F5C518);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2.5px), #000 calc(100% - 2px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 2.5px), #000 calc(100% - 2px));
+  animation: zaloSpin 3.4s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes zaloSpin {
+  to { transform: rotate(360deg); }
+}
+
+.zalo-core {
+  position: relative;
+  z-index: 2;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0068FF 0%, #0047B3 65%, #0B0B10 100%);
+  color: #FFFFFF;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.4);
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.zalo-fab:hover .zalo-core {
+  transform: rotate(-8deg) scale(1.06);
+}
+
+.zalo-svg-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.zalo-fab-label {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  max-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: max-width 0.38s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease;
+}
+
+.zalo-fab:hover .zalo-fab-label,
+.zalo-dock.open .zalo-fab-label {
+  max-width: 170px;
+  opacity: 1;
+}
+
+.zalo-fab-label strong {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  color: #F5C518;
+  line-height: 1.15;
+}
+
+.zalo-fab-label small {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+/* Zalo Concierge Popover Card */
+.zalo-popover {
+  width: 318px;
+  max-width: calc(100vw - 36px);
+  border-radius: 18px;
+  background: var(--bg-card);
+  border: 1px solid var(--gold-border);
+  box-shadow: 0 24px 60px rgba(10, 10, 14, 0.24), 0 0 0 1px rgba(245, 197, 24, 0.18);
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(14px) scale(0.94);
+  pointer-events: none;
+  transform-origin: bottom left;
+  transition: opacity 0.28s ease, transform 0.34s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.zalo-dock.open .zalo-popover {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.zalo-pop-head {
+  padding: 13px 16px;
+  background: linear-gradient(135deg, #0B0B10 0%, #1F1909 100%);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.zalo-pop-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #F5C518;
+}
+
+.zalo-live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22C55E;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.25);
+}
+
+.zalo-pop-close {
+  color: rgba(255, 255, 255, 0.7);
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+}
+
+.zalo-pop-close:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #FFFFFF;
+}
+
+.zalo-pop-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.zalo-pop-body h4 {
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 800;
+}
+
+.zalo-pop-body p {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.zalo-phone-box {
+  padding: 11px 13px;
+  border-radius: 12px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.zalo-phone-lbl {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.zalo-phone-num {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--gold);
+  letter-spacing: 0.02em;
+}
+
+.zalo-pop-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.zalo-cta-link {
+  height: 42px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #0068FF 0%, #004EC2 100%);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.83rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 8px 20px rgba(0, 104, 255, 0.28);
+  transition: transform 0.22s ease, filter 0.22s ease;
+}
+
+.zalo-cta-link:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+}
+
+/* ==================== COMPACT MODALS, AUTH, VIP GATE & REVIEWS ==================== */
+.modal-compact {
+  max-width: 520px !important;
+}
+
+.auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 16px;
+}
+
+.auth-tab-btn {
+  height: 38px;
+  border-radius: 9px;
+  font-size: 0.83rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  transition: all var(--transition);
+}
+
+.auth-tab-btn.active {
+  background: var(--surface-contrast);
+  color: var(--surface-contrast-text);
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 13px;
+}
+
+.form-field label {
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  border-radius: 11px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  padding: 10px 13px;
+  font-size: 0.88rem;
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(200, 146, 0, 0.16);
+}
+
+.form-textarea {
+  min-height: 92px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.form-error {
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: rgba(220, 38, 38, 0.1);
+  border: 1px solid rgba(220, 38, 38, 0.35);
+  color: #DC2626;
+  font-size: 0.81rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.form-success {
+  padding: 10px 13px;
+  border-radius: 10px;
+  background: rgba(22, 163, 74, 0.1);
+  border: 1px solid rgba(22, 163, 74, 0.35);
+  color: #15803D;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+[data-theme="dark"] .form-success { color: #4ADE80; }
+
+/* VIP Lock Gate inside Full Skill / Prompt Pages */
+.vip-lock-gate {
+  border-radius: 18px;
+  border: 1.5px solid rgba(200, 146, 0, 0.55);
+  background:
+    radial-gradient(circle at 85% 15%, rgba(245, 197, 24, 0.18), transparent 55%),
+    linear-gradient(145deg, #0B0B10 0%, #1B160B 100%);
+  color: #FAFAFA;
+  padding: 28px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.vip-lock-gate h3 {
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: #F5C518;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vip-lock-gate p {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.84);
+  line-height: 1.6;
+}
+
+.vip-perks-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.vip-perk-item {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(245, 197, 24, 0.22);
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vip-gate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+/* Interactive 5-Star Ratings & Reviews Studio */
+.reviews-studio {
+  margin-top: 28px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.reviews-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.star-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.star-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  color: var(--text-muted);
+  display: grid;
+  place-items: center;
+  transition: all 0.2s ease;
+}
+
+.star-btn.lit,
+.star-btn:hover {
+  border-color: var(--gold);
+  background: var(--gold-soft);
+  color: var(--gold);
+  transform: scale(1.08);
+}
+
+.star-btn.lit svg {
+  fill: var(--gold);
+}
+
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.review-item {
+  padding: 15px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.review-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.review-author {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 700;
+  font-size: 0.86rem;
+}
+
+.review-stars-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--gold);
+}
+
+.review-stars-inline svg.filled {
+  fill: var(--gold);
+}
+
+.community-grid {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.upvote-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  transition: all var(--transition);
+}
+
+.upvote-btn:hover,
+.upvote-btn.voted {
+  border-color: var(--gold);
+  background: var(--gold-soft);
+  color: var(--gold);
+}
+
+@media (max-width: 1120px) {
+  .v7-search-grid { grid-template-columns: 1fr 1fr !important; }
+  .v7-search-grid .search-input-wrap { grid-column: 1 / -1; }
+  .community-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 680px) {
+  .vip-perks-grid { grid-template-columns: 1fr; }
+  .zalo-dock { left: 14px; bottom: 14px; }
+}

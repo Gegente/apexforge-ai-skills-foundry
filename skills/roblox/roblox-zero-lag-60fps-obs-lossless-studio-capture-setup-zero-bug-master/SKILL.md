@@ -1,7 +1,7 @@
 ---
 name: roblox-zero-lag-60fps-obs-lossless-studio-capture-setup-zero-bug-master
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Zero-Lag 60fps OBS Lossless Studio Capture Setup (Roblox Video & VFX) theo chuẩn Zero-Bug Master. Tích hợp 4 siêu lệnh (/director-cut, /impact-frame, /vfx-burst, /blender-gfx), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0898
+id: SKL-1018
 domain: Roblox Video & VFX
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # ZERO-LAG 60FPS OBS LOSSLESS STUDIO CAPTURE SETUP — ZERO-BUG MASTER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0898 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1018 | PRO TIER)**
 > Lĩnh vực: **Roblox Video & VFX** | Stack thực thi: `Roblox Studio + Luau Strict + Moon Animator 2 + Future Lighting + Blender 4.2 Cycles`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

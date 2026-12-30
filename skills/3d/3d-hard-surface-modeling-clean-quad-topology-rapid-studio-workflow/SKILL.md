@@ -1,7 +1,7 @@
 ---
 name: 3d-hard-surface-modeling-clean-quad-topology-rapid-studio-workflow
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Hard-Surface Modeling & Clean Quad Topology (3D, Blender & CAD) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/bpy-scene, /geo-nodes, /pbr-gold, /pack-glb), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1623
+id: SKL-1893
 domain: 3D, Blender & CAD
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # HARD-SURFACE MODELING & CLEAN QUAD TOPOLOGY — RAPID STUDIO WORKFLOW
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1623 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1893 | ELITE TIER)**
 > Lĩnh vực: **3D, Blender & CAD** | Stack thực thi: `Blender 4.2 bpy + Cycles AgX + CadQuery + glTF-Transform`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

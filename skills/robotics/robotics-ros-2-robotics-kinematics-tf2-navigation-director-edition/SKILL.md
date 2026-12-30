@@ -1,7 +1,7 @@
 ---
 name: robotics-ros-2-robotics-kinematics-tf2-navigation-director-edition
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về ROS 2 Robotics Kinematics, TF2 & Navigation (Hardware & Robotics) theo chuẩn Director Edition. Tích hợp 4 siêu lệnh (/esp32-fw, /pid-tune, /ros2-node, /bom-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3127
+id: SKL-3507
 domain: Hardware & Robotics
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # ROS 2 ROBOTICS KINEMATICS, TF2 & NAVIGATION — DIRECTOR EDITION
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3127 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3507 | ELITE TIER)**
 > Lĩnh vực: **Hardware & Robotics** | Stack thực thi: `PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

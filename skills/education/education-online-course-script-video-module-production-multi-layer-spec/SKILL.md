@@ -1,7 +1,7 @@
 ---
 name: education-online-course-script-video-module-production-multi-layer-spec
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Online Course Script & Video Module Production (Education & Courses) theo chuẩn Multi-Layer Spec. Tích hợp 4 siêu lệnh (/syllabus-pro, /lesson-deck, /quiz-bank, /socratic-tutor), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2940
+id: SKL-3320
 domain: Education & Courses
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # ONLINE COURSE SCRIPT & VIDEO MODULE PRODUCTION — MULTI-LAYER SPEC
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2940 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3320 | PRO TIER)**
 > Lĩnh vực: **Education & Courses** | Stack thực thi: `Bloom Taxonomy + Backward Design + Interactive PPTX`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

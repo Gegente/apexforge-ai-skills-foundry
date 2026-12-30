@@ -1,7 +1,7 @@
 ---
 name: roblox-impact-frames-hitstop-perlin-camera-shake-enterprise-engine
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Impact Frames, Hitstop & Perlin Camera Shake (Roblox Video & VFX) theo chuẩn Enterprise Engine. Tích hợp 4 siêu lệnh (/director-cut, /impact-frame, /vfx-burst, /blender-gfx), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0744
+id: SKL-0864
 domain: Roblox Video & VFX
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # IMPACT FRAMES, HITSTOP & PERLIN CAMERA SHAKE — ENTERPRISE ENGINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0744 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0864 | MASTER TIER)**
 > Lĩnh vực: **Roblox Video & VFX** | Stack thực thi: `Roblox Studio + Luau Strict + Moon Animator 2 + Future Lighting + Blender 4.2 Cycles`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

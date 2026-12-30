@@ -1,7 +1,7 @@
 ---
 name: devops-ci-cd-github-actions-zero-downtime-deployments-zero-bug-master
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về CI/CD GitHub Actions Zero-Downtime Deployments (DevOps & Cloud) theo chuẩn Zero-Bug Master. Tích hợp 4 siêu lệnh (/docker-slim, /ci-deploy, /ps1-automate, /cloud-iac), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2462
+id: SKL-2822
 domain: DevOps & Cloud
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # CI/CD GITHUB ACTIONS ZERO-DOWNTIME DEPLOYMENTS — ZERO-BUG MASTER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2462 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2822 | MASTER TIER)**
 > Lĩnh vực: **DevOps & Cloud** | Stack thực thi: `Docker + GitHub Actions + Terraform + Cloudflare/Vercel`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

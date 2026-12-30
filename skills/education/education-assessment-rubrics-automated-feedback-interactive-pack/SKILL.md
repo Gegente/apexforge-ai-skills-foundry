@@ -1,7 +1,7 @@
 ---
 name: education-assessment-rubrics-automated-feedback-interactive-pack
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Assessment Rubrics & Automated Feedback (Education & Courses) theo chuẩn Interactive Pack. Tích hợp 4 siêu lệnh (/syllabus-pro, /lesson-deck, /quiz-bank, /socratic-tutor), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2945
+id: SKL-3325
 domain: Education & Courses
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # ASSESSMENT RUBRICS & AUTOMATED FEEDBACK — INTERACTIVE PACK
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2945 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3325 | ELITE TIER)**
 > Lĩnh vực: **Education & Courses** | Stack thực thi: `Bloom Taxonomy + Backward Design + Interactive PPTX`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

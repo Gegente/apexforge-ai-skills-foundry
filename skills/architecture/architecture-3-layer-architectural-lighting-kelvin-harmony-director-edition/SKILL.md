@@ -1,7 +1,7 @@
 ---
 name: architecture-3-layer-architectural-lighting-kelvin-harmony-director-edition
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về 3-Layer Architectural Lighting & Kelvin Harmony (Architecture & Interior) theo chuẩn Director Edition. Tích hợp 4 siêu lệnh (/archviz-prompt, /space-plan, /lighting-plan, /material-board), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2898
+id: SKL-3278
 domain: Architecture & Interior
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # 3-LAYER ARCHITECTURAL LIGHTING & KELVIN HARMONY — DIRECTOR EDITION
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2898 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3278 | MASTER TIER)**
 > Lĩnh vực: **Architecture & Interior** | Stack thực thi: `Blender Cycles / D5 Render / SketchUp / Revit`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,7 +1,7 @@
 ---
 name: uiux-vietnamese-typography-scale-diacritic-polish-multi-layer-spec
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Vietnamese Typography Scale & Diacritic Polish (UI/UX & Design) theo chuẩn Multi-Layer Spec. Tích hợp 4 siêu lệnh (/design-tokens, /bento-layout, /ux-audit, /micro-polish), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1325
+id: SKL-1545
 domain: UI/UX & Design
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # VIETNAMESE TYPOGRAPHY SCALE & DIACRITIC POLISH — MULTI-LAYER SPEC
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1325 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1545 | ELITE TIER)**
 > Lĩnh vực: **UI/UX & Design** | Stack thực thi: `CSS Variables + Fluid Clamp + Figma Variables + WCAG AAA`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,6 +1,6 @@
 # APEXFORGE V6 — EDUCATION STUDIO MEGA-PROMPTS (50 Prompts)
 
-# [PRM-1821] [Architect] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2211] [Architect] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -54,7 +54,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1822] [Architect] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2212] [Architect] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -108,7 +108,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1823] [Architect] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2213] [Architect] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -162,7 +162,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1824] [Architect] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2214] [Architect] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -216,7 +216,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1825] [Architect] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2215] [Architect] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -270,7 +270,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1826] [Architect] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2216] [Architect] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -324,7 +324,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1827] [Generator] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2217] [Generator] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -378,7 +378,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1828] [Generator] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2218] [Generator] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -432,7 +432,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1829] [Generator] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2219] [Generator] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -486,7 +486,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1830] [Generator] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2220] [Generator] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -540,7 +540,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1831] [Generator] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2221] [Generator] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -594,7 +594,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1832] [Generator] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2222] [Generator] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -648,7 +648,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1833] [Director] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2223] [Director] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -702,7 +702,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1834] [Director] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2224] [Director] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -756,7 +756,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1835] [Director] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2225] [Director] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -810,7 +810,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1836] [Director] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2226] [Director] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -864,7 +864,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1837] [Director] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2227] [Director] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -918,7 +918,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1838] [Director] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2228] [Director] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -972,7 +972,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1839] [Auditor] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2229] [Auditor] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1026,7 +1026,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1840] [Auditor] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2230] [Auditor] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1080,7 +1080,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1841] [Auditor] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2231] [Auditor] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1134,7 +1134,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1842] [Auditor] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2232] [Auditor] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1188,7 +1188,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1843] [Auditor] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2233] [Auditor] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1242,7 +1242,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1844] [Auditor] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2234] [Auditor] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1296,7 +1296,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1845] [Automator] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2235] [Automator] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1350,7 +1350,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1846] [Automator] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2236] [Automator] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1404,7 +1404,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1847] [Automator] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2237] [Automator] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1458,7 +1458,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1848] [Automator] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2238] [Automator] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1512,7 +1512,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1849] [Automator] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2239] [Automator] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1566,7 +1566,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1850] [Automator] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2240] [Automator] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1620,7 +1620,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1851] [Optimizer] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2241] [Optimizer] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1674,7 +1674,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1852] [Optimizer] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2242] [Optimizer] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1728,7 +1728,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1853] [Optimizer] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2243] [Optimizer] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1782,7 +1782,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1854] [Optimizer] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2244] [Optimizer] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1836,7 +1836,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1855] [Optimizer] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2245] [Optimizer] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1890,7 +1890,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1856] [Optimizer] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2246] [Optimizer] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1944,7 +1944,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1857] [Mentor] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2247] [Mentor] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1998,7 +1998,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1858] [Mentor] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2248] [Mentor] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2052,7 +2052,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1859] [Mentor] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2249] [Mentor] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2106,7 +2106,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1860] [Mentor] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2250] [Mentor] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2160,7 +2160,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1861] [Mentor] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2251] [Mentor] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2214,7 +2214,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1862] [Mentor] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2252] [Mentor] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2268,7 +2268,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1863] [Architect] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2253] [Architect] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2322,7 +2322,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1864] [Architect] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2254] [Architect] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2376,7 +2376,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1865] [Architect] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2255] [Architect] Socratic AI Tutoring & Adaptive Mastery Paths — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2430,7 +2430,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1866] [Architect] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2256] [Architect] Visual Concept Breakdown & Analogy Engine — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2484,7 +2484,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1867] [Architect] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2257] [Architect] Assessment Rubrics & Automated Feedback — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2538,7 +2538,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1868] [Architect] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2258] [Architect] Online Course Script & Video Module Production — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2592,7 +2592,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1869] [Generator] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2259] [Generator] Project-Based Curriculum & Syllabus Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2646,7 +2646,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1870] [Generator] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2260] [Generator] Gamified Classroom Lessons & Interactive Quizzes — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Education & Courses
 - **Toolchain**: Bloom Taxonomy + Backward Design + Interactive PPTX
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint

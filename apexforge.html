@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>APEXFORGE V6 — 3,220+ AI Skills, 2,010+ Studio Mega-Prompts &amp; Auto-Install Foundry</title>
-  <meta name="description" content="APEXFORGE V6 — Siêu kho 3,220+ AI Skills thực chiến tách rời chuẩn SKILL.md, 2,010+ Studio Mega-Prompts chuẩn sản xuất và 48+ Bộ Cài 1-Click cho PowerPoint, Animation, AI Video, Roblox Video &amp; VFX cùng 20 lĩnh vực chuyên sâu." />
+  <title>APEXFORGE V7 — 3,600+ AI Skills, 2,400+ Studio Mega-Prompts &amp; PRO VIP Foundry</title>
+  <meta name="description" content="APEXFORGE V7 — Siêu kho 3,600+ AI Skills tách rời chuẩn SKILL.md, 2,400+ Studio Mega-Prompts chống lỗi, phiên bản PRO VIP độc quyền, tài khoản đánh giá &amp; góp ý và bộ cài tự động 1-Click cho Antigravity, Gemini, Claude &amp; Cursor." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230A0A0E'/%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='none' stroke='%23F5C518' stroke-width='2.5'/%3E%3Cpolygon points='32,12 12,48 52,48' fill='none' stroke='%23F5C518' stroke-width='4' stroke-linejoin='round'/%3E%3Cpolygon points='32,26 22,44 42,44' fill='%23F5C518'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1545,6 +1545,937 @@ body.page-ready .fade-up-init {
   }
 }
 
+
+/* =========================================================================
+   APEXFORGE V7 — LUXURY PRODUCT GALLERY CARDS, HYPER-ANIMATED ZALO DOCK,
+   USER AUTH, 5-STAR REVIEWS, COMMUNITY HUB & PRO VIP LOCK GATE
+   ========================================================================= */
+
+.v7-search-grid {
+  grid-template-columns: 1fr auto auto auto auto !important;
+}
+
+/* Navbar Account & VIP Buttons */
+.vip-nav-btn,
+.account-nav-btn {
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: all var(--transition);
+}
+
+.vip-nav-btn {
+  background: linear-gradient(135deg, rgba(245, 197, 24, 0.16), rgba(200, 146, 0, 0.08));
+  border: 1px solid var(--gold-border);
+  color: var(--gold);
+}
+
+.vip-nav-btn:hover {
+  background: var(--gold);
+  color: #060608;
+  border-color: var(--gold);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(200, 146, 0, 0.25);
+}
+
+.vip-nav-btn.unlocked {
+  background: linear-gradient(135deg, #0B0B0F, #1E1A0E);
+  color: #F5C518;
+  border-color: #F5C518;
+}
+
+.account-nav-btn {
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+}
+
+.account-nav-btn:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  transform: translateY(-1px);
+}
+
+.user-avatar-chip {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0B0B0F, #2A2310);
+  color: #F5C518;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 800;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid rgba(245, 197, 24, 0.65);
+}
+
+/* Shimmer Sweep Micro-Animation for Key Buttons */
+.shimmer-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-btn::after {
+  content: '';
+  position: absolute;
+  top: -40%;
+  left: -60%;
+  width: 45%;
+  height: 180%;
+  background: linear-gradient(105deg, transparent 20%, rgba(255, 255, 255, 0.42) 50%, transparent 80%);
+  transform: skewX(-18deg);
+  transition: left 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.shimmer-btn:hover::after {
+  left: 135%;
+}
+
+/* ==================== V7 LUXURY EDITORIAL PRODUCT CARDS ==================== */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.item-card {
+  padding: 0 !important;
+  gap: 0 !important;
+  border-radius: 20px !important;
+  border: 1px solid var(--border-subtle) !important;
+  background: var(--bg-card) !important;
+  box-shadow: 0 2px 6px rgba(10, 10, 14, 0.03), 0 12px 28px rgba(10, 10, 14, 0.045) !important;
+  transition: transform 0.34s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease, box-shadow 0.34s ease !important;
+}
+
+.item-card::before {
+  display: none !important;
+}
+
+.item-card:hover {
+  transform: translateY(-6px) !important;
+  border-color: var(--gold-border) !important;
+  box-shadow: 0 16px 40px rgba(10, 10, 14, 0.11), 0 0 0 1px rgba(200, 146, 0, 0.22) !important;
+}
+
+.item-card.vip-card {
+  border-color: rgba(200, 146, 0, 0.42) !important;
+  box-shadow: 0 4px 14px rgba(10, 10, 14, 0.06), 0 14px 34px rgba(200, 146, 0, 0.09) !important;
+}
+
+.item-card.vip-card:hover {
+  border-color: #C89200 !important;
+  box-shadow: 0 20px 48px rgba(10, 10, 14, 0.15), 0 0 0 1.5px rgba(245, 197, 24, 0.55) !important;
+}
+
+/* Architectural Visual Showcase Cover inside Every Card */
+.card-cover {
+  position: relative;
+  height: 98px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-subtle);
+  background:
+    radial-gradient(circle at 88% 18%, rgba(200, 146, 0, 0.14), transparent 55%),
+    linear-gradient(135deg, #FAFAF6 0%, #F1EFE7 100%);
+}
+
+[data-theme="dark"] .card-cover {
+  background:
+    radial-gradient(circle at 88% 18%, rgba(245, 197, 24, 0.14), transparent 55%),
+    linear-gradient(135deg, #12121A 0%, #191924 100%);
+}
+
+.card-cover::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(11, 11, 15, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 11, 15, 0.045) 1px, transparent 1px);
+  background-size: 20px 20px;
+  pointer-events: none;
+}
+
+[data-theme="dark"] .card-cover::before {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+}
+
+/* Luxury Obsidian + Gold Foil Cover for PRO VIP Products */
+.item-card.vip-card .card-cover {
+  background:
+    radial-gradient(circle at 88% 15%, rgba(245, 197, 24, 0.28), transparent 52%),
+    radial-gradient(circle at 10% 95%, rgba(245, 197, 24, 0.14), transparent 45%),
+    linear-gradient(135deg, #0B0B10 0%, #1B1710 62%, #111117 100%);
+  border-bottom-color: rgba(245, 197, 24, 0.28);
+}
+
+.item-card.vip-card .card-cover::before {
+  background-image:
+    linear-gradient(rgba(245, 197, 24, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 197, 24, 0.08) 1px, transparent 1px);
+}
+
+.cover-top {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cover-bottom {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.cover-medallion {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  color: var(--gold);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(10, 10, 14, 0.06);
+  transition: transform 0.3s ease;
+}
+
+.item-card:hover .cover-medallion {
+  transform: scale(1.06) rotate(-3deg);
+}
+
+.item-card.vip-card .cover-medallion {
+  background: rgba(245, 197, 24, 0.14);
+  border-color: rgba(245, 197, 24, 0.5);
+  color: #F5C518;
+}
+
+.cover-domain-meta {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cover-domain-name {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.item-card.vip-card .cover-domain-name {
+  color: #F5C518;
+}
+
+.cover-sub-id {
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  color: var(--text-muted);
+}
+
+.item-card.vip-card .cover-sub-id {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.access-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.access-pill.free {
+  background: rgba(11, 11, 15, 0.06);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+}
+
+[data-theme="dark"] .access-pill.free {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.access-pill.vip {
+  background: linear-gradient(135deg, #FFE066 0%, #F5C518 65%, #D99B00 100%);
+  color: #060608;
+  border: 1px solid rgba(255, 232, 130, 0.8);
+  box-shadow: 0 3px 12px rgba(245, 197, 24, 0.35);
+}
+
+.access-pill.vip-unlocked {
+  background: rgba(22, 163, 74, 0.16);
+  color: #4ADE80;
+  border: 1px solid rgba(74, 222, 128, 0.45);
+}
+
+.item-card.vip-card .bookmark-btn {
+  border-color: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.item-card.vip-card .bookmark-btn:hover,
+.item-card.vip-card .bookmark-btn.saved {
+  border-color: #F5C518;
+  background: rgba(245, 197, 24, 0.18);
+  color: #F5C518;
+}
+
+.card-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  flex: 1;
+}
+
+.card-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.018em;
+  line-height: 1.32;
+  color: var(--text-primary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-summary {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.54;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex: 1;
+}
+
+.card-metrics-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: 11px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+}
+
+.card-metrics-bar .metric-grp {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.card-metrics-bar .star-accent {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.btn-inspect {
+  height: 41px !important;
+  border-radius: 11px !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-inspect.vip-cta {
+  background: linear-gradient(135deg, #0B0B10 0%, #241D0B 100%) !important;
+  color: #F5C518 !important;
+  border: 1px solid rgba(245, 197, 24, 0.5) !important;
+}
+
+.btn-inspect.vip-cta:hover {
+  background: linear-gradient(135deg, #FFE066 0%, #F5C518 75%) !important;
+  color: #060608 !important;
+}
+
+.btn-card-sub {
+  height: 41px !important;
+  border-radius: 11px !important;
+}
+
+/* ==================== HYPER-ANIMATED ZALO FLOATING CONCIERGE DOCK ==================== */
+.zalo-dock {
+  position: fixed;
+  left: 22px;
+  bottom: 22px;
+  z-index: 260;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.zalo-fab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  padding: 6px;
+  border-radius: 999px;
+  background: #0B0B10;
+  color: #FFFFFF;
+  box-shadow: 0 14px 36px rgba(11, 11, 15, 0.34), 0 0 0 1px rgba(245, 197, 24, 0.45);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), padding 0.38s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+  cursor: pointer;
+}
+
+.zalo-fab:hover,
+.zalo-dock.open .zalo-fab {
+  padding-right: 18px;
+  gap: 11px;
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 20px 44px rgba(11, 11, 15, 0.42), 0 0 0 1.5px #F5C518;
+}
+
+.zalo-wave {
+  position: absolute;
+  left: 6px;
+  top: 6px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(245, 197, 24, 0.7);
+  pointer-events: none;
+  animation: zaloSonar 2.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.zalo-wave.wave-2 {
+  border-color: rgba(0, 104, 255, 0.55);
+  animation-delay: 1.3s;
+}
+
+@keyframes zaloSonar {
+  0% { transform: scale(1); opacity: 0.85; }
+  100% { transform: scale(1.95); opacity: 0; }
+}
+
+.zalo-orbit {
+  position: absolute;
+  left: 3px;
+  top: 3px;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, #F5C518, #0068FF, #FFFFFF, #F5C518);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2.5px), #000 calc(100% - 2px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 2.5px), #000 calc(100% - 2px));
+  animation: zaloSpin 3.4s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes zaloSpin {
+  to { transform: rotate(360deg); }
+}
+
+.zalo-core {
+  position: relative;
+  z-index: 2;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0068FF 0%, #0047B3 65%, #0B0B10 100%);
+  color: #FFFFFF;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.4);
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.zalo-fab:hover .zalo-core {
+  transform: rotate(-8deg) scale(1.06);
+}
+
+.zalo-svg-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.zalo-fab-label {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  max-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: max-width 0.38s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease;
+}
+
+.zalo-fab:hover .zalo-fab-label,
+.zalo-dock.open .zalo-fab-label {
+  max-width: 170px;
+  opacity: 1;
+}
+
+.zalo-fab-label strong {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  color: #F5C518;
+  line-height: 1.15;
+}
+
+.zalo-fab-label small {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+/* Zalo Concierge Popover Card */
+.zalo-popover {
+  width: 318px;
+  max-width: calc(100vw - 36px);
+  border-radius: 18px;
+  background: var(--bg-card);
+  border: 1px solid var(--gold-border);
+  box-shadow: 0 24px 60px rgba(10, 10, 14, 0.24), 0 0 0 1px rgba(245, 197, 24, 0.18);
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(14px) scale(0.94);
+  pointer-events: none;
+  transform-origin: bottom left;
+  transition: opacity 0.28s ease, transform 0.34s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.zalo-dock.open .zalo-popover {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.zalo-pop-head {
+  padding: 13px 16px;
+  background: linear-gradient(135deg, #0B0B10 0%, #1F1909 100%);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.zalo-pop-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #F5C518;
+}
+
+.zalo-live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22C55E;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.25);
+}
+
+.zalo-pop-close {
+  color: rgba(255, 255, 255, 0.7);
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+}
+
+.zalo-pop-close:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #FFFFFF;
+}
+
+.zalo-pop-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.zalo-pop-body h4 {
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 800;
+}
+
+.zalo-pop-body p {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.zalo-phone-box {
+  padding: 11px 13px;
+  border-radius: 12px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.zalo-phone-lbl {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.zalo-phone-num {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--gold);
+  letter-spacing: 0.02em;
+}
+
+.zalo-pop-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.zalo-cta-link {
+  height: 42px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #0068FF 0%, #004EC2 100%);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.83rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 8px 20px rgba(0, 104, 255, 0.28);
+  transition: transform 0.22s ease, filter 0.22s ease;
+}
+
+.zalo-cta-link:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+}
+
+/* ==================== COMPACT MODALS, AUTH, VIP GATE & REVIEWS ==================== */
+.modal-compact {
+  max-width: 520px !important;
+}
+
+.auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 16px;
+}
+
+.auth-tab-btn {
+  height: 38px;
+  border-radius: 9px;
+  font-size: 0.83rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  transition: all var(--transition);
+}
+
+.auth-tab-btn.active {
+  background: var(--surface-contrast);
+  color: var(--surface-contrast-text);
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 13px;
+}
+
+.form-field label {
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  border-radius: 11px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  padding: 10px 13px;
+  font-size: 0.88rem;
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(200, 146, 0, 0.16);
+}
+
+.form-textarea {
+  min-height: 92px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.form-error {
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: rgba(220, 38, 38, 0.1);
+  border: 1px solid rgba(220, 38, 38, 0.35);
+  color: #DC2626;
+  font-size: 0.81rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.form-success {
+  padding: 10px 13px;
+  border-radius: 10px;
+  background: rgba(22, 163, 74, 0.1);
+  border: 1px solid rgba(22, 163, 74, 0.35);
+  color: #15803D;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+[data-theme="dark"] .form-success { color: #4ADE80; }
+
+/* VIP Lock Gate inside Full Skill / Prompt Pages */
+.vip-lock-gate {
+  border-radius: 18px;
+  border: 1.5px solid rgba(200, 146, 0, 0.55);
+  background:
+    radial-gradient(circle at 85% 15%, rgba(245, 197, 24, 0.18), transparent 55%),
+    linear-gradient(145deg, #0B0B10 0%, #1B160B 100%);
+  color: #FAFAFA;
+  padding: 28px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.vip-lock-gate h3 {
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: #F5C518;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vip-lock-gate p {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.84);
+  line-height: 1.6;
+}
+
+.vip-perks-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.vip-perk-item {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(245, 197, 24, 0.22);
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vip-gate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+/* Interactive 5-Star Ratings & Reviews Studio */
+.reviews-studio {
+  margin-top: 28px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.reviews-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.star-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.star-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  color: var(--text-muted);
+  display: grid;
+  place-items: center;
+  transition: all 0.2s ease;
+}
+
+.star-btn.lit,
+.star-btn:hover {
+  border-color: var(--gold);
+  background: var(--gold-soft);
+  color: var(--gold);
+  transform: scale(1.08);
+}
+
+.star-btn.lit svg {
+  fill: var(--gold);
+}
+
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.review-item {
+  padding: 15px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.review-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.review-author {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 700;
+  font-size: 0.86rem;
+}
+
+.review-stars-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--gold);
+}
+
+.review-stars-inline svg.filled {
+  fill: var(--gold);
+}
+
+.community-grid {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.upvote-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  transition: all var(--transition);
+}
+
+.upvote-btn:hover,
+.upvote-btn.voted {
+  border-color: var(--gold);
+  background: var(--gold-soft);
+  color: var(--gold);
+}
+
+@media (max-width: 1120px) {
+  .v7-search-grid { grid-template-columns: 1fr 1fr !important; }
+  .v7-search-grid .search-input-wrap { grid-column: 1 / -1; }
+  .community-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 680px) {
+  .vip-perks-grid { grid-template-columns: 1fr; }
+  .zalo-dock { left: 14px; bottom: 14px; }
+}
+
   </style>
 </head>
 <body>
@@ -1558,7 +2489,7 @@ body.page-ready .fade-up-init {
     </div>
     <div class="preloader-brand">APEX<span>FORGE</span></div>
     <div class="preloader-bar-wrap"><div class="preloader-bar-fill" id="preloaderFill"></div></div>
-    <div class="preloader-meta" id="preloaderMeta">INITIALIZING 3,220 SKILLS • 2,010 PROMPTS • 0%</div>
+    <div class="preloader-meta" id="preloaderMeta">INITIALIZING 3,600 SKILLS • 2,400 PROMPTS • V7 STUDIO • 0%</div>
   </div>
 
   <!-- ==================== STICKY NAVBAR (ONLY STICKY BAR!) ==================== -->
@@ -1580,18 +2511,22 @@ body.page-ready .fade-up-init {
       <nav class="nav-tabs" aria-label="Primary sections">
         <button class="nav-tab active" data-view="skills">
           <span data-i18n="tabSkills">Thư Viện Skills</span>
-          <span class="tab-pill" id="navSkillCount">3,220</span>
+          <span class="tab-pill" id="navSkillCount">3,600</span>
         </button>
         <button class="nav-tab" data-view="prompts">
           <span data-i18n="tabPrompts">Siêu Prompts</span>
-          <span class="tab-pill" id="navPromptCount">2,010</span>
+          <span class="tab-pill" id="navPromptCount">2,400</span>
         </button>
         <button class="nav-tab" data-view="installers">
-          <span data-i18n="tabInstallers">Bộ Cài Skill</span>
+          <span data-i18n="tabInstallers">Bộ Cài</span>
           <span class="tab-pill" id="navKitCount">48</span>
         </button>
+        <button class="nav-tab" data-view="community">
+          <span data-i18n="tabCommunity">Cộng Đồng</span>
+          <span class="tab-pill" id="navCommunityCount">6</span>
+        </button>
         <button class="nav-tab" data-view="guide">
-          <span data-i18n="tabGuide">Hướng Dẫn Cài</span>
+          <span data-i18n="tabGuide">Hướng Dẫn</span>
         </button>
         <button class="nav-tab" data-view="saved">
           <span data-i18n="tabSaved">Đã Lưu</span>
@@ -1600,6 +2535,14 @@ body.page-ready .fade-up-init {
       </nav>
 
       <div class="nav-actions">
+        <button class="vip-nav-btn" id="openVipModalBtn" title="Kích hoạt hoặc mua mã PRO VIP">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+          <span id="vipNavLabel">Mã VIP</span>
+        </button>
+        <button class="account-nav-btn" id="accountNavBtn" title="Tài khoản, Đánh giá &amp; Góp ý">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span id="accountNavLabel">Đăng Nhập</span>
+        </button>
         <button class="icon-btn" id="langToggleBtn" title="Switch Vietnamese / English">
           <svg class="ui-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
           <span id="langLabel">VI</span>
@@ -1609,7 +2552,6 @@ body.page-ready .fade-up-init {
         </button>
         <button class="stack-btn" id="openStackBtn">
           <svg class="ui-icon" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
-          <span data-i18n="stackBtn">Bộ Cài Của Tôi</span>
           <span class="stack-count" id="stackCountBadge">0</span>
         </button>
       </div>
@@ -1617,11 +2559,12 @@ body.page-ready .fade-up-init {
   </header>
 
   <div class="mobile-tabs">
-    <button class="nav-tab active" data-view="skills"><span data-i18n="tabSkills">Skills</span> <span class="tab-pill">3,220</span></button>
-    <button class="nav-tab" data-view="prompts"><span data-i18n="tabPrompts">Prompts</span> <span class="tab-pill">2,010</span></button>
-    <button class="nav-tab" data-view="installers"><span data-i18n="tabInstallers">Bộ Cài</span> <span class="tab-pill">48</span></button>
-    <button class="nav-tab" data-view="guide"><span data-i18n="tabGuide">Hướng Dẫn Cài</span></button>
-    <button class="nav-tab" data-view="saved"><span data-i18n="tabSaved">Đã Lưu</span></button>
+    <button class="nav-tab active" data-view="skills"><span>Skills</span> <span class="tab-pill">3,600</span></button>
+    <button class="nav-tab" data-view="prompts"><span>Prompts</span> <span class="tab-pill">2,400</span></button>
+    <button class="nav-tab" data-view="installers"><span>Bộ Cài</span> <span class="tab-pill">48</span></button>
+    <button class="nav-tab" data-view="community"><span>Cộng Đồng</span></button>
+    <button class="nav-tab" data-view="guide"><span>Hướng Dẫn</span></button>
+    <button class="nav-tab" data-view="saved"><span>Đã Lưu</span></button>
   </div>
 
   <!-- ==================== MAIN HOME / CATALOG VIEW ==================== -->
@@ -1633,28 +2576,28 @@ body.page-ready .fade-up-init {
         <div>
           <div class="hero-eyebrow fade-up-init">
             <span class="pulse-dot"></span>
-            <span data-i18n="heroBadge">APEXFORGE V6.0 • STUDIO-VERIFIED AI FOUNDRY</span>
+            <span data-i18n="heroBadge">APEXFORGE V7.0 • LUXURY AI SKILL &amp; PRO VIP FOUNDRY</span>
           </div>
           <h1 class="hero-title" id="heroTitle">
-            <span class="reveal-mask"><span class="reveal-line reveal-d1">Kho <span class="gold-shimmer">3,220+ AI Skills</span></span></span><br />
-            <span class="reveal-mask"><span class="reveal-line reveal-d2"><span class="white-highlight">2,010+ Siêu Prompts</span> &amp;</span></span><br />
-            <span class="reveal-mask"><span class="reveal-line reveal-d3">Tự Động Cài Chuẩn AI</span></span>
+            <span class="reveal-mask"><span class="reveal-line reveal-d1">Kho <span class="gold-shimmer">3,600+ AI Skills</span></span></span><br />
+            <span class="reveal-mask"><span class="reveal-line reveal-d2"><span class="white-highlight">2,400+ Siêu Prompts</span> &amp;</span></span><br />
+            <span class="reveal-mask"><span class="reveal-line reveal-d3">Phiên Bản PRO VIP</span></span>
           </h1>
           <p class="hero-desc fade-up-init delay-2" data-i18n="heroDesc">
-            Mỗi bộ skill và prompt được chế tác ở tiêu chuẩn <strong>sản xuất thực chiến không lỗi</strong>: khóa cứng thông số kỹ thuật, mã nguồn chạy thật, hàng rào chống lỗi, <strong>4 Siêu Lệnh (/command)</strong> và hướng dẫn tự động cài cho <strong>Antigravity, Google Gemini, Claude Code &amp; Cursor</strong> trên toàn bộ 24 lĩnh vực.
+            Mỗi bộ skill và prompt được chế tác theo chuẩn <strong>sản xuất thực chiến không lỗi</strong>: khóa cứng thông số kỹ thuật, mã nguồn chạy thật, hàng rào chống lỗi, <strong>4 Siêu Lệnh (/command)</strong> cùng hệ sinh thái <strong>PRO VIP Độc Quyền</strong>, tài khoản đánh giá &amp; góp ý cho <strong>Antigravity, Gemini, Claude Code &amp; Cursor</strong>.
           </p>
           <div class="hero-cta-row fade-up-init delay-3">
-            <button class="btn-primary" id="ctaExploreSkills">
+            <button class="btn-primary shimmer-btn" id="ctaExploreSkills">
               <svg class="ui-icon" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-              <span data-i18n="ctaSkills">Khám Phá 3,220 Skills</span>
+              <span data-i18n="ctaSkills">Khám Phá 3,600 Skills</span>
             </button>
-            <button class="btn-contrast" id="ctaExplorePrompts">
+            <button class="btn-contrast shimmer-btn" id="ctaExplorePrompts">
               <svg class="ui-icon" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-              <span data-i18n="ctaPrompts">Mở 2,010 Prompts</span>
+              <span data-i18n="ctaPrompts">Mở 2,400 Prompts</span>
             </button>
-            <button class="btn-outline" id="ctaOpenGuide">
-              <svg class="ui-icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-              <span data-i18n="ctaGuide">Hướng Dẫn Cài &amp; Test AI</span>
+            <button class="btn-outline" id="ctaOpenVip">
+              <svg class="ui-icon" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span>Kích Hoạt PRO VIP</span>
             </button>
           </div>
           <div class="compat-strip fade-up-init delay-4">
@@ -1670,23 +2613,23 @@ body.page-ready .fade-up-init {
         <div class="hero-bento fade-up-init delay-2">
           <div class="metric-card gold-card">
             <div class="metric-label" data-i18n="mSkillsLbl">Bộ Skill Tách Rời</div>
-            <div class="metric-value count-up" id="heroSkillStat" data-target="3220">0</div>
-            <div class="metric-sub" data-i18n="mSkillsSub">Kèm Siêu Lệnh + Code + Prompt</div>
+            <div class="metric-value count-up" id="heroSkillStat" data-target="3600">0</div>
+            <div class="metric-sub" data-i18n="mSkillsSub">Free Studio + 600 PRO VIP</div>
           </div>
           <div class="metric-card white-card">
             <div class="metric-label" data-i18n="mPromptsLbl">Studio Mega-Prompts</div>
-            <div class="metric-value count-up" id="heroPromptStat" data-target="2010">0</div>
-            <div class="metric-sub" data-i18n="mPromptsSub">Chuẩn sản xuất không lỗi</div>
+            <div class="metric-value count-up" id="heroPromptStat" data-target="2400">0</div>
+            <div class="metric-sub" data-i18n="mPromptsSub">Chuẩn 7-9 tầng không lỗi</div>
           </div>
           <div class="metric-card span-2">
-            <div class="metric-label" data-i18n="mCoreLbl">24 Lĩnh Vực Toàn Diện • 48 Bộ Cài 1-Click</div>
-            <div class="metric-value" style="font-size:1.34rem;">PowerPoint • Animation • AI Video • Roblox Video &amp; 20 Ngành Khác</div>
+            <div class="metric-label" data-i18n="mCoreLbl">24 Lĩnh Vực Toàn Diện • 48 Bộ Cài • Hỗ Trợ Zalo 0969.283.163</div>
+            <div class="metric-value" style="font-size:1.3rem;">PowerPoint • Animation • AI Video • Roblox Video &amp; 20 Ngành Khác</div>
             <div class="spotlight-pills">
-              <span class="mini-tag">240 PowerPoint</span>
-              <span class="mini-tag">220 Animation</span>
-              <span class="mini-tag">220 AI Video</span>
-              <span class="mini-tag">420 Roblox Video &amp; Luau</span>
-              <span class="mini-tag">+2,120 Đa Ngành</span>
+              <span class="mini-tag">280 PowerPoint</span>
+              <span class="mini-tag">260 Animation</span>
+              <span class="mini-tag">260 AI Video</span>
+              <span class="mini-tag">490 Roblox Video &amp; Luau</span>
+              <span class="mini-tag">+2,310 Đa Ngành</span>
             </div>
           </div>
         </div>
@@ -1703,7 +2646,7 @@ body.page-ready .fade-up-init {
           </div>
           <button class="mini-btn" id="resetFiltersTopBtn">
             <svg class="ui-icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
-            <span data-i18n="showAllDomains">Xem Tất Cả 24 Lĩnh Vực (3,220 Skills)</span>
+            <span data-i18n="showAllDomains">Xem Tất Cả 24 Lĩnh Vực (3,600 Skills)</span>
           </button>
         </div>
         <div class="pillars-grid" id="pillarsGrid"></div>
@@ -1713,17 +2656,23 @@ body.page-ready .fade-up-init {
     <!-- NON-STICKY SEARCH BAR & 24-DOMAIN MAP -->
     <section class="controls-shell" id="catalogControls">
       <div class="container">
-        <div class="search-bar-row">
+        <div class="search-bar-row v7-search-grid">
           <div class="search-input-wrap">
             <svg class="search-icon ui-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-            <input type="text" id="searchInput" class="search-input" placeholder="Tìm trong 3,220 Skills &amp; 2,010 Prompts (VD: PowerPoint Morph, Roblox VFX, /cutscene, FFmpeg, GSAP, Bảo mật, Excel...)" />
+            <input type="text" id="searchInput" class="search-input" placeholder="Tìm trong 3,600 Skills &amp; 2,400 Prompts (VD: PowerPoint Morph, Roblox Domain, Veo 3, PRO VIP, GSAP, Bảo mật...)" />
             <span class="search-kbd">Ctrl + K</span>
           </div>
 
+          <select id="accessFilter" class="filter-select" aria-label="Filter by Free or VIP">
+            <option value="all">Tất Cả (Free + PRO VIP)</option>
+            <option value="free">Miễn Phí (Free Studio)</option>
+            <option value="vip">Độc Quyền (PRO VIP)</option>
+          </select>
+
           <select id="tierFilter" class="filter-select" aria-label="Filter by tier">
             <option value="all">Mọi Cấp Độ (All Tiers)</option>
-            <option value="APEX">APEX (Flagship + Bộ Prompt)</option>
-            <option value="MASTER">MASTER (Chuyên Gia + Prompt)</option>
+            <option value="APEX">APEX (Flagship + Prompt)</option>
+            <option value="MASTER">MASTER (Chuyên Gia)</option>
             <option value="ELITE">ELITE (Nâng Cao)</option>
             <option value="PRO">PRO (Thực Chiến)</option>
           </select>
@@ -1738,7 +2687,8 @@ body.page-ready .fade-up-init {
           </select>
 
           <select id="sortFilter" class="filter-select" aria-label="Sort items">
-            <option value="featured">Ưu Tiên Siêu Đỉnh (Flagship)</option>
+            <option value="featured">Ưu Tiên Siêu Đỉnh</option>
+            <option value="vip_first">PRO VIP Lên Đầu</option>
             <option value="popular">Nhiều Lượt Cài Nhất</option>
             <option value="rating">Đánh Giá Cao Nhất</option>
             <option value="newest">Mã Mới Nhất</option>
@@ -1755,9 +2705,13 @@ body.page-ready .fade-up-init {
         <div class="results-toolbar">
           <div class="results-summary" id="resultsSummary"></div>
           <div class="quick-actions-row">
+            <button class="mini-btn" id="quickFilterVipBtn">
+              <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <span>Lọc PRO VIP</span>
+            </button>
             <button class="mini-btn" id="quickAddPageBtn">
               <svg class="ui-icon" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-              <span>Thêm Trang Này Vào Bộ Cài</span>
+              <span>Thêm Free Trang Này Vào Stack</span>
             </button>
             <button class="mini-btn" id="exportCatalogJsonBtn">
               <svg class="ui-icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -1771,26 +2725,30 @@ body.page-ready .fade-up-init {
     </main>
   </div>
 
-  <!-- ==================== DEDICATED FULL-PAGE VIEW (SKILL / PROMPT / GUIDE) ==================== -->
+  <!-- ==================== DEDICATED FULL-PAGE VIEW (SKILL / PROMPT / GUIDE / COMMUNITY) ==================== -->
   <section id="dedicatedPageShell" class="detail-page" style="display:none;"></section>
 
   <!-- ==================== FOOTER ==================== -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <div class="brand-name" style="font-size:1.1rem;">APEX<span>FORGE</span> V6</div>
+        <div class="brand-name" style="font-size:1.1rem;">APEX<span>FORGE</span> V7</div>
         <p style="font-size:0.82rem; color:var(--text-muted); margin-top:4px;" data-i18n="footerCopy">
-          3,220+ Executable AI Skills • 2,010+ Studio Mega-Prompts • 48+ 1-Click Installers • Auto-Install for Antigravity &amp; Gemini.
+          3,600+ Executable AI Skills • 2,400+ Studio Mega-Prompts • PRO VIP Edition • Hỗ trợ &amp; Mua Mã VIP qua Zalo: 0969.283.163.
         </p>
       </div>
       <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a class="mini-btn" href="https://zalo.me/0969283163" target="_blank" rel="noopener">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span>Zalo: 0969.283.163</span>
+        </a>
         <button class="mini-btn" id="footerGuideBtn">
           <svg class="ui-icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
           <span>Hướng Dẫn Cài Skill</span>
         </button>
         <button class="mini-btn" id="footerDownloadStarterBtn">
           <svg class="ui-icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          <span>Tải Starter Pack 30 APEX Skills (.ps1)</span>
+          <span>Tải Starter Pack Free (.ps1)</span>
         </button>
         <button class="mini-btn" id="footerBackTopBtn">
           <svg class="ui-icon" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
@@ -1799,6 +2757,93 @@ body.page-ready .fade-up-init {
       </div>
     </div>
   </footer>
+
+  <!-- ==================== LUXURY ANIMATED ZALO CONCIERGE DOCK (0969.283.163) ==================== -->
+  <div class="zalo-dock" id="zaloDock">
+    <div class="zalo-popover" id="zaloPopover" aria-hidden="true">
+      <div class="zalo-pop-head">
+        <div class="zalo-pop-badge">
+          <span class="zalo-live-dot"></span>
+          <span>ZALO HỖ TRỢ TRỰC TIẾP</span>
+        </div>
+        <button class="zalo-pop-close" id="closeZaloPopBtn" aria-label="Đóng">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="zalo-pop-body">
+        <h4>Mua Mã Kích Hoạt PRO VIP</h4>
+        <p>Mở khóa trọn đời toàn bộ <strong>600+ PRO VIP Skills</strong> &amp; <strong>400+ Mega-Prompts Độc Quyền</strong> chuẩn thương mại cao cấp nhất.</p>
+        <div class="zalo-phone-box">
+          <div>
+            <div class="zalo-phone-lbl">ZALO CHÍNH CHỦ</div>
+            <div class="zalo-phone-num">0969.283.163</div>
+          </div>
+          <button class="mini-btn" id="copyZaloPhoneBtn" title="Copy số Zalo">
+            <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span>Copy</span>
+          </button>
+        </div>
+        <div class="zalo-pop-actions">
+          <a class="zalo-cta-link shimmer-btn" href="https://zalo.me/0969283163" target="_blank" rel="noopener">
+            <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <span>Nhắn Zalo Ngay (0969283163)</span>
+          </a>
+          <button class="btn-sm-outline btn-full" id="zaloOpenVipKeyBtn" style="justify-content:center; height:38px;">
+            <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+            <span>Đã Có Mã? Nhập Kích Hoạt Ngay</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <button class="zalo-fab" id="zaloFabBtn" aria-label="Liên hệ Zalo 0969283163">
+      <span class="zalo-wave wave-1" aria-hidden="true"></span>
+      <span class="zalo-wave wave-2" aria-hidden="true"></span>
+      <span class="zalo-orbit" aria-hidden="true"></span>
+      <span class="zalo-core">
+        <svg class="zalo-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          <polyline points="8.5 9.5 15.5 9.5 8.5 15.5 15.5 15.5"/>
+        </svg>
+      </span>
+      <span class="zalo-fab-label">
+        <strong>Zalo VIP Support</strong>
+        <small>0969.283.163</small>
+      </span>
+    </button>
+  </div>
+
+  <!-- ==================== USER ACCOUNT & AUTH MODAL ==================== -->
+  <div class="modal-backdrop" id="authModal" role="dialog" aria-modal="true">
+    <div class="modal-dialog modal-compact">
+      <div class="modal-header">
+        <div>
+          <div class="section-kicker" style="margin-bottom:3px;">APEXFORGE MEMBER ACCOUNT</div>
+          <h3 id="authModalTitle" style="font-family:var(--font-display); font-size:1.22rem;">Tài Khoản Thành Viên</h3>
+        </div>
+        <button class="modal-close" id="closeAuthModalBtn" aria-label="Close">
+          <svg class="ui-icon" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="authModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ==================== PRO VIP LICENSE ACTIVATION MODAL ==================== -->
+  <div class="modal-backdrop" id="vipModal" role="dialog" aria-modal="true">
+    <div class="modal-dialog modal-compact">
+      <div class="modal-header">
+        <div>
+          <div class="section-kicker" style="margin-bottom:3px;">PRO VIP LICENSE ACTIVATION</div>
+          <h3 style="font-family:var(--font-display); font-size:1.22rem;">Kích Hoạt Tài Khoản PRO VIP</h3>
+        </div>
+        <button class="modal-close" id="closeVipModalBtn" aria-label="Close">
+          <svg class="ui-icon" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="vipModalBody"></div>
+    </div>
+  </div>
 
   <!-- ==================== AUTO-INSTALL DISPATCH MODAL ==================== -->
   <div class="modal-backdrop" id="autoInstallModal" role="dialog" aria-modal="true">
@@ -2292,6 +3337,364 @@ export function bootPageEntrance() {
   });
 }
 \`\`\``
+  },
+  {
+    id: 'SKL-0007',
+    slug: 'powerpoint-v7-apple-keynote-3d-morph-master-vip',
+    domain: 'powerpoint',
+    tier: 'APEX',
+    isVip: true,
+    hasPromptPack: true,
+    title: 'PowerPoint V7 Apple-Grade Keynote & 3D Morph Masterpiece Engine',
+    summary: '[PRO VIP EXCLUSIVE] Hệ thống dựng bài thuyết trình Keynote/Pitch chuẩn Apple & McKinsey bằng Python OOXML + Auto-Layout Engine + 3D Camera Morph + Kiểm duyệt PNG tự động bằng LibreOffice không 1 lỗi nhỏ.',
+    version: 'v7.0 VIP',
+    words: 5480,
+    rating: 5.0,
+    installs: 28900,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['PRO VIP', 'PowerPoint V7', '3D Morph', 'Apple Keynote', 'Zero-Repair OOXML'],
+    toolchain: 'Python 3.12, python-pptx, lxml, Pillow, LibreOffice Headless, pdftoppm Auto-QA',
+    commands: [
+      { cmd: '/vip-keynote', desc: 'Sinh toàn bộ deck 15-30 slide phong cách Apple Keynote với hệ lưới Bento + Morph 65% lượt chuyển.' },
+      { cmd: '/vip-chart-studio', desc: 'Tạo biểu đồ Native Editable PowerPoint chuẩn tạp chí Financial Times tự cân chỉnh nhãn.' },
+      { cmd: '/vip-visual-qa', desc: 'Xuất PNG 150 DPI từng slide và chạy thuật toán đo tương phản WCAG + kiểm tràn dấu tiếng Việt.' },
+      { cmd: '/vip-executive-polish', desc: 'Nâng cấp file .pptx có sẵn lên thẩm mỹ Light/Dark Luxury mà giữ nguyên 100% dữ liệu gốc.' }
+    ],
+    fullMarkdown: `---
+name: powerpoint-v7-apple-keynote-3d-morph-master-vip
+description: [PRO VIP EXCLUSIVE] Dùng khi người dùng cần tạo bộ slide PowerPoint đẳng cấp thương mại (Apple Keynote, Investor Pitch Deck triệu đô, Báo cáo Tập đoàn) bằng Python OOXML sạch 100% Repair, Morph vật thể lớn >=65%, biểu đồ Native Editable và tự kiểm ảnh từng trang.
+version: 7.0.0-vip
+tier: APEX
+vip_exclusive: true
+commands: [/vip-keynote, /vip-chart-studio, /vip-visual-qa, /vip-executive-polish]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# POWERPOINT V7 APPLE-GRADE KEYNOTE & 3D MORPH MASTERPIECE ENGINE (PRO VIP)
+
+## 1. HỆ SIÊU LỆNH ĐỘC QUYỀN PRO VIP
+- \`/vip-keynote [chủ đề] [số slide] [light/dark]\` -> Sinh kịch bản storytelling 3 hồi + Script Python hoàn chỉnh + Auto-Morph >=65% + Kiểm tra lỗi XML.
+- \`/vip-chart-studio [dữ liệu]\` -> Vẽ biểu đồ Native PowerPoint sạch lưới thừa, nhấn vàng cột dẫn đầu, chỉnh sửa trực tiếp bằng Excel nhúng.
+- \`/vip-visual-qa [file.pptx]\` -> Xuất toàn bộ slide sang PNG qua LibreOffice & rà soát tràn dòng, đè chữ, lỗi font tiếng Việt.
+- \`/vip-executive-polish [file.pptx]\` -> Cải tổ toàn bộ deck cũ sang chuẩn Bento 12 cột & Typography tạp chí.
+
+## 2. KIẾN TRÚC LƯỚI & THÔNG SỐ CHẾ TÁC BẤT BIẾN (GOLDEN CONSTANTS)
+- Canvas: \`13.333" x 7.5"\` | Safe Area: \`L=0.65", R=0.65", T=0.55", B=0.55"\` | Negative Space bắt buộc \`>= 38%\`.
+- Hệ màu Light Studio: Nền \`#F7F7F2\`, Thẻ \`#FFFFFF\`, Viền \`#E2E2DA (0.75pt)\`, Chữ chính \`#0B0B0F\`, Nhấn Gold \`#C89200\`.
+- Hệ màu Dark Cinema: Nền \`#09090D\`, Thẻ \`#14141B\`, Viền \`#262632 (0.75pt)\`, Chữ chính \`#FAFAFA\`, Nhấn Gold \`#F5C518\`.
+- Tối đa **28 từ/slide nội dung**, tiêu đề \`38-46pt Bold\`, KPI Hero \`64-88pt ExtraBold\`, body \`15pt line_spacing=1.28\`.
+
+## 3. MÃ NGUỒN PYTHON OOXML VIP ZERO-REPAIR + AUTO-FIT ENGINE
+\`\`\`python
+from pptx import Presentation
+from pptx.util import Inches, Pt
+from pptx.dml.color import RGBColor
+from lxml import etree
+
+NS_P = "http://schemas.openxmlformats.org/presentationml/2006/main"
+NS_MC = "http://schemas.openxmlformats.org/markup-compatibility/2006"
+NS_P14 = "http://schemas.microsoft.com/office/powerpoint/2010/main"
+NS_P159 = "http://schemas.microsoft.com/office/powerpoint/2015/09/main"
+
+def add_vip_morph(slide, dur_ms=680, mode="byObject"):
+    sld = slide._element
+    for node in list(sld):
+        if node.tag in (f"{{{NS_P}}}transition", f"{{{NS_MC}}}AlternateContent"):
+            if node.tag.endswith("transition") or node.find(f".//{{{NS_P159}}}morph") is not None:
+                sld.remove(node)
+    ac = etree.Element(f"{{{NS_MC}}}AlternateContent")
+    ch = etree.SubElement(ac, f"{{{NS_MC}}}Choice", Requires="p159")
+    tr = etree.SubElement(ch, f"{{{NS_P}}}transition", spd="med")
+    tr.set(f"{{{NS_P14}}}dur", str(dur_ms))
+    etree.SubElement(tr, f"{{{NS_P159}}}morph", option=mode)
+    fb = etree.SubElement(ac, f"{{{NS_MC}}}Fallback")
+    etree.SubElement(etree.SubElement(fb, f"{{{NS_P}}}transition", spd="med"), f"{{{NS_P}}}fade")
+    timing = sld.find(f"{{{NS_P}}}timing")
+    sld.insert(list(sld).index(timing), ac) if timing is not None else sld.append(ac)
+\`\`\`
+
+## 4. CỔNG NGHIỆM THU VIP 6 ĐIỂM
+1. 0 cảnh báo Repair khi mở trên PowerPoint 365/2021.
+2. >= 65% lượt chuyển slide sử dụng Morph thật với tiền tố \`!!object\`.
+3. 100% chữ tiếng Việt không gãy dấu, không tràn khỏi bounding box.
+4. Độ tương phản chữ/nền >= 7:1 theo WCAG AAA.
+5. Toàn bộ biểu đồ & bảng chỉnh sửa native trực tiếp.
+6. Kèm file \`run_qa.py\` kiểm ảnh từng slide tự động.`
+  },
+  {
+    id: 'SKL-0008',
+    slug: 'roblox-v7-domain-expansion-battlegrounds-cutscene-vip',
+    domain: 'roblox',
+    tier: 'APEX',
+    isVip: true,
+    hasPromptPack: true,
+    title: 'Roblox V7 Domain Expansion, Ultimate Cutscene & 60fps Anime VFX Suite',
+    summary: '[PRO VIP EXCLUSIVE] Trọn bộ framework làm kỹ năng tối thượng (Domain Expansion / Awakening Cutscene) chuẩn The Strongest Battlegrounds & Jujutsu Shenanigans: Luau --!strict Camera Bezier, Impact Frame 2f, Mesh Slash & Future Lighting.',
+    version: 'v7.0 VIP',
+    words: 5640,
+    rating: 5.0,
+    installs: 34200,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['PRO VIP', 'Roblox V7', 'Domain Expansion', 'Luau Strict', 'Anime VFX'],
+    toolchain: 'Roblox Studio 2026, Luau --!strict, Moon Animator 2, Future Lighting, Blender 4.3 Mesh VFX',
+    commands: [
+      { cmd: '/vip-domain', desc: 'Tạo trọn gói Domain Expansion Cutscene (Server+Client sync, Dome Expand Tween, Skybox Swap & Camera Path).' },
+      { cmd: '/vip-ultimate-cam', desc: 'Sinh hệ thống Camera Bezier đa nhịp + FOV Punch + Trauma Shake tự trả về Custom mượt 60fps.' },
+      { cmd: '/vip-impact-pack', desc: 'Tạo chuỗi Impact Frame âm bản + Hitstop + Radial Blur + Sub-Bass SFX đồng bộ theo frame.' },
+      { cmd: '/vip-vfx-budget', desc: 'Kiểm định và tối ưu toàn bộ ParticleEmitter/Beam <= 600 active particles giữ cứng 60fps Mobile/PC.' }
+    ],
+    fullMarkdown: `---
+name: roblox-v7-domain-expansion-battlegrounds-cutscene-vip
+description: [PRO VIP EXCLUSIVE] Xây dựng kỹ năng tối thượng Roblox Battlegrounds (Domain Expansion, Awakening Cutscene, Anime Boss Intro) bằng Luau --!strict đồng bộ Server/Client, Camera Bezier 60fps, Impact Frame 2 khung hình, Hitstop và VFX tối ưu không giật.
+version: 7.0.0-vip
+tier: APEX
+vip_exclusive: true
+commands: [/vip-domain, /vip-ultimate-cam, /vip-impact-pack, /vip-vfx-budget]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# ROBLOX V7 DOMAIN EXPANSION & ULTIMATE CUTSCENE SUITE (PRO VIP)
+
+## 1. KIẾN TRÚC ĐỒNG BỘ SERVER-CLIENT CHUẨN BATTLEGROUNDS
+- Server khóa trạng thái bất tử ngắn (\`IFrames\`) + xác thực cooldown/năng lượng tối thượng + gửi \`RemoteEvent:FireAllClients(caster, originCFrame, startTime)\`.
+- Client tự bù độ trễ mạng (\`workspace:GetServerTimeNow() - startTime\`), chạy Camera Bezier, Lighting Transition và EmitBurst cục bộ để đạt mượt **60fps tuyệt đối**.
+
+## 2. PRODUCTION LUAU --!STRICT CAMERA & DOMAIN CONTROLLER
+\`\`\`lua
+--!strict
+local RunService = game:GetService("RunService")
+local TweenService = game:GetService("TweenService")
+local Lighting = game:GetService("Lighting")
+
+local DomainDirector = {}
+
+export type KeyframeNode = { Offset: CFrame, FOV: number, Duration: number }
+
+function DomainDirector.PlayUltimate(root: BasePart, nodes: { KeyframeNode }, onDone: (() -> ())?)
+    local cam = workspace.CurrentCamera
+    if not cam then return end
+    local prevType, prevFov = cam.CameraType, cam.FieldOfView
+    cam.CameraType = Enum.CameraType.Scriptable
+
+    local idx, t = 1, 0
+    local startCF = cam.CFrame
+    local conn: RBXScriptConnection
+    conn = RunService.RenderStepped:Connect(function(dt: number)
+        if not root.Parent or idx > #nodes then
+            conn:Disconnect()
+            cam.CameraType = prevType
+            cam.FieldOfView = prevFov
+            if onDone then onDone() end
+            return
+        end
+        local node = nodes[idx]
+        t += dt
+        local alpha = math.clamp(t / math.max(node.Duration, 0.01), 0, 1)
+        local eased = 1 - math.pow(1 - alpha, 4) -- Quart Out
+        local targetCF = root.CFrame * node.Offset
+        cam.CFrame = startCF:Lerp(targetCF, eased)
+        cam.FieldOfView += (node.FOV - cam.FieldOfView) * math.min(1, dt * 10)
+        if alpha >= 1 then
+            startCF = targetCF
+            idx += 1
+            t = 0
+        end
+    end)
+end
+
+return DomainDirector
+\`\`\``
+  },
+  {
+    id: 'SKL-0009',
+    slug: 'ai-video-v7-veo3-omni-commercial-film-studio-vip',
+    domain: 'video',
+    tier: 'APEX',
+    isVip: true,
+    hasPromptPack: true,
+    title: 'AI Video V7 Veo 3 / Gemini Omni Commercial Cinema & Viral Mastering VIP',
+    summary: '[PRO VIP EXCLUSIVE] Đạo diễn phim quảng cáo & viral AI Video 100% đồng nhất nhân vật: Character Seed Lock 8 tham số, Prompt quang học 6 tầng cho Veo 3 / Gemini Omni / Kling, kịch bản âm thanh 4 lớp và FFmpeg Broadcast Auto-Pipeline.',
+    version: 'v7.0 VIP',
+    words: 5320,
+    rating: 4.99,
+    installs: 26400,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['PRO VIP', 'Veo 3', 'Gemini Omni', 'Commercial Cinema', 'FFmpeg Master'],
+    toolchain: 'Veo 3 / Gemini Omni 1.2 / Kling 2.0, FFmpeg 7, Whisper Karaoke ASS, Loudnorm -14 LUFS',
+    commands: [
+      { cmd: '/vip-film-bible', desc: 'Tạo Hồ Sơ Nhân Vật, Trang Phục, Bối Cảnh & Ánh Sáng Kelvin khóa 100% xuyên 24 cảnh.' },
+      { cmd: '/vip-commercial-shots', desc: 'Xuất Shot-List 6 tầng chuẩn quang học 35mm/85mm kèm Negative Lock cho Veo/Omni/Kling.' },
+      { cmd: '/vip-broadcast-ffmpeg', desc: 'Sinh kịch bản FFmpeg tự ghép xfade, LUT điện ảnh, sidechain ducking nhạc & xuất 16:9 + 9:16.' },
+      { cmd: '/vip-retention-hook', desc: 'Thiết kế 3 giây mở đầu giữ chân >78% người xem kèm phụ đề Karaoke ASS nổi bật.' }
+    ],
+    fullMarkdown: `---
+name: ai-video-v7-veo3-omni-commercial-film-studio-vip
+description: [PRO VIP EXCLUSIVE] Hệ thống sản xuất phim quảng cáo & video ngắn AI đồng nhất nhân vật 100% trên Veo 3, Gemini Omni 1.2, Kling và Sora kèm quy trình hậu kỳ FFmpeg tự động chuẩn phát sóng -14 LUFS.
+version: 7.0.0-vip
+tier: APEX
+vip_exclusive: true
+commands: [/vip-film-bible, /vip-commercial-shots, /vip-broadcast-ffmpeg, /vip-retention-hook]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# AI VIDEO V7 COMMERCIAL CINEMA & VIRAL MASTERING STUDIO (PRO VIP)
+
+## 1. QUY TẮC KHÓA ĐỒNG NHẤT 8 THAM SỐ (IMMUTABLE CONTINUITY LOCK)
+Mọi shot trong cùng một phim PHẢI giữ nguyên 100% 8 tham số: (1) Tuổi & cấu trúc gương mặt, (2) Kiểu tóc & màu tóc, (3) Chất liệu + màu trang phục, (4) Nhiệt độ màu ánh sáng chính (VD: \`3400K warm key\`), (5) Đèn viền tách chủ thể (\`5600K cool rim\`), (6) Tỷ lệ khung & ống kính (\`35mm f/1.8 anamorphic\`), (7) Bối cảnh vật lý và (8) Chỉ 1 hành động cơ thể duy nhất trong 5 giây.
+
+## 2. PIPELINE HẬU KỲ FFMPEG BROADCAST MASTERING (TỰ DUCKING NHẠC + PHỤ ĐỀ)
+\`\`\`bash
+ffmpeg -y -i clip1.mp4 -i clip2.mp4 -i voice.wav -i bgm.wav \\
+  -filter_complex "[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=24,setsar=1[v0];\\
+[1:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=24,setsar=1[v1];\\
+[v0][v1]xfade=transition=fade:duration=0.35:offset=4.65[vout];\\
+[3:a][2:a]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=250[bgm_duck];\\
+[2:a][bgm_duck]amix=inputs=2:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=11[aout]" \\
+  -map "[vout]" -map "[aout]" -c:v libx264 -crf 16 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart commercial_master.mp4
+\`\`\``
+  },
+  {
+    id: 'SKL-0010',
+    slug: 'animation-v7-awwwards-webgl-gsap-luxury-motion-vip',
+    domain: 'animation',
+    tier: 'APEX',
+    isVip: true,
+    hasPromptPack: true,
+    title: 'Animation V7 Awwwards WebGL Shader, GSAP 3 & 120fps Micro-UI Studio',
+    summary: '[PRO VIP EXCLUSIVE] Chế tác giao diện chuyển động chuẩn giải Awwwards SOTD: Preloader Curtain, Masked SplitText, WebGL Specular Shader, Magnetic Buttons, ScrollTrigger Pin Choreography giữ cứng 60-120fps.',
+    version: 'v7.0 VIP',
+    words: 5180,
+    rating: 4.99,
+    installs: 23800,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['PRO VIP', 'Awwwards Motion', 'GSAP 3', 'WebGL GLSL', '120fps UI'],
+    toolchain: 'GSAP 3.12, ScrollTrigger, Flip, Three.js GLSL, CSS GPU Compositor',
+    commands: [
+      { cmd: '/vip-awwwards-hero', desc: 'Dựng trọn gói Hero Entrance (Curtain -> SplitText -> Magnetic CTA -> Spotlight) mượt 120fps.' },
+      { cmd: '/vip-magnetic-dock', desc: 'Tạo hệ nút tương tác từ tính có vòng sáng xoay conic-gradient và sóng radar đa lớp.' },
+      { cmd: '/vip-scroll-story', desc: 'Lập kịch bản cuộn ScrollTrigger kể chuyện sản phẩm không gây giật layout.' },
+      { cmd: '/vip-perf-audit', desc: 'Kiểm định Frame Budget <= 8.3ms và loại bỏ toàn bộ thuộc tính gây Reflow.' }
+    ],
+    fullMarkdown: `---
+name: animation-v7-awwwards-webgl-gsap-luxury-motion-vip
+description: [PRO VIP EXCLUSIVE] Xây dựng chuyển động giao diện web & sản phẩm số đạt chuẩn giải thưởng Awwwards bằng GSAP 3, CSS GPU Compositor, Magnetic Hover và WebGL Shaders giữ cứng 60-120fps.
+version: 7.0.0-vip
+tier: APEX
+vip_exclusive: true
+commands: [/vip-awwwards-hero, /vip-magnetic-dock, /vip-scroll-story, /vip-perf-audit]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# ANIMATION V7 AWWWARDS LUXURY MOTION STUDIO (PRO VIP)
+
+## 1. HỆ THỐNG CHUYỂN ĐỘNG TỪ TÍNH & PHẢN XẠ ÁNH SÁNG GPU
+\`\`\`javascript
+export function bindMagneticLuxury(selector = '[data-magnetic]', strength = 0.24) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return () => {};
+  const cleanups = [];
+  document.querySelectorAll(selector).forEach((el) => {
+    const onMove = (e) => {
+      const r = el.getBoundingClientRect();
+      const dx = (e.clientX - (r.left + r.width / 2)) * strength;
+      const dy = (e.clientY - (r.top + r.height / 2)) * strength;
+      el.style.transform = \`translate3d(\${dx.toFixed(1)}px, \${dy.toFixed(1)}px, 0)\`;
+    };
+    const onLeave = () => { el.style.transform = 'translate3d(0, 0, 0)'; };
+    el.addEventListener('pointermove', onMove);
+    el.addEventListener('pointerleave', onLeave);
+    cleanups.push(() => { el.removeEventListener('pointermove', onMove); el.removeEventListener('pointerleave', onLeave); });
+  });
+  return () => cleanups.forEach((fn) => fn());
+}
+\`\`\``
+  },
+  {
+    id: 'SKL-0011',
+    slug: 'agents-v7-autonomous-mcp-swarm-production-architect-vip',
+    domain: 'agents',
+    tier: 'APEX',
+    isVip: true,
+    hasPromptPack: true,
+    title: 'AI Agents V7 Autonomous MCP Server & Multi-Agent Swarm Architect VIP',
+    summary: '[PRO VIP EXCLUSIVE] Thiết kế hệ thống Multi-Agent & MCP Server thương mại: JSON-RPC Schema chặt, Prompt Injection Firewall, Tool Retry/Timeout tự phục hồi và bộ Eval chấm điểm tự động >= 97%.',
+    version: 'v7.0 VIP',
+    words: 5450,
+    rating: 4.99,
+    installs: 21700,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['PRO VIP', 'AI Agents V7', 'MCP Server', 'Multi-Agent', 'Eval Suite'],
+    toolchain: 'Python FastMCP, TypeScript MCP SDK, google-genai, Pydantic v2, Automated Evals',
+    commands: [
+      { cmd: '/vip-mcp-server', desc: 'Sinh hoàn chỉnh MCP Server chuẩn production có xác thực, timeout, schema validate & logging.' },
+      { cmd: '/vip-swarm-dag', desc: 'Thiết kế kiến trúc phân rã tác vụ song song nhiều Agent chuyên biệt + bộ tổng hợp kiểm chứng.' },
+      { cmd: '/vip-eval-harness', desc: 'Tạo 30 test case đánh giá tự động phát hiện ảo giác, lỗi cú pháp và sai lệch định dạng.' },
+      { cmd: '/vip-skill-forge', desc: 'Chế tác bộ SKILL.md siêu chi tiết chuẩn Antigravity/Claude/Cursor từ yêu cầu thô.' }
+    ],
+    fullMarkdown: `---
+name: agents-v7-autonomous-mcp-swarm-production-architect-vip
+description: [PRO VIP EXCLUSIVE] Kiến trúc hệ thống Multi-Agent, MCP Server và bộ SKILL.md thực chiến đạt chuẩn thương mại với kiểm định schema chặt, chống Prompt Injection và bộ Eval tự động.
+version: 7.0.0-vip
+tier: APEX
+vip_exclusive: true
+commands: [/vip-mcp-server, /vip-swarm-dag, /vip-eval-harness, /vip-skill-forge]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# AI AGENTS V7 AUTONOMOUS MCP & SWARM ARCHITECT (PRO VIP)
+
+## 1. MẪU MCP TOOL CHẶT CHẼ VỚI PYDANTIC V2 & TIMEOUT GUARD
+\`\`\`python
+from pydantic import BaseModel, Field, ConfigDict
+
+class ProductionToolInput(BaseModel):
+    model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
+    task_id: str = Field(..., pattern=r"^[A-Z0-9_-]{3,40}$")
+    payload: str = Field(..., min_length=10, max_length=24000)
+    strict_verify: bool = Field(default=True)
+\`\`\``
+  },
+  {
+    id: 'SKL-0012',
+    slug: 'webdev-v7-luxury-saas-auth-payment-vip-architecture',
+    domain: 'webdev',
+    tier: 'APEX',
+    isVip: true,
+    hasPromptPack: true,
+    title: 'Web V7 Luxury SaaS Storefront, Auth, License Key & Zero-Bug Engine VIP',
+    summary: '[PRO VIP EXCLUSIVE] Kiến trúc web thương mại cao cấp hoàn chỉnh: Giao diện Light/Dark chuẩn Studio, hệ thống Tài khoản bảo mật SHA-256, Đánh giá/Góp ý trực tiếp và Cổng Mã Kích Hoạt VIP chống lộ mã nguồn.',
+    version: 'v7.0 VIP',
+    words: 5290,
+    rating: 5.0,
+    installs: 25100,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['PRO VIP', 'SaaS V7', 'SHA-256 License', 'Auth & Reviews', 'Lighthouse 100'],
+    toolchain: 'TypeScript 5, Next.js / Standalone HTML5, Web Crypto SHA-256, Responsive CSS Grid',
+    commands: [
+      { cmd: '/vip-saas-ui', desc: 'Thiết kế hệ thống giao diện sản phẩm cao cấp có ảnh cover đồ họa, badge phân hạng & hover 3D.' },
+      { cmd: '/vip-license-gate', desc: 'Xây dựng cổng kích hoạt mã VIP xác thực bằng băm 1 chiều SHA-256 không bao giờ lộ mã gốc.' },
+      { cmd: '/vip-auth-reviews', desc: 'Tích hợp hệ thống đăng ký/đăng nhập, lưu yêu thích, chấm điểm 5 sao & bình luận góp ý.' },
+      { cmd: '/vip-lighthouse-100', desc: 'Tối ưu LCP < 1.2s, CLS = 0, bảo vệ XSS 100% và đạt chuẩn Responsive 375px-1920px.' }
+    ],
+    fullMarkdown: `---
+name: webdev-v7-luxury-saas-auth-payment-vip-architecture
+description: [PRO VIP EXCLUSIVE] Xây dựng ứng dụng web bán sản phẩm số cao cấp tích hợp tài khoản người dùng, hệ thống đánh giá/góp ý và cổng mã kích hoạt VIP xác thực băm 1 chiều SHA-256 chống lộ khóa.
+version: 7.0.0-vip
+tier: APEX
+vip_exclusive: true
+commands: [/vip-saas-ui, /vip-license-gate, /vip-auth-reviews, /vip-lighthouse-100]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# WEB V7 LUXURY SAAS & SHA-256 LICENSE GATE ENGINE (PRO VIP)
+
+## 1. BẢO MẬT MÃ KÍCH HOẠT BẰNG BĂM 1 CHIỀU SALTED SHA-256
+Tuyệt đối không lưu mã kích hoạt dạng văn bản thuần trong mã nguồn frontend. Chỉ lưu mảng băm SHA-256 kèm salt cố định và xác thực đầu vào người dùng theo thời gian thực qua Web Crypto API hoặc hàm SHA-256 thuần JS.`
   }
 ];
 
@@ -2312,8 +3715,8 @@ const DOMAINS = [
     id: 'powerpoint',
     nameVi: 'PowerPoint & Slide Pro',
     nameEn: 'PowerPoint & Slides',
-    skillCount: 240,
-    promptCount: 150,
+    skillCount: 280,
+    promptCount: 185,
     pillar: true,
     pillarDescVi: 'Python OOXML sạch Repair, Morph vật thể lớn >=50%, Slide Show Game, Trigger, VBA, Bento & tiếng Việt.',
     pillarDescEn: 'Zero-repair OOXML python-pptx, large-object Morph >=50%, Slide Show Games, Triggers, VBA & Bento Grids.',
@@ -2425,8 +3828,8 @@ def auto_fit_vietnamese_textbox(shape, max_pt=24, min_pt=13):
     id: 'animation',
     nameVi: 'Animation & Motion',
     nameEn: 'Animation & Motion',
-    skillCount: 220,
-    promptCount: 140,
+    skillCount: 260,
+    promptCount: 175,
     pillar: true,
     pillarDescVi: 'GSAP 3, SplitText, Page Entrance, Three.js WebGL, Framer Motion, Manim Python, After Effects JSX & Blender bpy.',
     pillarDescEn: 'GSAP 3, SplitText, Page Entrance, Three.js WebGL, Framer Motion, Manim Python, After Effects JSX & Blender bpy.',
@@ -2523,8 +3926,8 @@ void main() {
     id: 'video',
     nameVi: 'AI Video & Cinema',
     nameEn: 'AI Video & Cinema',
-    skillCount: 220,
-    promptCount: 140,
+    skillCount: 260,
+    promptCount: 175,
     pillar: true,
     pillarDescVi: 'Gemini Omni, Veo 3, Kling, Sora, Runway: khóa đồng nhất nhân vật, Shot-List điện ảnh, FFmpeg & Viral Shorts.',
     pillarDescEn: 'Gemini Omni, Veo 3, Kling, Sora, Runway: character lock, shot-lists, FFmpeg mastering & viral shorts.',
@@ -2595,8 +3998,8 @@ ffmpeg -y -i raw_talk.mp4 -af "silenceremove=stop_periods=-1:stop_duration=0.45:
     id: 'roblox',
     nameVi: 'Roblox Video & VFX',
     nameEn: 'Roblox Video & VFX',
-    skillCount: 240,
-    promptCount: 150,
+    skillCount: 280,
+    promptCount: 185,
     pillar: true,
     pillarDescVi: 'Luau Camera Cutscene, Moon Animator 2, Anime Impact Frames, Flipbook VFX, Future Lighting & Viral Roblox Edit.',
     pillarDescEn: 'Luau Camera Cutscenes, Moon Animator 2, Anime Impact Frames, Flipbook VFX, Future Lighting & Viral Edits.',
@@ -2695,8 +4098,8 @@ return fireVFX`
     id: 'roblox_dev',
     nameVi: 'Roblox Luau & Game Systems',
     nameEn: 'Roblox Luau Systems',
-    skillCount: 180,
-    promptCount: 110,
+    skillCount: 210,
+    promptCount: 135,
     pillar: false,
     iconSvg: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
     commands: [
@@ -2741,8 +4144,8 @@ return { Validate = validateAction }`
     id: 'webdev',
     nameVi: 'Web & Full-Stack',
     nameEn: 'Web & Full-Stack',
-    skillCount: 180,
-    promptCount: 110,
+    skillCount: 210,
+    promptCount: 135,
     pillar: false,
     iconSvg: '<polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>',
     commands: [
@@ -2783,8 +4186,8 @@ export async function runSafe<T>(task: () => Promise<T>): Promise<Outcome<T>> {
     id: 'uiux',
     nameVi: 'UI/UX & Design System',
     nameEn: 'UI/UX & Design',
-    skillCount: 150,
-    promptCount: 95,
+    skillCount: 170,
+    promptCount: 115,
     pillar: false,
     iconSvg: '<circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M3 12h18"/>',
     commands: [
@@ -2824,8 +4227,8 @@ export async function runSafe<T>(task: () => Promise<T>): Promise<Outcome<T>> {
     id: 'agents',
     nameVi: 'AI Agents & MCP',
     nameEn: 'AI Agents & MCP',
-    skillCount: 170,
-    promptCount: 110,
+    skillCount: 200,
+    promptCount: 135,
     pillar: false,
     iconSvg: '<rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/>',
     commands: [
@@ -2873,8 +4276,8 @@ def verify_skill(inp: AuditInput) -> dict:
     id: '3d',
     nameVi: '3D, Blender & CAD',
     nameEn: '3D, Blender & CAD',
-    skillCount: 140,
-    promptCount: 90,
+    skillCount: 160,
+    promptCount: 110,
     pillar: false,
     iconSvg: '<path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 7v10l10 5V12"/><path d="M22 7v10l-10 5"/>',
     commands: [
@@ -2915,8 +4318,8 @@ bsdf.inputs["Roughness"].default_value = 0.21`
     id: 'gamedev',
     nameVi: 'Game Dev (Unity/UE/Godot)',
     nameEn: 'Game Dev Engines',
-    skillCount: 150,
-    promptCount: 95,
+    skillCount: 170,
+    promptCount: 115,
     pillar: false,
     iconSvg: '<rect x="2" y="6" width="20" height="12" rx="4"/><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><circle cx="16.5" cy="11" r="1"/><circle cx="18.5" cy="13" r="1"/>',
     commands: [
@@ -2955,8 +4358,8 @@ public sealed class CombatTiming {
     id: 'image',
     nameVi: 'AI Image & Concept Art',
     nameEn: 'AI Image & Branding',
-    skillCount: 130,
-    promptCount: 85,
+    skillCount: 150,
+    promptCount: 105,
     pillar: false,
     iconSvg: '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>',
     commands: [
@@ -2994,8 +4397,8 @@ aspect: "16:9"`
     id: 'audio',
     nameVi: 'Audio, Music & Voice AI',
     nameEn: 'Audio, Music & TTS',
-    skillCount: 110,
-    promptCount: 70,
+    skillCount: 120,
+    promptCount: 85,
     pillar: false,
     iconSvg: '<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
     commands: [
@@ -3028,8 +4431,8 @@ ffmpeg -y -i raw.wav -af "highpass=f=85,afftdn=nf=-24,acompressor=threshold=-18d
     id: 'data',
     nameVi: 'Python, Data & Scraping',
     nameEn: 'Python & Data Ops',
-    skillCount: 130,
-    promptCount: 80,
+    skillCount: 140,
+    promptCount: 95,
     pillar: false,
     iconSvg: '<line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>',
     commands: [
@@ -3068,8 +4471,8 @@ def clean_and_export(rows: list[dict], out_file: str) -> int:
     id: 'marketing',
     nameVi: 'Viral Content & Growth',
     nameEn: 'Viral & Marketing',
-    skillCount: 120,
-    promptCount: 80,
+    skillCount: 130,
+    promptCount: 95,
     pillar: false,
     iconSvg: '<polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/>',
     commands: [
@@ -3105,8 +4508,8 @@ def clean_and_export(rows: list[dict], out_file: str) -> int:
     id: 'devops',
     nameVi: 'DevOps, Cloud & Shell',
     nameEn: 'DevOps & Cloud',
-    skillCount: 100,
-    promptCount: 65,
+    skillCount: 110,
+    promptCount: 75,
     pillar: false,
     iconSvg: '<rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/>',
     commands: [
@@ -3143,8 +4546,8 @@ echo "[OK] Ready for deployment."`
     id: 'security',
     nameVi: 'Cybersecurity & AppSec',
     nameEn: 'Cybersecurity & AppSec',
-    skillCount: 90,
-    promptCount: 55,
+    skillCount: 100,
+    promptCount: 65,
     pillar: false,
     iconSvg: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
     commands: [
@@ -3180,7 +4583,7 @@ Referrer-Policy: "strict-origin-when-cross-origin"`
     nameVi: 'Mobile Apps (iOS/Android)',
     nameEn: 'Mobile Engineering',
     skillCount: 100,
-    promptCount: 60,
+    promptCount: 70,
     pillar: false,
     iconSvg: '<rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/>',
     commands: [
@@ -3217,7 +4620,7 @@ class ApexCurve {
     nameVi: 'E-Commerce & SaaS Growth',
     nameEn: 'E-Commerce & SaaS',
     skillCount: 80,
-    promptCount: 45,
+    promptCount: 55,
     pillar: false,
     iconSvg: '<circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>',
     commands: [
@@ -3251,7 +4654,7 @@ class ApexCurve {
     nameVi: 'Excel, Finance & Quant',
     nameEn: 'Excel & Finance Ops',
     skillCount: 90,
-    promptCount: 50,
+    promptCount: 60,
     pillar: false,
     iconSvg: '<line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>',
     commands: [
@@ -3513,36 +4916,40 @@ function buildAllSkills() {
 
       const r1 = seededRandom(dIdx * 1337 + i * 17 + 3);
       const r2 = seededRandom(dIdx * 613 + i * 31 + 11);
-      const tier = i < 6 ? 'APEX' : TIER_CYCLE[(i + dIdx) % TIER_CYCLE.length];
-      const hasPromptPack = tier === 'APEX' || tier === 'MASTER';
-      const words = 2400 + Math.floor(r1 * 1950) + (hasPromptPack ? 650 : 0);
-      const rating = Number((4.82 + r2 * 0.17).toFixed(2));
-      const installs = 2400 + Math.floor(r1 * 48000) + (tier === 'APEX' ? 15000 : 0);
+      const isVip = (i % 6 === 1);
+      const tier = isVip ? 'APEX' : (i < 6 ? 'APEX' : TIER_CYCLE[(i + dIdx) % TIER_CYCLE.length]);
+      const hasPromptPack = isVip || tier === 'APEX' || tier === 'MASTER';
+      const words = (isVip ? 4200 : 2400) + Math.floor(r1 * 1950) + (hasPromptPack ? 650 : 0);
+      const rating = Number(((isVip ? 4.94 : 4.82) + r2 * (isVip ? 0.06 : 0.17)).toFixed(2));
+      const installs = 2400 + Math.floor(r1 * 48000) + (isVip ? 22000 : tier === 'APEX' ? 15000 : 0);
       const toolchain = dom.toolchains[(i + dIdx) % dom.toolchains.length];
       const compat = COMPAT_SETS[(i + dIdx) % COMPAT_SETS.length];
 
       skills.push({
         id: idStr,
-        slug: `${dom.id}-${slugify(focus)}-${slugify(variant)}${mk > 1 ? '-mk' + mk : ''}`,
+        slug: `${dom.id}-${slugify(focus)}-${slugify(variant)}${mk > 1 ? '-mk' + mk : ''}${isVip ? '-vip' : ''}`,
         domain: dom.id,
         domainNameVi: dom.nameVi,
         domainNameEn: dom.nameEn,
         tier,
+        isVip,
         isFlagship: false,
         hasPromptPack,
-        title,
+        title: isVip ? `${title} [PRO VIP Edition]` : title,
         focus,
         variant,
         codeIndex: i % dom.codeSnippets.length,
         commands: dom.commands,
-        summary: `Bộ SKILL.md thực chiến (${words.toLocaleString()} từ) kèm 4 Siêu Lệnh (${dom.commands.map((c) => c.cmd).join(', ')}) huấn luyện AI làm chủ ${focus} theo chuẩn ${variant}${hasPromptPack ? ' — tặng kèm Bộ 3 Siêu Prompt thực thi!' : '.'}`,
-        version: `v${4 + (i % 2)}.${(i * 3) % 10}`,
+        summary: isVip
+          ? `[PRO VIP EXCLUSIVE • ${words.toLocaleString()} từ] Phiên bản Studio Độc Quyền cho ${focus}: trọn bộ kiến trúc đa tệp, 4 Siêu Lệnh (${dom.commands.map((c) => c.cmd).join(', ')}), bộ Test QA tự động & 3 Mega-Prompt thương mại chuyên sâu.`
+          : `Bộ SKILL.md thực chiến (${words.toLocaleString()} từ) kèm 4 Siêu Lệnh (${dom.commands.map((c) => c.cmd).join(', ')}) huấn luyện AI làm chủ ${focus} theo chuẩn ${variant}${hasPromptPack ? ' — tặng kèm Bộ 3 Siêu Prompt thực thi!' : '.'}`,
+        version: isVip ? `v7.${i % 5} VIP` : `v6.${(i * 3) % 10}`,
         words,
         rating,
         installs,
         compat,
         toolchain,
-        tags: [dom.nameEn.split(' ')[0], focus.split(' ')[0], variant.split(' ')[0], hasPromptPack ? '+3 Prompts' : tier]
+        tags: [isVip ? 'PRO VIP' : 'FREE', dom.nameEn.split(' ')[0], focus.split(' ')[0], hasPromptPack ? '+3 Prompts' : tier]
       });
     }
   });
@@ -3575,34 +4982,39 @@ function buildAllPrompts() {
 
       const r1 = seededRandom(dIdx * 777 + i * 23 + 5);
       const r2 = seededRandom(dIdx * 333 + i * 19 + 9);
-      const tier = i < 8 ? 'APEX' : TIER_CYCLE[(i + dIdx + 1) % TIER_CYCLE.length];
-      const words = 1050 + Math.floor(r1 * 1450);
-      const rating = Number((4.83 + r2 * 0.16).toFixed(2));
-      const installs = 1600 + Math.floor(r1 * 38000);
+      const isVip = (i % 6 === 1);
+      const tier = isVip ? 'APEX' : (i < 8 ? 'APEX' : TIER_CYCLE[(i + dIdx + 1) % TIER_CYCLE.length]);
+      const words = (isVip ? 2650 : 1150) + Math.floor(r1 * 1450);
+      const rating = Number(((isVip ? 4.95 : 4.83) + r2 * (isVip ? 0.05 : 0.16)).toFixed(2));
+      const installs = 1600 + Math.floor(r1 * 38000) + (isVip ? 14000 : 0);
       const compat = COMPAT_SETS[(i + dIdx) % COMPAT_SETS.length];
 
-      const title = cycle > 1
+      const baseTitle = cycle > 1
         ? `[${mode.key}] ${focus} — Super Prompt Pro #${cycle}`
         : `[${mode.key}] ${focus} — ${mode.label}`;
+      const title = isVip ? `${baseTitle} [PRO VIP]` : baseTitle;
 
       prompts.push({
         id: idStr,
-        slug: `prompt-${dom.id}-${slugify(focus)}-${mode.key.toLowerCase()}${cycle > 1 ? '-' + cycle : ''}`,
+        slug: `prompt-${dom.id}-${slugify(focus)}-${mode.key.toLowerCase()}${cycle > 1 ? '-' + cycle : ''}${isVip ? '-vip' : ''}`,
         domain: dom.id,
         domainNameVi: dom.nameVi,
         domainNameEn: dom.nameEn,
         tier,
+        isVip,
         mode: mode.key,
         focus,
         title,
-        summary: `Siêu Mega-Prompt 7 tầng (${words.toLocaleString()} từ) cho ${focus}: ${mode.desc}`,
-        version: `v${3 + (i % 3)}.${(i * 2) % 10}`,
+        summary: isVip
+          ? `[PRO VIP EXCLUSIVE • ${words.toLocaleString()} từ] Siêu Mega-Prompt thương mại 9 tầng cho ${focus}: khóa cứng kiến trúc đa tệp, tự sinh bộ Test QA, ma trận xử lý lỗi biên & tối ưu 10x.`
+          : `Siêu Mega-Prompt 7 tầng (${words.toLocaleString()} từ) cho ${focus}: ${mode.desc}`,
+        version: isVip ? `v7.${i % 5} VIP` : `v6.${(i * 2) % 10}`,
         words,
         rating,
         installs,
         compat,
         toolchain: dom.toolchains[i % dom.toolchains.length],
-        tags: [dom.nameEn.split(' ')[0], mode.key, 'Mega-Prompt', tier],
+        tags: [isVip ? 'PRO VIP' : 'FREE', dom.nameEn.split(' ')[0], mode.key, tier],
         variables: [
           { key: 'PROJECT_GOAL', label: 'Mục tiêu dự án / Chủ đề chính', defaultVal: `${focus} chuẩn studio thương mại` },
           { key: 'TARGET_AUDIENCE', label: 'Đối tượng người xem / người dùng', defaultVal: 'Khán giả khó tính đòi hỏi chất lượng hình ảnh & kỹ thuật đỉnh cao' },
@@ -3875,7 +5287,22 @@ ${dom.antiPatterns.map((a) => `- **[CẤM]** ${a}`).join('\n')}
 - [ ] **Zero-Error Syntax**: Đã tự rà soát 100% cú pháp, đường dẫn, import, thứ tự XML/JSON và thoát ký tự đặc biệt.
 - [ ] **Zero-Placeholder**: Không còn \`// TODO\`, không cắt bớt logic, sản phẩm chạy thật ngay lần đầu.
 - [ ] **Studio Aesthetics**: Đạt chuẩn độ tương phản, typography tiếng Việt sắc nét, bố cục cân đối, không dùng emoji thiếu chuyên nghiệp.
-- [ ] **Actionable Delivery**: Cung cấp chính xác lệnh chạy và cách kiểm chứng kết quả ngay cho người dùng.${promptSection}
+- [ ] **Actionable Delivery**: Cung cấp chính xác lệnh chạy và cách kiểm chứng kết quả ngay cho người dùng.${skill.isVip ? `
+
+---
+
+## 9. GÓI MỞ RỘNG ĐỘC QUYỀN PRO VIP (ENTERPRISE COMMERCIAL BLUEPRINT)
+> Phần nâng cấp này chỉ có trong phiên bản **PRO VIP EXCLUSIVE**, giúp AI đạt chất lượng thành phẩm thương mại cao cấp vượt trội gấp 3x:
+
+1. **Kiến Trúc Đa Tệp Chuẩn Production**: Tách rạch ròi tầng cấu hình (\`config\`), tầng lõi xử lý (\`core\`), tầng giao diện/hiển thị (\`render/view\`) và kịch bản kiểm chứng (\`verify\`) để bảo trì & mở rộng không xung đột.
+2. **Ma Trận Xử Lý Lỗi Biên Toàn Diện (Edge-Case Hardening)**:
+   - Xử lý dữ liệu rỗng, chuỗi tiếng Việt siêu dài, giá trị âm/null/undefined và tràn khung hình trên mọi độ phân giải (\`375px\` -> \`3840px\`).
+   - Tự động dọn dẹp tài nguyên (listener, timer, particle emitter, file handle) sau khi chạy xong.
+3. **Kịch Bản Nghiệm Thu Tự Động (VIP Automated Verification Harness)**:
+   - Kèm lệnh kiểm tra cú pháp, kiểm định độ tương phản thị giác, đo FPS/dung lượng và chấm điểm tự động trước khi bàn giao.
+4. **Quy Trình Nâng Cấp 2 Vòng (Double-Pass Studio Refinement)**:
+   - Vòng 1 dựng hoàn chỉnh 100% tính năng chạy thật.
+   - Vòng 2 tự đóng vai Giám đốc Nghệ thuật & Kỹ sư Trưởng đánh bóng chi tiết nhỏ nhất (nhịp chuyển động, ánh sáng, typography, hiệu năng) cho đến khi mọi tiêu chí đạt \`>= 9.8/10\`.` : ''}${promptSection}
 `;
 }
 
@@ -3958,7 +5385,14 @@ Hãy trình bày câu trả lời theo đúng 4 phần mạch lạc sau:
    - [3] Bố cục, màu sắc, typography tiếng Việt, ánh sáng/chuyển động đạt chuẩn thẩm mỹ cao cấp >= 9.5/10?
    - [4] Đã chặn sạch mọi Anti-Pattern ở Mục 6?
    - [5] Người dùng có thể dùng ngay mà không phải sửa lỗi vặt?
-Nếu bất kỳ tiêu chí nào chưa đạt, tự sửa hoàn chỉnh ngay trước khi xuất kết quả cuối cùng.`;
+Nếu bất kỳ tiêu chí nào chưa đạt, tự sửa hoàn chỉnh ngay trước khi xuất kết quả cuối cùng.${prompt.isVip ? `
+
+---
+
+## 8. TẦNG ĐỘC QUYỀN PRO VIP — DOUBLE-PASS COMMERCIAL MASTERING
+- **Vòng Đánh Bóng Bắt Buộc (Pass 2 Studio Polish)**: Sau khi hoàn tất thành phẩm lõi, tự đóng vai Giám Đốc Sáng Tạo & Kiến Trúc Sư Trưởng rà soát lại độ sắc nét hình ảnh, bố cục không gian âm, nhịp chuyển động, độ ổn định hiệu năng và tính nhất quán từng chi tiết nhỏ.
+- **Bộ Test Tự Nghiệm Thu Đi Kèm**: Xuất kèm ít nhất 3 bài kiểm thử thực tế (Smoke Test + Edge-Case Test + Visual/Output Audit) để người dùng xác minh thành phẩm chạy hoàn hảo ngay lần đầu.
+- **Chế Độ Thương Mại Đẳng Cấp**: Mọi thông số, cấu hình và mã nguồn đều sẵn sàng đem giao khách hàng hoặc triển khai thực tế ngay lập tức.` : ''}`;
 }
 
 /* ==================== AUTO-INSTALL DISPATCH PAYLOADS ==================== */
@@ -4170,8 +5604,89 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
     shield: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
     sliders: '<line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/>',
     external: '<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>',
-    close: '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>'
+    close: '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>',
+    lock: '<rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
+    unlock: '<rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/>',
+    key: '<path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/>',
+    user: '<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',
+    message: '<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>',
+    thumbsUp: '<path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/>',
+    crown: '<path d="M2 18h20l-2-11-5 4-3-6-3 6-5-4-2 11z"/><line x1="2" y1="21" x2="22" y2="21"/>',
+    logOut: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/>'
   };
+
+  /* ==================== ZERO-EXPOSURE SHA-256 VIP KEY VERIFIER ==================== */
+  const ZALO_PHONE = '0969283163';
+  const ZALO_DISPLAY = '0969.283.163';
+  const ZALO_URL = 'https://zalo.me/0969283163';
+  const VIP_KEY_SALT = 'APEXFORGE_V7_VIP_SALT_0969283163::';
+  // Only irreversible salted SHA-256 digests are stored — ZERO plaintext activation keys exist on the web!
+  const VIP_KEY_HASHES = new Set([
+    'a57f308ad7bba036c41adcc4944a68775b5d903d33ab6a761533fd6c31fde26a',
+    '878139bc2ddca73141c20724cdbb4570faed08b141d3ebb8513a4964f6ef1a0e',
+    'ec3efcca84b0ff8accbb94512877e562533c5e29e3caac709b1a912efe7f7db3',
+    '66fff8f2110b3e04bafc5b59f138a447ab08df7e40941642eb1fc22ac4fc2c2f',
+    'bf2a0693ff6355052c20a4d93285eaca52af5df25600ad0aa0f3b906af373a36',
+    '3cd8892885492d6c633a92f74e6c48024979b837b2a0c4fc5c537818b52f1be4',
+    'd7fd711f8633c0b5d9e7e9aec18e6d402cf8ce0ac50a9a93dbef9821194172d1',
+    '5bd35ffc04db86f1277d72145d5fdce447c2edf0df3a8ce03bc8710cfba5e266',
+    '2937a05eb406904ecca7e3d35a018b54e867bd3a5ecd553b26d63d845889eba0',
+    'c7354c413fbd5609806a5e0e49da353b2344670bfbc801c0bd96e81e6cf2347a',
+    'cb8206898ef26a371922860becbea8d6baf578d5a410e2a09ed98c39075ea469',
+    '729ad9ca6bcde34cf761c126bd040828420a45bbe5c79f099d5fe99aa41bcfdf',
+    '73e3a3ccb287adbed4dc91b25cf6cd2152b431c0df59d4190eaa108603d8047f',
+    'd3aa1e5e78333645360441018c33487ea24685998bf41184fa2871ba71ba48b5',
+    '634fed892163b5d081b5da8968ff841aea80d2830e1a7f2d52012e934dc70676',
+    '99893ceb6de3b3f32e59be28551993f0128e5b7b0e845de1b7fd4c389598bb4c',
+    '73995da4fb2b309d8102530a49d26df9b8bf3a39b388968814746d4d68f6e245',
+    '1a7ab21722f348b783b82cc7428a7848faac07b2483c247be602ce229f64ae9c',
+    'e2016a359614d1eb6cf12a06fc82b267d7eb481b56c90e97a2c95d7410709002',
+    '041a81eea0e982aeed7b400c36749b7f914a6ea851e906d59bdb337f9917e5fd'
+  ]);
+
+  function sha256HexSync(str) {
+    const utf8 = unescape(encodeURIComponent(str));
+    const K = [
+      0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+      0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+      0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+      0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+      0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+      0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+      0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+      0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
+    ];
+    let H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+    const bytes = [];
+    for (let i = 0; i < utf8.length; i++) bytes.push(utf8.charCodeAt(i));
+    const bitLen = bytes.length * 8;
+    bytes.push(0x80);
+    while ((bytes.length % 64) !== 56) bytes.push(0);
+    for (let i = 7; i >= 0; i--) bytes.push((bitLen / Math.pow(2, i * 8)) & 0xff);
+    const W = new Array(64);
+    for (let chunk = 0; chunk < bytes.length; chunk += 64) {
+      for (let i = 0; i < 16; i++) {
+        W[i] = ((bytes[chunk + i * 4] << 24) | (bytes[chunk + i * 4 + 1] << 16) | (bytes[chunk + i * 4 + 2] << 8) | bytes[chunk + i * 4 + 3]) >>> 0;
+      }
+      for (let i = 16; i < 64; i++) {
+        const s0 = (((W[i - 15] >>> 7) | (W[i - 15] << 25)) ^ ((W[i - 15] >>> 18) | (W[i - 15] << 14)) ^ (W[i - 15] >>> 3)) >>> 0;
+        const s1 = (((W[i - 2] >>> 17) | (W[i - 2] << 15)) ^ ((W[i - 2] >>> 19) | (W[i - 2] << 13)) ^ (W[i - 2] >>> 10)) >>> 0;
+        W[i] = (W[i - 16] + s0 + W[i - 7] + s1) >>> 0;
+      }
+      let [a, b, c, d, e, f, g, h] = H;
+      for (let i = 0; i < 64; i++) {
+        const S1 = (((e >>> 6) | (e << 26)) ^ ((e >>> 11) | (e << 21)) ^ ((e >>> 25) | (e << 7))) >>> 0;
+        const ch = ((e & f) ^ ((~e) & g)) >>> 0;
+        const t1 = (h + S1 + ch + K[i] + W[i]) >>> 0;
+        const S0 = (((a >>> 2) | (a << 30)) ^ ((a >>> 13) | (a << 19)) ^ ((a >>> 22) | (a << 10))) >>> 0;
+        const maj = ((a & b) ^ (a & c) ^ (b & c)) >>> 0;
+        const t2 = (S0 + maj) >>> 0;
+        h = g; g = f; f = e; e = (d + t1) >>> 0; d = c; c = b; b = a; a = (t1 + t2) >>> 0;
+      }
+      H = [(H[0]+a)>>>0,(H[1]+b)>>>0,(H[2]+c)>>>0,(H[3]+d)>>>0,(H[4]+e)>>>0,(H[5]+f)>>>0,(H[6]+g)>>>0,(H[7]+h)>>>0];
+    }
+    return H.map((v) => v.toString(16).padStart(8, '0')).join('');
+  }
 
   function iconSvg(name, cls = 'ui-icon') {
     return `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICON_PATHS[name] || ICON_PATHS.check}</svg>`;
@@ -4182,47 +5697,49 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
       brandSub: 'AI Skill & Prompt Foundry',
       tabSkills: 'Thư Viện Skills',
       tabPrompts: 'Siêu Prompts',
-      tabInstallers: 'Bộ Cài Skill',
-      tabGuide: 'Hướng Dẫn Cài',
+      tabInstallers: 'Bộ Cài',
+      tabCommunity: 'Cộng Đồng',
+      tabGuide: 'Hướng Dẫn',
       tabSaved: 'Đã Lưu',
       stackBtn: 'Bộ Cài Của Tôi',
-      heroBadge: 'APEXFORGE V6.0 • STUDIO-VERIFIED AI FOUNDRY',
-      heroDesc: 'Mỗi bộ skill và prompt được chế tác ở tiêu chuẩn <strong>sản xuất thực chiến không lỗi</strong>: khóa cứng thông số kỹ thuật, mã nguồn chạy thật, hàng rào chống lỗi, <strong>4 Siêu Lệnh (/command)</strong> và hướng dẫn tự động cài cho <strong>Antigravity, Google Gemini, Claude Code &amp; Cursor</strong> trên toàn bộ 24 lĩnh vực.',
+      heroBadge: 'APEXFORGE V7.0 • LUXURY AI SKILL & PRO VIP FOUNDRY',
+      heroDesc: 'Mỗi bộ skill và prompt được chế tác theo chuẩn <strong>sản xuất thực chiến không lỗi</strong>: khóa cứng thông số kỹ thuật, mã nguồn chạy thật, hàng rào chống lỗi, <strong>4 Siêu Lệnh (/command)</strong> cùng hệ sinh thái <strong>PRO VIP Độc Quyền</strong>, tài khoản đánh giá &amp; góp ý cho <strong>Antigravity, Gemini, Claude Code &amp; Cursor</strong>.',
       ctaSkills: `Khám Phá ${ALL_SKILLS.length.toLocaleString()} Skills`,
       ctaPrompts: `Mở ${ALL_PROMPTS.length.toLocaleString()} Prompts`,
       ctaGuide: 'Hướng Dẫn Cài & Test AI',
       compatLabel: 'Cài tự động & dùng ngay trên:',
       mSkillsLbl: 'Bộ Skill Tách Rời',
-      mSkillsSub: 'Kèm Siêu Lệnh + Code + Prompt',
+      mSkillsSub: 'Free Studio + 600 PRO VIP',
       mPromptsLbl: 'Studio Mega-Prompts',
-      mPromptsSub: 'Chuẩn sản xuất không lỗi',
-      mCoreLbl: `24 Lĩnh Vực Toàn Diện • ${INSTALLER_KITS.length} Bộ Cài 1-Click`,
+      mPromptsSub: 'Chuẩn 7-9 tầng không lỗi',
+      mCoreLbl: `24 Lĩnh Vực Toàn Diện • ${INSTALLER_KITS.length} Bộ Cài • Hỗ Trợ Zalo 0969.283.163`,
       pillarHeading: 'Chọn Nhanh 4 Hệ Skill Trọng Tâm Siêu Chuyên Sâu',
       showAllDomains: `Xem Tất Cả 24 Lĩnh Vực (${ALL_SKILLS.length.toLocaleString()} Skills)`,
-      footerCopy: `${ALL_SKILLS.length.toLocaleString()}+ Executable AI Skills • ${ALL_PROMPTS.length.toLocaleString()}+ Studio Mega-Prompts • ${INSTALLER_KITS.length} 1-Click Installers • Auto-Install for Antigravity & Gemini.`
+      footerCopy: `${ALL_SKILLS.length.toLocaleString()}+ Executable AI Skills • ${ALL_PROMPTS.length.toLocaleString()}+ Studio Mega-Prompts • PRO VIP Edition • Hỗ trợ & Mua Mã VIP qua Zalo: 0969.283.163.`
     },
     en: {
       brandSub: 'AI Skill & Prompt Foundry',
       tabSkills: 'Skill Library',
       tabPrompts: 'Super Prompts',
       tabInstallers: 'Installers',
-      tabGuide: 'Install Guide',
+      tabCommunity: 'Community',
+      tabGuide: 'Guide',
       tabSaved: 'Saved',
       stackBtn: 'My Stack',
-      heroBadge: 'APEXFORGE V6.0 • STUDIO-VERIFIED AI FOUNDRY',
-      heroDesc: 'Every skill and prompt is engineered to <strong>zero-error studio production standards</strong>: locked technical specifications, runnable code anchors, bug-prevention guardrails, <strong>4 Super-Commands (/cmd)</strong>, and integrated AI installation guides across 24 domains.',
+      heroBadge: 'APEXFORGE V7.0 • LUXURY AI SKILL & PRO VIP FOUNDRY',
+      heroDesc: 'Every skill and prompt is engineered to <strong>zero-error studio production standards</strong>: locked technical specs, runnable code anchors, bug-prevention guardrails, <strong>PRO VIP Exclusive Blueprints</strong>, member accounts & reviews across 24 domains.',
       ctaSkills: `Explore ${ALL_SKILLS.length.toLocaleString()} Skills`,
       ctaPrompts: `Browse ${ALL_PROMPTS.length.toLocaleString()} Prompts`,
       ctaGuide: 'Install & AI Verification Guide',
       compatLabel: 'Auto-install & ready for:',
       mSkillsLbl: 'Standalone AI Skills',
-      mSkillsSub: 'Super-Commands + Code + Prompts',
+      mSkillsSub: 'Free Studio + 600 PRO VIP',
       mPromptsLbl: 'Studio Mega-Prompts',
-      mPromptsSub: 'Production-grade & error-free',
-      mCoreLbl: `24 Complete Domains • ${INSTALLER_KITS.length} 1-Click Installer Kits`,
+      mPromptsSub: '7-9 layer zero-error specs',
+      mCoreLbl: `24 Domains • ${INSTALLER_KITS.length} 1-Click Kits • Zalo VIP Support: 0969.283.163`,
       pillarHeading: 'Jump Into Our 4 Flagship Mastery Pillars',
       showAllDomains: `View All 24 Domains (${ALL_SKILLS.length.toLocaleString()} Skills)`,
-      footerCopy: `${ALL_SKILLS.length.toLocaleString()}+ Executable AI Skills • ${ALL_PROMPTS.length.toLocaleString()}+ Studio Mega-Prompts • ${INSTALLER_KITS.length} 1-Click Installers • Auto-Install for Antigravity & Gemini.`
+      footerCopy: `${ALL_SKILLS.length.toLocaleString()}+ Executable AI Skills • ${ALL_PROMPTS.length.toLocaleString()}+ Studio Mega-Prompts • PRO VIP Edition • Zalo VIP Support: 0969.283.163.`
     }
   };
 
@@ -4245,10 +5762,31 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
     }
   }
 
+  function safeLoadJson(key, fallback) {
+    try {
+      const raw = localStorage.getItem(key);
+      return raw ? JSON.parse(raw) : fallback;
+    } catch {
+      return fallback;
+    }
+  }
+
+  function safeSaveJson(key, val) {
+    try { localStorage.setItem(key, JSON.stringify(val)); } catch { /* ignore */ }
+  }
+
+  const DEFAULT_COMMUNITY_POSTS = [
+    { id: 'FB-01', author: 'Minh Khoa Studio', role: 'PRO VIP', cat: 'Đánh giá chất lượng', title: 'Bản PowerPoint V7 OOXML Morph chạy sạch 100% không lỗi Repair', body: 'Mình vừa dùng SKL-0007 xuất bộ Pitch Deck 18 slide cho khách hàng. Morph vật thể lớn mượt và dấu tiếng Việt Be Vietnam Pro rất chuẩn, tiết kiệm hơn 6 tiếng làm tay.', votes: 42, date: 'Hôm nay' },
+    { id: 'FB-02', author: 'Hải Đăng Dev', role: 'PRO VIP', cat: 'Đề xuất Skill mới', title: 'Đề xuất thêm bộ Skill Roblox Cutscene kết hợp Blender Rig 4.3', body: 'Bộ SKL-0008 Domain Expansion chạy Luau --!strict quá ngon. Mong team cập nhật thêm mẫu ánh sáng Volumetric mưa đêm cho map Battlegrounds.', votes: 31, date: '1 ngày trước' },
+    { id: 'FB-03', author: 'Thảo Vy Creative', role: 'MEMBER', cat: 'Góp ý giao diện', title: 'Giao diện Sáng V7 trình bày thẻ sản phẩm gọn và sang hẳn', body: 'Thích cách tách rạch ròi bản Free Studio và bản PRO VIP có bìa đen vàng nổi bật, tìm kiếm 3,600 skill cũng siêu mượt.', votes: 27, date: '2 ngày trước' },
+    { id: 'FB-04', author: 'Quốc Bảo VFX', role: 'PRO VIP', cat: 'Đánh giá chất lượng', title: 'Prompt Veo 3 & FFmpeg Mastering xuất clip quảng cáo cực nét', body: 'Công thức khóa 8 tham số nhân vật trong SKL-0009 giúp chuyển 6 cảnh liên tục không bị đổi mặt, lệnh FFmpeg sidechain ducking nhạc chạy phát ăn ngay.', votes: 24, date: '3 ngày trước' }
+  ];
+
   const state = {
     view: 'skills',
     route: { type: 'catalog', id: null, tab: 'formatted' },
     domain: 'all',
+    access: 'all',
     tier: 'all',
     compat: 'all',
     sort: 'featured',
@@ -4256,14 +5794,77 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
     page: 1,
     perPage: 24,
     lang: 'vi',
-    theme: 'light', // Default Light Theme per user requirement
+    theme: 'light',
     stackPlatform: 'antigravity',
     installPageTarget: 'antigravity',
-    savedIds: safeLoadSet('apexforge_saved_v6', ['SKL-0001', 'SKL-0003', 'SKL-0005', 'PRM-0001']),
-    stackIds: safeLoadSet('apexforge_stack_v6', ['SKL-0001', 'SKL-0002', 'SKL-0003', 'SKL-0004', 'SKL-0005', 'SKL-0006']),
+    savedIds: safeLoadSet('apexforge_saved_v7', ['SKL-0001', 'SKL-0007', 'SKL-0008', 'PRM-0001']),
+    stackIds: safeLoadSet('apexforge_stack_v7', ['SKL-0001', 'SKL-0002', 'SKL-0003', 'SKL-0004', 'SKL-0005', 'SKL-0006']),
+    users: safeLoadJson('apexforge_users_v7', []),
+    sessionEmail: localStorage.getItem('apexforge_session_v7') || '',
+    vipUnlockedHash: localStorage.getItem('apexforge_vip_hash_v7') || '',
+    reviewsByItem: safeLoadJson('apexforge_reviews_v7', {}),
+    communityPosts: safeLoadJson('apexforge_community_v7', DEFAULT_COMMUNITY_POSTS),
+    upvotedIds: safeLoadSet('apexforge_upvotes_v7', []),
+    authMode: 'login',
+    reviewDraftStars: 5,
     currentPageItems: [],
     promptVars: {}
   };
+
+  function getCurrentUser() {
+    if (!state.sessionEmail) return null;
+    return state.users.find((u) => u.email.toLowerCase() === state.sessionEmail.toLowerCase()) || null;
+  }
+
+  function isVipUnlocked() {
+    if (state.vipUnlockedHash && VIP_KEY_HASHES.has(state.vipUnlockedHash)) return true;
+    const u = getCurrentUser();
+    if (u && u.vipHash && VIP_KEY_HASHES.has(u.vipHash)) return true;
+    return false;
+  }
+
+  function isItemLocked(item) {
+    return Boolean(item && item.isVip && !isVipUnlocked());
+  }
+
+  function getItemReviews(itemId) {
+    const custom = state.reviewsByItem[itemId] || [];
+    const seed = [
+      { id: 'SEED-1', author: 'Tuấn Anh AI', role: 'PRO VIP', stars: 5, tag: 'Chất lượng xuất sắc', text: 'Chạy thử trực tiếp trên Antigravity và Gemini đều nhận diện siêu lệnh rất chuẩn, mã xuất ra chạy được ngay không phải sửa lỗi vặt.', date: '2 ngày trước' },
+      { id: 'SEED-2', author: 'Lan Phương', role: 'MEMBER', stars: 5, tag: 'Góp ý cải tiến', text: 'Cấu trúc 7 tầng chặt chẽ, rõ thông số kỹ thuật và bẫy lỗi. Rất hữu ích cho dự án thương mại thực tế.', date: '5 ngày trước' }
+    ];
+    return [...custom, ...seed];
+  }
+
+  function getLiveRatingInfo(item) {
+    const custom = state.reviewsByItem[item.id] || [];
+    const count = custom.length + 2;
+    if (!custom.length) return { rating: item.rating, count };
+    const sum = custom.reduce((s, r) => s + r.stars, 0) + item.rating * 2;
+    return { rating: Number((sum / count).toFixed(2)), count };
+  }
+
+  function syncAccountAndVipNav() {
+    const user = getCurrentUser();
+    const vip = isVipUnlocked();
+    const vipBtn = $('openVipModalBtn');
+    const vipLbl = $('vipNavLabel');
+    if (vipBtn && vipLbl) {
+      vipBtn.classList.toggle('unlocked', vip);
+      vipLbl.textContent = vip ? 'PRO VIP' : 'Mã VIP';
+    }
+    const accBtn = $('accountNavBtn');
+    if (accBtn) {
+      if (user) {
+        const init = (user.name || 'U').trim().charAt(0).toUpperCase();
+        accBtn.innerHTML = `<span class="user-avatar-chip">${escapeHtml(init)}</span><span id="accountNavLabel">${escapeHtml(user.name.split(' ')[0])}</span>`;
+      } else {
+        accBtn.innerHTML = `${iconSvg('user', 'ui-icon ui-icon-sm')}<span id="accountNavLabel">Đăng Nhập</span>`;
+      }
+    }
+    const commPill = $('navCommunityCount');
+    if (commPill) commPill.textContent = String(state.communityPosts.length);
+  }
 
   const $ = (id) => document.getElementById(id);
 
@@ -4464,6 +6065,7 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
     }
     $('stackCountBadge').textContent = state.stackIds.size;
     $('drawerCount').textContent = state.stackIds.size;
+    syncAccountAndVipNav();
   }
 
   function applyLang() {
@@ -4560,14 +6162,27 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
+  function navigateToCommunity() {
+    state.view = 'community';
+    state.route = { type: 'community', id: null, tab: 'all' };
+    window.location.hash = 'community';
+    $('catalogShell').style.display = 'none';
+    $('dedicatedPageShell').style.display = 'block';
+    syncNavTabs('community');
+    renderDedicatedPage();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
   function handleHashChange() {
     const h = window.location.hash.replace(/^#/, '');
     if (!h) {
-      if (state.route.type !== 'catalog') navigateToCatalog(state.view === 'guide' ? 'skills' : state.view, false);
+      if (state.route.type !== 'catalog') navigateToCatalog((state.view === 'guide' || state.view === 'community') ? 'skills' : state.view, false);
       return;
     }
     if (h === 'guide') {
       if (state.route.type !== 'guide') navigateToGuide();
+    } else if (h === 'community') {
+      if (state.route.type !== 'community') navigateToCommunity();
     } else if (h.startsWith('skill/')) {
       const id = h.slice(6);
       if (SKILL_MAP.has(id) && state.route.id !== id) navigateToSkillPage(id);
@@ -4655,6 +6270,8 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
           return false;
         }
       }
+      if (state.access === 'vip' && !item.isVip) return false;
+      if (state.access === 'free' && item.isVip) return false;
       if (state.tier !== 'all' && item.tier !== state.tier) return false;
       if (state.compat !== 'all' && item.compat && !item.compat.includes(state.compat)) return false;
 
@@ -4663,7 +6280,8 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
         const hay = [
           item.id, item.title, item.summary || item.desc || '',
           item.domainNameVi || '', item.domainNameEn || '',
-          item.toolchain || '', cmdText, (item.tags || []).join(' ')
+          item.toolchain || '', cmdText, (item.tags || []).join(' '),
+          item.isVip ? 'vip pro paid tra phi' : 'free mien phi'
         ].join(' ').toLowerCase();
         const terms = q.split(/\s+/).filter(Boolean);
         for (const t of terms) {
@@ -4676,6 +6294,11 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
     if (state.view !== 'installers') {
       const tw = { APEX: 4, MASTER: 3, ELITE: 2, PRO: 1 };
       filtered.sort((a, b) => {
+        if (state.sort === 'vip_first') {
+          const vd = (b.item.isVip ? 1 : 0) - (a.item.isVip ? 1 : 0);
+          if (vd !== 0) return vd;
+          return (b.item.installs || 0) - (a.item.installs || 0);
+        }
         if (state.sort === 'featured') {
           const fd = (b.item.isFlagship ? 1 : 0) - (a.item.isFlagship ? 1 : 0);
           if (fd !== 0) return fd;
@@ -4735,61 +6358,81 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
     observeScrollReveals();
   }
 
-  /* ==================== REFINED PROFESSIONAL PRODUCT CARD (NO +/CHECK NEXT TO INSTALL AI!) ==================== */
+  /* ==================== V7 LUXURY STUDIO GALLERY PRODUCT CARD ==================== */
   function renderItemCard({ type, item }) {
     const isSaved = state.savedIds.has(item.id);
     const dom = DOMAINS.find((d) => d.id === item.domain) || DOMAINS[0];
     const domLabel = state.lang === 'vi' ? item.domainNameVi : item.domainNameEn;
-    const cmds = (item.commands || []).slice(0, 3);
+    const cmds = (item.commands || []).slice(0, 2);
+    const extraCmdCount = Math.max(0, (item.commands || []).length - 2);
+    const vip = Boolean(item.isVip);
+    const locked = isItemLocked(item);
+    const liveR = getLiveRatingInfo(item);
+
+    const accessBadge = vip
+      ? (locked
+        ? `<span class="access-pill vip">${iconSvg('lock', 'ui-icon ui-icon-sm')}<span>PRO VIP</span></span>`
+        : `<span class="access-pill vip-unlocked">${iconSvg('unlock', 'ui-icon ui-icon-sm')}<span>VIP UNLOCKED</span></span>`)
+      : `<span class="access-pill free">${item.isFlagship ? 'FLAGSHIP FREE' : item.tier + ' FREE'}</span>`;
 
     return `
-      <article class="item-card scroll-reveal ${item.isFlagship ? 'flagship' : ''}">
-        <div class="card-top-row">
-          <div class="card-badges">
-            <span class="id-badge">${item.id}</span>
-            <span class="tier-badge tier-${item.tier}">${item.isFlagship ? 'FLAGSHIP ' : ''}${item.tier}</span>
-            ${type === 'skill' && item.hasPromptPack ? `<span class="prompt-pack-pill">+3 Prompts</span>` : ''}
-          </div>
-          <button class="bookmark-btn ${isSaved ? 'saved' : ''}" data-action="save" data-id="${item.id}" title="Lưu vào kho cá nhân">
-            ${iconSvg('bookmark', 'ui-icon')}
-          </button>
-        </div>
-
-        <div class="card-domain-row">
-          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24">${dom.iconSvg}</svg>
-          <span>${escapeHtml(domLabel)}</span>
-        </div>
-
-        <h3 class="card-title" data-action="open-page" data-type="${type}" data-id="${item.id}">${escapeHtml(item.title)}</h3>
-        <p class="card-summary">${escapeHtml(item.summary)}</p>
-
-        ${cmds.length ? `
-          <div class="cmd-strip">
-            ${cmds.map((c) => `<span class="cmd-pill">${escapeHtml(c.cmd)}</span>`).join('')}
-          </div>
-        ` : ''}
-
-        <div class="card-spec-strip">
-          <span class="card-spec-item">${iconSvg('file', 'ui-icon ui-icon-sm')}<span>${item.words.toLocaleString()} từ • ${item.version}</span></span>
-          <span class="card-spec-item">${iconSvg('star', 'ui-icon ui-icon-sm')}<span>${item.rating} • ${formatCompact(item.installs)} lượt</span></span>
-        </div>
-
-        <div class="card-actions">
-          <button class="btn-inspect" data-action="open-page" data-type="${type}" data-id="${item.id}">
-            <span>${type === 'skill' ? 'Xem Full Skill' : 'Mở Studio Prompt'}</span>
-            ${iconSvg('arrowRight', 'ui-icon ui-icon-sm')}
-          </button>
-          ${type === 'skill' ? `
-            <button class="btn-card-sub" data-action="open-install-tab" data-id="${item.id}" title="Mở trang Skill Full kèm hướng dẫn cài AI">
-              ${iconSvg('terminal', 'ui-icon ui-icon-sm')}
-              <span>Cài AI</span>
+      <article class="item-card scroll-reveal ${item.isFlagship ? 'flagship' : ''} ${vip ? 'vip-card' : ''}">
+        <div class="card-cover">
+          <div class="cover-top">
+            <div class="card-badges">
+              ${accessBadge}
+              ${type === 'skill' && item.hasPromptPack ? `<span class="prompt-pack-pill">+3 Prompts</span>` : ''}
+            </div>
+            <button class="bookmark-btn ${isSaved ? 'saved' : ''}" data-action="save" data-id="${item.id}" title="Lưu vào kho cá nhân">
+              ${iconSvg('bookmark', 'ui-icon ui-icon-sm')}
             </button>
-          ` : `
-            <button class="btn-card-sub" data-action="copy" data-type="prompt" data-id="${item.id}" title="Copy Studio Mega-Prompt">
-              ${iconSvg('copy', 'ui-icon ui-icon-sm')}
-              <span>Copy</span>
+          </div>
+          <div class="cover-bottom">
+            <div class="cover-medallion">
+              <svg class="ui-icon" viewBox="0 0 24 24">${dom.iconSvg}</svg>
+            </div>
+            <div class="cover-domain-meta">
+              <span class="cover-domain-name">${escapeHtml(domLabel)}</span>
+              <span class="cover-sub-id">${item.id} • ${item.version}</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <h3 class="card-title" data-action="open-page" data-type="${type}" data-id="${item.id}">${escapeHtml(item.title)}</h3>
+          <p class="card-summary">${escapeHtml(item.summary)}</p>
+
+          ${cmds.length ? `
+            <div class="cmd-strip">
+              ${cmds.map((c) => `<span class="cmd-pill">${escapeHtml(c.cmd)}</span>`).join('')}
+              ${extraCmdCount ? `<span class="cmd-pill">+${extraCmdCount} lệnh</span>` : ''}
+            </div>
+          ` : ''}
+
+          <div class="card-metrics-bar">
+            <span class="metric-grp">${iconSvg('file', 'ui-icon ui-icon-sm')}<span>${item.words.toLocaleString()} từ</span></span>
+            <span class="metric-grp star-accent">${iconSvg('star', 'ui-icon ui-icon-sm')}<span>${liveR.rating} (${liveR.count})</span></span>
+            <span class="metric-grp">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>${formatCompact(item.installs)}</span></span>
+          </div>
+
+          <div class="card-actions">
+            <button class="btn-inspect shimmer-btn ${locked ? 'vip-cta' : ''}" data-action="open-page" data-type="${type}" data-id="${item.id}">
+              ${locked ? iconSvg('lock', 'ui-icon ui-icon-sm') : ''}
+              <span>${locked ? 'Mở Khóa PRO VIP' : (type === 'skill' ? 'Xem Full Skill' : 'Mở Studio Prompt')}</span>
+              ${!locked ? iconSvg('arrowRight', 'ui-icon ui-icon-sm') : ''}
             </button>
-          `}
+            ${type === 'skill' ? `
+              <button class="btn-card-sub" data-action="open-install-tab" data-id="${item.id}" title="Mở trang Skill Full kèm hướng dẫn cài AI">
+                ${iconSvg('terminal', 'ui-icon ui-icon-sm')}
+                <span>Cài AI</span>
+              </button>
+            ` : `
+              <button class="btn-card-sub" data-action="${locked ? 'open-vip' : 'copy'}" data-type="prompt" data-id="${item.id}" title="${locked ? 'Nhập mã VIP để mở khóa & copy' : 'Copy Studio Mega-Prompt'}">
+                ${iconSvg(locked ? 'key' : 'copy', 'ui-icon ui-icon-sm')}
+                <span>${locked ? 'Nhập Mã' : 'Copy'}</span>
+              </button>
+            `}
+          </div>
         </div>
       </article>
     `;
@@ -4843,6 +6486,375 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
     bar.innerHTML = html;
   }
 
+  /* ==================== VIP LOCK GATE, REVIEWS STUDIO, AUTH & VIP MODALS ==================== */
+  function renderVipLockGate(item) {
+    return `
+      <div class="vip-lock-gate">
+        <h3>${iconSvg('crown', 'ui-icon')}<span>Nội Dung Độc Quyền PRO VIP — Yêu Cầu Mã Kích Hoạt</span></h3>
+        <p>
+          <strong>${escapeHtml(item.title)}</strong> là ấn phẩm <strong>PRO VIP Studio (${item.words.toLocaleString()} từ)</strong> tích hợp kiến trúc đa tệp thương mại, bộ kiểm thử tự động &amp; 2 vòng đánh bóng chất lượng cao cấp nhất.
+          Để xem toàn bộ mã nguồn, tải tệp hoặc cài tự động cho AI, vui lòng nhập <strong>Mã Kích Hoạt PRO VIP</strong> của bạn.
+        </p>
+        <div class="vip-perks-grid">
+          <div class="vip-perk-item">${iconSvg('check', 'ui-icon ui-icon-sm')}<span>Mở khóa vĩnh viễn 600+ PRO VIP Skills</span></div>
+          <div class="vip-perk-item">${iconSvg('check', 'ui-icon ui-icon-sm')}<span>Mở khóa 400+ PRO VIP Studio Mega-Prompts</span></div>
+          <div class="vip-perk-item">${iconSvg('check', 'ui-icon ui-icon-sm')}<span>Tải trọn bộ .md / .ps1 / .sh &amp; Auto-Install</span></div>
+          <div class="vip-perk-item">${iconSvg('check', 'ui-icon ui-icon-sm')}<span>Hỗ trợ cài đặt 1-1 trực tiếp qua Zalo</span></div>
+        </div>
+        <div class="vip-gate-actions">
+          <button class="btn-primary shimmer-btn" data-trigger-vip-modal="1">
+            ${iconSvg('key', 'ui-icon ui-icon-sm')}
+            <span>Nhập Mã Kích Hoạt VIP</span>
+          </button>
+          <a class="zalo-cta-link shimmer-btn" href="${ZALO_URL}" target="_blank" rel="noopener" style="padding:0 18px; height:48px;">
+            ${iconSvg('message', 'ui-icon ui-icon-sm')}
+            <span>Mua Mã Qua Zalo: ${ZALO_DISPLAY}</span>
+          </a>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderStarsInline(count) {
+    let html = '<span class="review-stars-inline">';
+    for (let i = 1; i <= 5; i++) {
+      html += `<svg class="ui-icon ui-icon-sm ${i <= count ? 'filled' : ''}" viewBox="0 0 24 24">${ICON_PATHS.star}</svg>`;
+    }
+    return html + '</span>';
+  }
+
+  function renderReviewsStudioHtml(item) {
+    const user = getCurrentUser();
+    const reviews = getItemReviews(item.id);
+    const liveR = getLiveRatingInfo(item);
+    return `
+      <section class="reviews-studio" id="reviewsStudio">
+        <div class="reviews-head">
+          <div>
+            <div class="section-kicker" style="margin-bottom:2px;">COMMUNITY RATINGS &amp; FEEDBACK</div>
+            <h3 style="font-family:var(--font-display); font-size:1.22rem; font-weight:800;">Đánh Giá &amp; Góp Ý (${liveR.rating}/5 • ${liveR.count} đánh giá)</h3>
+          </div>
+          ${!user ? `<button class="mini-btn" id="reviewSignInBtn">${iconSvg('user', 'ui-icon ui-icon-sm')}<span>Đăng Nhập Để Đánh Giá</span></button>` : `<span class="compat-pill">Đang đăng nhập: <strong>${escapeHtml(user.name)}</strong></span>`}
+        </div>
+
+        <div class="rich-block" style="padding:16px;">
+          <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:10px;">
+            <strong style="font-size:0.84rem;">Chấm điểm chất lượng sản phẩm này:</strong>
+            <div class="star-picker" id="starPicker">
+              ${[1, 2, 3, 4, 5].map((n) => `
+                <button type="button" class="star-btn ${n <= state.reviewDraftStars ? 'lit' : ''}" data-star="${n}" aria-label="${n} sao">
+                  ${iconSvg('star', 'ui-icon ui-icon-sm')}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+          <div class="form-field" style="margin-bottom:10px;">
+            <select id="reviewTagSelect" class="form-input" style="padding:8px 12px; font-size:0.82rem;">
+              <option value="Chất lượng xuất sắc">Chất lượng xuất sắc</option>
+              <option value="Góp ý cải tiến">Góp ý cải tiến</option>
+              <option value="Đề xuất thêm lệnh / tính năng">Đề xuất thêm lệnh / tính năng</option>
+            </select>
+          </div>
+          <div class="form-field" style="margin-bottom:10px;">
+            <textarea id="reviewTextarea" class="form-textarea" placeholder="${user ? 'Chia sẻ trải nghiệm thực tế sau khi dùng Skill/Prompt này hoặc góp ý để team nâng cấp thêm...' : 'Vui lòng Đăng Nhập / Tạo Tài Khoản để gửi đánh giá và góp ý...'}"></textarea>
+          </div>
+          <div style="display:flex; justify-content:flex-end;">
+            <button class="btn-primary shimmer-btn" id="submitReviewBtn" style="height:40px; font-size:0.82rem;">
+              ${iconSvg('message', 'ui-icon ui-icon-sm')}
+              <span>${user ? 'Gửi Đánh Giá & Góp Ý' : 'Đăng Nhập Để Gửi Đánh Giá'}</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="review-list">
+          ${reviews.map((r) => `
+            <div class="review-item">
+              <div class="review-item-top">
+                <div class="review-author">
+                  <span class="user-avatar-chip">${escapeHtml((r.author || 'U').charAt(0).toUpperCase())}</span>
+                  <span>${escapeHtml(r.author)}</span>
+                  <span class="tier-badge ${r.role === 'PRO VIP' ? 'tier-APEX' : 'tier-PRO'}" style="font-size:0.6rem;">${escapeHtml(r.role)}</span>
+                  <span class="id-badge" style="font-size:0.64rem;">${escapeHtml(r.tag || 'Đánh giá')}</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px;">
+                  ${renderStarsInline(r.stars)}
+                  <span style="font-size:0.72rem; color:var(--text-muted);">${escapeHtml(r.date)}</span>
+                </div>
+              </div>
+              <p style="font-size:0.84rem; color:var(--text-secondary); line-height:1.55;">${escapeHtml(r.text)}</p>
+            </div>
+          `).join('')}
+        </div>
+      </section>
+    `;
+  }
+
+  function bindReviewsStudio(shell, item) {
+    const signInBtn = $('reviewSignInBtn');
+    if (signInBtn) signInBtn.onclick = () => openAuthModal('login');
+    shell.querySelectorAll('#starPicker .star-btn').forEach((btn) => {
+      btn.onclick = () => {
+        state.reviewDraftStars = Number(btn.dataset.star);
+        shell.querySelectorAll('#starPicker .star-btn').forEach((b) => {
+          b.classList.toggle('lit', Number(b.dataset.star) <= state.reviewDraftStars);
+        });
+      };
+    });
+    const subBtn = $('submitReviewBtn');
+    if (subBtn) {
+      subBtn.onclick = () => {
+        const user = getCurrentUser();
+        if (!user) {
+          openAuthModal('register');
+          showProNotification({ kicker: 'ACCOUNT REQUIRED', title: 'Hãy tạo tài khoản hoặc đăng nhập để gửi đánh giá!', icon: 'user' });
+          return;
+        }
+        const text = ($('reviewTextarea').value || '').trim();
+        if (text.length < 6) {
+          showProNotification({ kicker: 'VALIDATION', title: 'Vui lòng nhập nội dung đánh giá tối thiểu 6 ký tự', icon: 'message' });
+          return;
+        }
+        const tag = $('reviewTagSelect').value;
+        const list = state.reviewsByItem[item.id] || [];
+        list.unshift({
+          id: 'REV-' + Date.now(),
+          author: user.name,
+          email: user.email,
+          role: isVipUnlocked() ? 'PRO VIP' : 'MEMBER',
+          stars: state.reviewDraftStars,
+          tag,
+          text,
+          date: 'Vừa xong'
+        });
+        state.reviewsByItem[item.id] = list;
+        safeSaveJson('apexforge_reviews_v7', state.reviewsByItem);
+        showProNotification({ kicker: 'REVIEW PUBLISHED', title: 'Cảm ơn bạn đã đánh giá & góp ý!', meta: `${state.reviewDraftStars}/5 sao cho ${item.id}`, icon: 'star' });
+        renderDedicatedPage();
+      };
+    }
+    shell.querySelectorAll('[data-trigger-vip-modal]').forEach((b) => {
+      b.onclick = () => openVipModal();
+    });
+  }
+
+  function openAuthModal(mode = 'login') {
+    state.authMode = mode;
+    renderAuthModal();
+    $('authModal').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeAuthModal() {
+    $('authModal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  function renderAuthModal(errMsg = '') {
+    const user = getCurrentUser();
+    const vip = isVipUnlocked();
+    const body = $('authModalBody');
+    if (user) {
+      $('authModalTitle').textContent = `Xin chào, ${user.name}`;
+      const myRevCount = Object.values(state.reviewsByItem).flat().filter((r) => r.email === user.email).length;
+      body.innerHTML = `
+        <div style="display:flex; align-items:center; gap:14px; padding:16px; border-radius:14px; background:var(--bg-elevated); border:1px solid var(--border-subtle); margin-bottom:16px;">
+          <div class="user-avatar-chip" style="width:48px; height:48px; font-size:1.2rem;">${escapeHtml(user.name.charAt(0).toUpperCase())}</div>
+          <div>
+            <div style="font-family:var(--font-display); font-weight:800; font-size:1.05rem;">${escapeHtml(user.name)}</div>
+            <div style="font-family:var(--font-mono); font-size:0.76rem; color:var(--text-muted);">${escapeHtml(user.email)}</div>
+            <div style="margin-top:6px;">
+              <span class="access-pill ${vip ? 'vip' : 'free'}">${vip ? iconSvg('crown', 'ui-icon ui-icon-sm') + '<span>PRO VIP LIFETIME</span>' : '<span>FREE MEMBER</span>'}</span>
+            </div>
+          </div>
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-bottom:16px; text-align:center;">
+          <div class="rich-block" style="padding:12px;"><strong style="font-size:1.25rem; color:var(--gold); display:block;">${state.savedIds.size}</strong><span style="font-size:0.72rem; color:var(--text-muted);">Đã Lưu</span></div>
+          <div class="rich-block" style="padding:12px;"><strong style="font-size:1.25rem; color:var(--gold); display:block;">${myRevCount}</strong><span style="font-size:0.72rem; color:var(--text-muted);">Đánh Giá</span></div>
+          <div class="rich-block" style="padding:12px;"><strong style="font-size:1.25rem; color:var(--gold); display:block;">${vip ? 'FULL' : 'FREE'}</strong><span style="font-size:0.72rem; color:var(--text-muted);">Quyền Tải</span></div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          ${!vip ? `<button class="btn-primary btn-full shimmer-btn" id="profileOpenVipBtn">${iconSvg('key', 'ui-icon ui-icon-sm')}<span>Nhập Mã Kích Hoạt PRO VIP</span></button>` : ''}
+          <button class="btn-contrast btn-full" id="profileGoCommBtn">${iconSvg('message', 'ui-icon ui-icon-sm')}<span>Vào Cộng Đồng Đánh Giá &amp; Góp Ý</span></button>
+          <button class="btn-outline btn-full" id="profileLogoutBtn" style="color:#DC2626; border-color:rgba(220,38,38,0.35);">${iconSvg('logOut', 'ui-icon ui-icon-sm')}<span>Đăng Xuất Tài Khoản</span></button>
+        </div>
+      `;
+      const pv = $('profileOpenVipBtn');
+      if (pv) pv.onclick = () => { closeAuthModal(); openVipModal(); };
+      $('profileGoCommBtn').onclick = () => { closeAuthModal(); navigateToCommunity(); };
+      $('profileLogoutBtn').onclick = () => {
+        state.sessionEmail = '';
+        localStorage.removeItem('apexforge_session_v7');
+        syncAccountAndVipNav();
+        closeAuthModal();
+        showProNotification({ kicker: 'ACCOUNT', title: 'Đã đăng xuất tài khoản', icon: 'check' });
+        if (state.route.type !== 'catalog') renderDedicatedPage();
+      };
+      return;
+    }
+
+    const isReg = state.authMode === 'register';
+    $('authModalTitle').textContent = isReg ? 'Tạo Tài Khoản Thành Viên' : 'Đăng Nhập APEXFORGE';
+    body.innerHTML = `
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab-btn ${!isReg ? 'active' : ''}" data-amode="login">Đăng Nhập</button>
+        <button type="button" class="auth-tab-btn ${isReg ? 'active' : ''}" data-amode="register">Tạo Tài Khoản Mới</button>
+      </div>
+      ${errMsg ? `<div class="form-error">${escapeHtml(errMsg)}</div>` : ''}
+      <form id="authForm">
+        ${isReg ? `
+          <div class="form-field">
+            <label for="authName">Tên hiển thị</label>
+            <input id="authName" class="form-input" type="text" required placeholder="VD: Nguyễn Minh Khoa" />
+          </div>
+        ` : ''}
+        <div class="form-field">
+          <label for="authEmail">Email hoặc Tên đăng nhập</label>
+          <input id="authEmail" class="form-input" type="text" required placeholder="VD: khoa@studio.vn" />
+        </div>
+        <div class="form-field">
+          <label for="authPass">Mật khẩu (tối thiểu 6 ký tự)</label>
+          <input id="authPass" class="form-input" type="password" required minlength="6" placeholder="••••••••" />
+        </div>
+        <button type="submit" class="btn-primary btn-full shimmer-btn" style="height:44px; margin-top:4px;">
+          ${iconSvg('user', 'ui-icon ui-icon-sm')}
+          <span>${isReg ? 'Tạo Tài Khoản & Đăng Nhập Ngay' : 'Đăng Nhập'}</span>
+        </button>
+      </form>
+      <p style="font-size:0.77rem; color:var(--text-muted); margin-top:12px; text-align:center;">
+        Tài khoản giúp bạn lưu bộ skill yêu thích, đánh giá 5 sao, gửi góp ý và đồng bộ trạng thái PRO VIP trên trình duyệt này.
+      </p>
+    `;
+    body.querySelectorAll('[data-amode]').forEach((b) => {
+      b.onclick = () => { state.authMode = b.dataset.amode; renderAuthModal(); };
+    });
+    $('authForm').onsubmit = (e) => {
+      e.preventDefault();
+      const email = ($('authEmail').value || '').trim().toLowerCase();
+      const pass = $('authPass').value || '';
+      const passHash = sha256HexSync('AF_USER_PW::' + pass);
+      if (isReg) {
+        const name = ($('authName').value || '').trim();
+        if (name.length < 2) return renderAuthModal('Vui lòng nhập tên hiển thị tối thiểu 2 ký tự.');
+        if (state.users.some((u) => u.email.toLowerCase() === email)) {
+          return renderAuthModal('Email/Tên đăng nhập này đã tồn tại. Vui lòng chuyển sang tab Đăng Nhập.');
+        }
+        const newUser = { name, email, passHash, createdAt: new Date().toISOString(), vipHash: state.vipUnlockedHash || '' };
+        state.users.push(newUser);
+        safeSaveJson('apexforge_users_v7', state.users);
+        state.sessionEmail = email;
+        localStorage.setItem('apexforge_session_v7', email);
+        syncAccountAndVipNav();
+        closeAuthModal();
+        showProNotification({ kicker: 'WELCOME TO APEXFORGE', title: `Tạo tài khoản thành công: ${name}`, meta: 'Bạn đã có thể đánh giá 5 sao & gửi góp ý!', icon: 'check' });
+        if (state.route.type !== 'catalog') renderDedicatedPage();
+      } else {
+        const found = state.users.find((u) => u.email.toLowerCase() === email && u.passHash === passHash);
+        if (!found) return renderAuthModal('Sai thông tin đăng nhập hoặc tài khoản chưa được tạo.');
+        state.sessionEmail = found.email;
+        localStorage.setItem('apexforge_session_v7', found.email);
+        if (found.vipHash && !state.vipUnlockedHash) {
+          state.vipUnlockedHash = found.vipHash;
+          localStorage.setItem('apexforge_vip_hash_v7', found.vipHash);
+        }
+        syncAccountAndVipNav();
+        closeAuthModal();
+        showProNotification({ kicker: 'SIGNED IN', title: `Chào mừng trở lại, ${found.name}!`, icon: 'check' });
+        if (state.route.type === 'catalog') renderCatalog();
+        else renderDedicatedPage();
+      }
+    };
+  }
+
+  function openVipModal() {
+    renderVipModal();
+    $('vipModal').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeVipModal() {
+    $('vipModal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  function renderVipModal(feedback = null) {
+    const vip = isVipUnlocked();
+    const body = $('vipModalBody');
+    if (vip) {
+      body.innerHTML = `
+        <div class="form-success" style="display:flex; align-items:center; gap:9px;">
+          ${iconSvg('unlock', 'ui-icon')}
+          <span><strong>Tài khoản đã kích hoạt PRO VIP Vĩnh Viễn!</strong> Toàn bộ 600+ PRO VIP Skills và 400+ PRO VIP Studio Mega-Prompts đã mở khóa hoàn toàn.</span>
+        </div>
+        <div class="vip-perks-grid" style="margin-bottom:16px;">
+          <div class="rich-block" style="padding:12px; font-size:0.8rem;">Tải không giới hạn toàn bộ SKILL.md VIP</div>
+          <div class="rich-block" style="padding:12px; font-size:0.8rem;">Xuất bộ cài .ps1 / .sh &amp; Auto-Install VIP</div>
+        </div>
+        <button class="btn-primary btn-full" id="vipDoneBrowseBtn">${iconSvg('crown', 'ui-icon ui-icon-sm')}<span>Khám Phá Ngay Kho PRO VIP</span></button>
+      `;
+      $('vipDoneBrowseBtn').onclick = () => {
+        closeVipModal();
+        state.access = 'vip';
+        $('accessFilter').value = 'vip';
+        navigateToCatalog('skills', true);
+      };
+      return;
+    }
+
+    body.innerHTML = `
+      <p style="font-size:0.86rem; color:var(--text-secondary); margin-bottom:14px;">
+        Nhập <strong>Mã Kích Hoạt PRO VIP</strong> (định dạng <code>APX7-XXXX-XXXX-XXXX</code>) để mở khóa vĩnh viễn toàn bộ các Skill &amp; Mega-Prompt trả phí siêu cấp trên mọi trang.
+      </p>
+      ${feedback ? `<div class="${feedback.ok ? 'form-success' : 'form-error'}">${escapeHtml(feedback.msg)}</div>` : ''}
+      <form id="vipActivateForm">
+        <div class="form-field">
+          <label for="vipKeyInput">Mã Kích Hoạt PRO VIP</label>
+          <input id="vipKeyInput" class="form-input" type="text" autocomplete="off" spellcheck="false" placeholder="APX7-XXXX-XXXX-XXXX" style="font-family:var(--font-mono); letter-spacing:0.08em; text-transform:uppercase; font-weight:700;" required />
+        </div>
+        <button type="submit" class="btn-primary btn-full shimmer-btn" style="height:44px;">
+          ${iconSvg('unlock', 'ui-icon ui-icon-sm')}
+          <span>Xác Thực &amp; Mở Khóa PRO VIP</span>
+        </button>
+      </form>
+
+      <div style="margin-top:18px; padding-top:16px; border-top:1px dashed var(--border-strong);">
+        <div style="font-size:0.75rem; font-family:var(--font-mono); font-weight:700; color:var(--gold); letter-spacing:0.08em; margin-bottom:8px;">CHƯA CÓ MÃ KÍCH HOẠT? MUA CHÍNH HÃNG TẠI ĐÂY</div>
+        <div class="zalo-phone-box" style="margin-bottom:10px;">
+          <div>
+            <div class="zalo-phone-lbl">LIÊN HỆ ZALO MUA MÃ VIP</div>
+            <div class="zalo-phone-num">${ZALO_DISPLAY}</div>
+          </div>
+          <button type="button" class="mini-btn" id="vipModalCopyZalo">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy SĐT</span></button>
+        </div>
+        <a class="zalo-cta-link shimmer-btn" href="${ZALO_URL}" target="_blank" rel="noopener">
+          ${iconSvg('message', 'ui-icon ui-icon-sm')}
+          <span>Nhắn Zalo Ngay: ${ZALO_DISPLAY}</span>
+        </a>
+      </div>
+    `;
+
+    $('vipModalCopyZalo').onclick = () => copyText(ZALO_PHONE, `Đã copy số Zalo: ${ZALO_DISPLAY}`, 'Mở Zalo để nhắn tin mua mã kích hoạt PRO VIP');
+    $('vipActivateForm').onsubmit = (e) => {
+      e.preventDefault();
+      const normalized = ($('vipKeyInput').value || '').trim().toUpperCase();
+      const digest = sha256HexSync(VIP_KEY_SALT + normalized);
+      if (!VIP_KEY_HASHES.has(digest)) {
+        return renderVipModal({ ok: false, msg: 'Mã kích hoạt không hợp lệ. Vui lòng kiểm tra lại hoặc liên hệ Zalo 0969.283.163 để nhận mã chính hãng.' });
+      }
+      state.vipUnlockedHash = digest;
+      localStorage.setItem('apexforge_vip_hash_v7', digest);
+      const u = getCurrentUser();
+      if (u) {
+        u.vipHash = digest;
+        safeSaveJson('apexforge_users_v7', state.users);
+      }
+      syncAccountAndVipNav();
+      showProNotification({ kicker: 'PRO VIP ACTIVATED', title: 'Mở khóa PRO VIP thành công!', meta: 'Toàn bộ 600+ VIP Skills & 400+ VIP Prompts đã sẵn sàng tải về', icon: 'crown' });
+      renderVipModal();
+      if (state.route.type === 'catalog') renderCatalog();
+      else renderDedicatedPage();
+    };
+  }
+
   /* ==================== DEDICATED FULL-PAGE VIEWS ==================== */
   function renderDedicatedPage() {
     const shell = $('dedicatedPageShell');
@@ -4853,10 +6865,12 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
       if (!sk) return navigateToCatalog('skills');
       const dom = DOMAINS.find((d) => d.id === sk.domain) || DOMAINS[0];
       const spec = getDomainSpec(sk.domain, dom);
+      const locked = isItemLocked(sk);
       const fullMd = renderFullSkillMarkdown(sk);
       const cmds = sk.commands || dom.commands;
       const compPrompts = sk.hasPromptPack ? getCompanionPrompts(sk) : [];
       const inStack = state.stackIds.has(sk.id);
+      const liveR = getLiveRatingInfo(sk);
       const isSaved = state.savedIds.has(sk.id);
       const snippetFn = dom.codeSnippets[(sk.codeIndex || 0) % dom.codeSnippets.length] || dom.codeSnippets[0];
       const related = ALL_SKILLS.filter((x) => x.domain === sk.domain && x.id !== sk.id).slice(0, 3);
@@ -4966,6 +6980,10 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
         `;
       }
 
+      if (locked) {
+        mainTabHtml = renderVipLockGate(sk);
+      }
+
       shell.innerHTML = `
         <div class="container page-enter">
           <div class="breadcrumb-bar">
@@ -4982,7 +7000,7 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
           <div class="detail-hero-card">
             <div class="card-badges">
               <span class="id-badge">${sk.id}</span>
-              <span class="tier-badge tier-${sk.tier}">${sk.isFlagship ? 'FLAGSHIP ' : ''}${sk.tier}</span>
+              ${sk.isVip ? `<span class="access-pill ${locked ? 'vip' : 'vip-unlocked'}">${iconSvg(locked ? 'lock' : 'unlock', 'ui-icon ui-icon-sm')}<span>${locked ? 'PRO VIP EXCLUSIVE' : 'PRO VIP UNLOCKED'}</span></span>` : `<span class="tier-badge tier-${sk.tier}">${sk.isFlagship ? 'FLAGSHIP ' : ''}${sk.tier}</span>`}
               <span class="id-badge" style="color:var(--gold);">${escapeHtml(dom.nameVi)}</span>
               ${sk.hasPromptPack ? `<span class="prompt-pack-pill">Kèm Bộ 3 Siêu Prompt</span>` : ''}
               <span class="id-badge">${sk.version} • ${sk.words.toLocaleString()} từ</span>
@@ -4992,7 +7010,7 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
             <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
               <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--text-muted);">TOOLCHAIN:</span>
               <span class="compat-pill">${escapeHtml(sk.toolchain)}</span>
-              <span class="compat-pill" style="display:inline-flex; align-items:center; gap:5px;">${iconSvg('star', 'ui-icon ui-icon-sm')}<span>${sk.rating} (${formatCompact(sk.installs)} lượt cài)</span></span>
+              <span class="compat-pill" style="display:inline-flex; align-items:center; gap:5px;">${iconSvg('star', 'ui-icon ui-icon-sm')}<span>${liveR.rating}/5 (${liveR.count} đánh giá • ${formatCompact(sk.installs)} lượt cài)</span></span>
             </div>
           </div>
 
@@ -5009,17 +7027,17 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
 
             <aside class="detail-sidebar">
               <div class="sidebar-panel gold-outline">
-                <h4>${iconSvg('bolt', 'ui-icon')}<span>Tự Động Cài Cho AI</span></h4>
-                <p style="font-size:0.81rem; color:var(--text-secondary);">Mở hướng dẫn cài nhanh hoặc xuất lệnh tự động ghi <code>SKILL.md</code> cho <strong>Antigravity, Gemini, Claude &amp; Cursor</strong>.</p>
-                <button class="btn-primary btn-full" id="sideAutoInstallBtn" style="height:44px; font-size:0.84rem;">${iconSvg('terminal', 'ui-icon ui-icon-sm')}<span>Tự Động Cài Antigravity / Gemini</span></button>
-                <button class="btn-contrast btn-full" id="sideCopyMdBtn" style="height:42px; font-size:0.83rem;">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Full SKILL.md</span></button>
+                <h4>${iconSvg(locked ? 'lock' : 'bolt', 'ui-icon')}<span>${locked ? 'Mở Khóa PRO VIP' : 'Tự Động Cài Cho AI'}</span></h4>
+                <p style="font-size:0.81rem; color:var(--text-secondary);">${locked ? 'Ấn phẩm PRO VIP yêu cầu nhập mã kích hoạt 1 lần để mở khóa tải xuống & cài đặt tự động.' : 'Mở hướng dẫn cài nhanh hoặc xuất lệnh tự động ghi <code>SKILL.md</code> cho <strong>Antigravity, Gemini, Claude &amp; Cursor</strong>.'}</p>
+                <button class="btn-primary btn-full shimmer-btn" id="sideAutoInstallBtn" style="height:44px; font-size:0.84rem;">${iconSvg(locked ? 'key' : 'terminal', 'ui-icon ui-icon-sm')}<span>${locked ? 'Nhập Mã Kích Hoạt VIP' : 'Tự Động Cài Antigravity / Gemini'}</span></button>
+                <button class="btn-contrast btn-full" id="sideCopyMdBtn" style="height:42px; font-size:0.83rem;">${iconSvg(locked ? 'message' : 'copy', 'ui-icon ui-icon-sm')}<span>${locked ? 'Mua Mã Qua Zalo 0969.283.163' : 'Copy Full SKILL.md'}</span></button>
               </div>
 
               <div class="sidebar-panel">
                 <h4>${iconSvg('download', 'ui-icon')}<span>Tải Tệp Trực Tiếp</span></h4>
-                <button class="btn-sm-gold btn-full" id="sideDlMd">${iconSvg('file', 'ui-icon ui-icon-sm')}<span>Tải File SKILL.md</span></button>
-                <button class="btn-sm-outline btn-full" id="sideDlPs1">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Installer Windows (.ps1)</span></button>
-                <button class="btn-sm-outline btn-full" id="sideDlSh">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Installer Mac/Linux (.sh)</span></button>
+                <button class="btn-sm-gold btn-full" id="sideDlMd">${iconSvg(locked ? 'lock' : 'file', 'ui-icon ui-icon-sm')}<span>${locked ? 'Tải File SKILL.md (VIP)' : 'Tải File SKILL.md'}</span></button>
+                <button class="btn-sm-outline btn-full" id="sideDlPs1">${iconSvg(locked ? 'lock' : 'download', 'ui-icon ui-icon-sm')}<span>Installer Windows (.ps1)</span></button>
+                <button class="btn-sm-outline btn-full" id="sideDlSh">${iconSvg(locked ? 'lock' : 'download', 'ui-icon ui-icon-sm')}<span>Installer Mac/Linux (.sh)</span></button>
                 <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:4px;">
                   <button class="btn-sm-outline" id="sideStackBtn" style="justify-content:center;">${iconSvg(inStack ? 'check' : 'plus', 'ui-icon ui-icon-sm')}<span>${inStack ? 'Trong Stack' : 'Gom Stack'}</span></button>
                   <button class="btn-sm-outline" id="sideSaveBtn" style="justify-content:center;">${iconSvg('bookmark', 'ui-icon ui-icon-sm')}<span>${isSaved ? 'Đã Lưu' : 'Lưu Lại'}</span></button>
@@ -5033,6 +7051,8 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
               </div>
             </aside>
           </div>
+
+          ${renderReviewsStudioHtml(sk)}
 
           <div style="margin-top:42px;">
             <div class="section-kicker">RELATED SKILLS IN ${escapeHtml(dom.nameEn.toUpperCase())}</div>
@@ -5055,26 +7075,38 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
         b.onclick = () => { state.installPageTarget = b.dataset.instTarget; renderDedicatedPage(); };
       });
 
-      $('sideAutoInstallBtn').onclick = () => openAutoInstallModal([sk]);
-      $('sideCopyMdBtn').onclick = () => copyText(fullMd, `Đã copy full SKILL.md (${sk.id})`, `Đường dẫn cài: ~/.gemini/config/skills/${sk.slug}/SKILL.md`);
-      $('sideDlMd').onclick = () => downloadFile(`${sk.slug}-SKILL.md`, fullMd, 'text/markdown;charset=utf-8', `Lưu vào ~/.gemini/config/skills/${sk.slug}/SKILL.md`);
-      $('sideDlPs1').onclick = () => downloadFile(`install-${sk.slug}.ps1`, buildInstallerScript([sk], state.stackPlatform, 'ps1'), 'text/plain;charset=utf-8', 'Chạy bằng PowerShell để tự cài');
-      $('sideDlSh').onclick = () => downloadFile(`install-${sk.slug}.sh`, buildInstallerScript([sk], state.stackPlatform, 'sh'), 'text/plain;charset=utf-8', 'Chạy bash trên macOS/Linux');
-      $('sideStackBtn').onclick = () => { toggleStack(sk.id); renderDedicatedPage(); };
+      const requireUnlock = (fn) => {
+        if (locked) {
+          openVipModal();
+          showProNotification({ kicker: 'PRO VIP LOCKED', title: 'Cần nhập Mã Kích Hoạt VIP để tải ấn phẩm này', meta: `Liên hệ Zalo ${ZALO_DISPLAY} để nhận mã chính hãng`, icon: 'lock' });
+          return;
+        }
+        fn();
+      };
+
+      $('sideAutoInstallBtn').onclick = () => requireUnlock(() => openAutoInstallModal([sk]));
+      $('sideCopyMdBtn').onclick = () => {
+        if (locked) { window.open(ZALO_URL, '_blank', 'noopener'); return; }
+        copyText(fullMd, `Đã copy full SKILL.md (${sk.id})`, `Đường dẫn cài: ~/.gemini/config/skills/${sk.slug}/SKILL.md`);
+      };
+      $('sideDlMd').onclick = () => requireUnlock(() => downloadFile(`${sk.slug}-SKILL.md`, fullMd, 'text/markdown;charset=utf-8', `Lưu vào ~/.gemini/config/skills/${sk.slug}/SKILL.md`));
+      $('sideDlPs1').onclick = () => requireUnlock(() => downloadFile(`install-${sk.slug}.ps1`, buildInstallerScript([sk], state.stackPlatform, 'ps1'), 'text/plain;charset=utf-8', 'Chạy bằng PowerShell để tự cài'));
+      $('sideDlSh').onclick = () => requireUnlock(() => downloadFile(`install-${sk.slug}.sh`, buildInstallerScript([sk], state.stackPlatform, 'sh'), 'text/plain;charset=utf-8', 'Chạy bash trên macOS/Linux'));
+      $('sideStackBtn').onclick = () => requireUnlock(() => { toggleStack(sk.id); renderDedicatedPage(); });
       $('sideSaveBtn').onclick = () => { toggleSave(sk.id); renderDedicatedPage(); };
       $('sideOpenGuideBtn').onclick = navigateToGuide;
 
       const inlineCopyAuto = $('inlineCopyAutoBtn');
-      if (inlineCopyAuto) inlineCopyAuto.onclick = () => copyText(buildAutoInstallPrompt([sk], state.installPageTarget), `Đã copy Lệnh Tự Động Cài (${state.installPageTarget.toUpperCase()})`);
+      if (inlineCopyAuto) inlineCopyAuto.onclick = () => requireUnlock(() => copyText(buildAutoInstallPrompt([sk], state.installPageTarget), `Đã copy Lệnh Tự Động Cài (${state.installPageTarget.toUpperCase()})`));
       const inlineSendGem = $('inlineSendGeminiBtn');
-      if (inlineSendGem) inlineSendGem.onclick = async () => {
+      if (inlineSendGem) inlineSendGem.onclick = () => requireUnlock(async () => {
         await copyText(buildAutoInstallPrompt([sk], 'gemini'), 'Đã copy lệnh nạp Skill & mở Google Gemini!', 'Nhấn Ctrl + V → Enter trong cửa sổ Gemini');
         window.open('https://gemini.google.com/app', '_blank', 'noopener');
-      };
+      });
       const inlinePs1 = $('inlineDlPs1Btn');
-      if (inlinePs1) inlinePs1.onclick = () => downloadFile(`install-${sk.slug}.ps1`, buildInstallerScript([sk], state.installPageTarget === 'gemini' ? 'antigravity' : state.installPageTarget, 'ps1'));
+      if (inlinePs1) inlinePs1.onclick = () => requireUnlock(() => downloadFile(`install-${sk.slug}.ps1`, buildInstallerScript([sk], state.installPageTarget === 'gemini' ? 'antigravity' : state.installPageTarget, 'ps1')));
       const inlineSh = $('inlineDlShBtn');
-      if (inlineSh) inlineSh.onclick = () => downloadFile(`install-${sk.slug}.sh`, buildInstallerScript([sk], state.installPageTarget === 'gemini' ? 'antigravity' : state.installPageTarget, 'sh'));
+      if (inlineSh) inlineSh.onclick = () => requireUnlock(() => downloadFile(`install-${sk.slug}.sh`, buildInstallerScript([sk], state.installPageTarget === 'gemini' ? 'antigravity' : state.installPageTarget, 'sh')));
 
       const copyCodeBtn = $('copyCodeSnippetBtn');
       if (copyCodeBtn) copyCodeBtn.onclick = () => copyText($('codeSnippetPre').textContent, 'Đã copy đoạn mã thực chiến!');
@@ -5085,6 +7117,7 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
       shell.querySelectorAll('[data-copy-comp]').forEach((b) => {
         b.onclick = () => copyText(compPrompts[Number(b.dataset.copyComp)].body, 'Đã copy Studio Prompt đi kèm!');
       });
+      bindReviewsStudio(shell, sk);
       observeScrollReveals();
       return;
     }
@@ -5092,8 +7125,10 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
     if (type === 'prompt') {
       const pr = PROMPT_MAP.get(id);
       if (!pr) return navigateToCatalog('prompts');
+      const locked = isItemLocked(pr);
       const liveText = renderFullPrompt(pr, state.promptVars);
       const related = ALL_PROMPTS.filter((x) => x.domain === pr.domain && x.id !== pr.id).slice(0, 3);
+      const liveR = getLiveRatingInfo(pr);
 
       shell.innerHTML = `
         <div class="container page-enter">
@@ -5109,10 +7144,10 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
           <div class="detail-hero-card">
             <div class="card-badges">
               <span class="id-badge">${pr.id}</span>
-              <span class="tier-badge tier-${pr.tier}">${pr.tier} STUDIO PROMPT</span>
+              ${pr.isVip ? `<span class="access-pill ${locked ? 'vip' : 'vip-unlocked'}">${iconSvg(locked ? 'lock' : 'unlock', 'ui-icon ui-icon-sm')}<span>${locked ? 'PRO VIP PROMPT' : 'PRO VIP UNLOCKED'}</span></span>` : `<span class="tier-badge tier-${pr.tier}">${pr.tier} STUDIO PROMPT</span>`}
               <span class="id-badge" style="color:var(--gold);">${escapeHtml(pr.domainNameVi)}</span>
               <span class="id-badge">Mode: ${escapeHtml(pr.mode)}</span>
-              <span class="id-badge">Zero-Error Spec</span>
+              <span class="compat-pill" style="display:inline-flex; align-items:center; gap:5px;">${iconSvg('star', 'ui-icon ui-icon-sm')}<span>${liveR.rating}/5 (${liveR.count})</span></span>
             </div>
             <h1 class="detail-title">${escapeHtml(pr.title)}</h1>
             <p class="detail-summary">${escapeHtml(pr.summary)}</p>
@@ -5121,31 +7156,35 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
           <div class="detail-layout">
             <div class="detail-main-card">
               <div class="detail-content-pad">
-                <div class="var-box">
-                  <div class="var-box-title" style="display:flex; align-items:center; gap:7px;">${iconSvg('sliders', 'ui-icon ui-icon-sm')}<span>Tùy Biến Tham Số Trực Tiếp (Live Variable Injector)</span></div>
-                  <div class="var-grid">
-                    ${pr.variables.map((v) => `
-                      <div class="var-field">
-                        <label for="pv_${v.key}">{{${v.key}}} — ${escapeHtml(v.label)}</label>
-                        <input id="pv_${v.key}" data-varkey="${v.key}" type="text" value="${escapeHtml(state.promptVars[v.key] ?? v.defaultVal)}" />
-                      </div>
-                    `).join('')}
+                ${locked ? renderVipLockGate(pr) : `
+                  <div class="var-box">
+                    <div class="var-box-title" style="display:flex; align-items:center; gap:7px;">${iconSvg('sliders', 'ui-icon ui-icon-sm')}<span>Tùy Biến Tham Số Trực Tiếp (Live Variable Injector)</span></div>
+                    <div class="var-grid">
+                      ${pr.variables.map((v) => `
+                        <div class="var-field">
+                          <label for="pv_${v.key}">{{${v.key}}} — ${escapeHtml(v.label)}</label>
+                          <input id="pv_${v.key}" data-varkey="${v.key}" type="text" value="${escapeHtml(state.promptVars[v.key] ?? v.defaultVal)}" />
+                        </div>
+                      `).join('')}
+                    </div>
                   </div>
-                </div>
-                <pre class="spec-viewer" id="livePromptViewer">${escapeHtml(liveText)}</pre>
+                  <pre class="spec-viewer" id="livePromptViewer">${escapeHtml(liveText)}</pre>
+                `}
               </div>
             </div>
 
             <aside class="detail-sidebar">
               <div class="sidebar-panel gold-outline">
-                <h4>${iconSvg('bolt', 'ui-icon')}<span>Dùng Ngay Trên AI</span></h4>
-                <p style="font-size:0.8rem; color:var(--text-secondary);">Prompt đã tích hợp sẵn Hợp đồng đầu ra, tiêu chuẩn thẩm mỹ, mã tham chiếu và cổng chặn lỗi 5 điểm.</p>
-                <button class="btn-primary btn-full" id="prCopyBtn" style="height:44px;">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Studio Mega-Prompt</span></button>
-                <button class="btn-contrast btn-full" id="prSendGeminiBtn" style="height:42px;">${iconSvg('external', 'ui-icon ui-icon-sm')}<span>Copy &amp; Mở Google Gemini</span></button>
-                <button class="btn-sm-outline btn-full" id="prDownloadBtn">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Tải File Prompt (.md)</span></button>
+                <h4>${iconSvg(locked ? 'lock' : 'bolt', 'ui-icon')}<span>${locked ? 'Mở Khóa PRO VIP' : 'Dùng Ngay Trên AI'}</span></h4>
+                <p style="font-size:0.8rem; color:var(--text-secondary);">${locked ? 'Prompt PRO VIP 9 tầng bao gồm Double-Pass Mastering & bộ Test QA tự động.' : 'Prompt đã tích hợp sẵn Hợp đồng đầu ra, tiêu chuẩn thẩm mỹ, mã tham chiếu và cổng chặn lỗi 5 điểm.'}</p>
+                <button class="btn-primary btn-full shimmer-btn" id="prCopyBtn" style="height:44px;">${iconSvg(locked ? 'key' : 'copy', 'ui-icon ui-icon-sm')}<span>${locked ? 'Nhập Mã Kích Hoạt VIP' : 'Copy Studio Mega-Prompt'}</span></button>
+                <button class="btn-contrast btn-full" id="prSendGeminiBtn" style="height:42px;">${iconSvg(locked ? 'message' : 'external', 'ui-icon ui-icon-sm')}<span>${locked ? 'Mua Mã Qua Zalo 0969.283.163' : 'Copy & Mở Google Gemini'}</span></button>
+                <button class="btn-sm-outline btn-full" id="prDownloadBtn">${iconSvg(locked ? 'lock' : 'download', 'ui-icon ui-icon-sm')}<span>Tải File Prompt (.md)</span></button>
               </div>
             </aside>
           </div>
+
+          ${renderReviewsStudioHtml(pr)}
 
           <div style="margin-top:42px;">
             <h3 class="section-title" style="margin-bottom:16px;">Studio Prompts Liên Quan</h3>
@@ -5156,19 +7195,157 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
 
       $('backPromptLink').onclick = () => navigateToCatalog('prompts');
       $('backPromptBtn').onclick = () => navigateToCatalog('prompts');
-      shell.querySelectorAll('input[data-varkey]').forEach((inp) => {
-        inp.addEventListener('input', (e) => {
-          state.promptVars[e.target.dataset.varkey] = e.target.value;
-          $('livePromptViewer').textContent = renderFullPrompt(pr, state.promptVars);
+      if (!locked) {
+        shell.querySelectorAll('input[data-varkey]').forEach((inp) => {
+          inp.addEventListener('input', (e) => {
+            state.promptVars[e.target.dataset.varkey] = e.target.value;
+            $('livePromptViewer').textContent = renderFullPrompt(pr, state.promptVars);
+          });
         });
-      });
-      $('prCopyBtn').onclick = () => copyText(renderFullPrompt(pr, state.promptVars), `Đã copy Studio Mega-Prompt ${pr.id}!`);
+      }
+      $('prCopyBtn').onclick = () => {
+        if (locked) return openVipModal();
+        copyText(renderFullPrompt(pr, state.promptVars), `Đã copy Studio Mega-Prompt ${pr.id}!`);
+      };
       $('prSendGeminiBtn').onclick = async () => {
+        if (locked) { window.open(ZALO_URL, '_blank', 'noopener'); return; }
         await copyText(renderFullPrompt(pr, state.promptVars), `Đã copy ${pr.id} & mở Google Gemini!`, 'Dán (Ctrl + V) và nhấn Enter trong cửa sổ Gemini');
         window.open('https://gemini.google.com/app', '_blank', 'noopener');
       };
-      $('prDownloadBtn').onclick = () => downloadFile(`${pr.slug}.md`, renderFullPrompt(pr, state.promptVars), 'text/markdown;charset=utf-8');
+      $('prDownloadBtn').onclick = () => {
+        if (locked) return openVipModal();
+        downloadFile(`${pr.slug}.md`, renderFullPrompt(pr, state.promptVars), 'text/markdown;charset=utf-8');
+      };
+      bindReviewsStudio(shell, pr);
       observeScrollReveals();
+      return;
+    }
+
+    if (type === 'community') {
+      const user = getCurrentUser();
+      shell.innerHTML = `
+        <div class="container page-enter">
+          <div class="breadcrumb-bar">
+            <div class="breadcrumb-trail">
+              <span class="breadcrumb-link" id="commBackLink" style="display:inline-flex; align-items:center; gap:6px;">${iconSvg('arrowLeft', 'ui-icon ui-icon-sm')}<span>Trang Chủ APEXFORGE</span></span>
+              <span>/</span>
+              <span style="color:var(--gold); font-weight:700;">CỘNG ĐỒNG ĐÁNH GIÁ &amp; GÓP Ý</span>
+            </div>
+            <button class="mini-btn" id="commBackBtn">${iconSvg('arrowLeft', 'ui-icon ui-icon-sm')}<span>Quay Lại Thư Viện</span></button>
+          </div>
+
+          <div class="detail-hero-card">
+            <div class="card-badges">
+              <span class="tier-badge tier-APEX">COMMUNITY HUB</span>
+              <span class="id-badge" style="color:var(--gold);">${state.communityPosts.length} Bài Đóng Góp &amp; Đề Xuất</span>
+            </div>
+            <h1 class="detail-title">Cộng Đồng Đánh Giá, Góp Ý &amp; Đề Xuất Skill Mới</h1>
+            <p class="detail-summary">Tạo tài khoản thành viên để bình chọn đề xuất, góp ý cải thiện chất lượng Prompt/Skill hoặc đặt yêu cầu bộ kỹ năng mới trực tiếp cho đội ngũ APEXFORGE.</p>
+          </div>
+
+          <div class="community-grid">
+            <div class="sidebar-panel gold-outline" style="position:sticky; top:92px;">
+              <h4>${iconSvg('message', 'ui-icon')}<span>Gửi Góp Ý / Đề Xuất Mới</span></h4>
+              ${!user ? `
+                <p style="font-size:0.84rem; color:var(--text-secondary);">Đăng nhập hoặc tạo tài khoản miễn phí trong 5 giây để gửi góp ý và nhận huy hiệu thành viên.</p>
+                <button class="btn-primary btn-full shimmer-btn" id="commSignInBtn">${iconSvg('user', 'ui-icon ui-icon-sm')}<span>Đăng Nhập / Tạo Tài Khoản</span></button>
+              ` : `
+                <form id="commPostForm">
+                  <div class="form-field">
+                    <label for="commCat">Phân loại</label>
+                    <select id="commCat" class="form-input">
+                      <option value="Đề xuất Skill mới">Đề xuất Skill mới</option>
+                      <option value="Đánh giá chất lượng">Đánh giá chất lượng</option>
+                      <option value="Góp ý giao diện">Góp ý giao diện</option>
+                      <option value="Báo lỗi kỹ thuật">Báo lỗi kỹ thuật</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label for="commTitle">Tiêu đề ngắn gọn</label>
+                    <input id="commTitle" class="form-input" type="text" required placeholder="VD: Thêm bộ Skill After Effects + Roblox VFX..." />
+                  </div>
+                  <div class="form-field">
+                    <label for="commBody">Nội dung chi tiết</label>
+                    <textarea id="commBody" class="form-textarea" required placeholder="Mô tả chi tiết nhu cầu hoặc góp ý của bạn..."></textarea>
+                  </div>
+                  <button type="submit" class="btn-primary btn-full shimmer-btn" style="height:42px;">${iconSvg('message', 'ui-icon ui-icon-sm')}<span>Đăng Góp Ý Lên Cộng Đồng</span></button>
+                </form>
+              `}
+            </div>
+
+            <div class="review-list">
+              ${state.communityPosts.map((p) => {
+                const voted = state.upvotedIds.has(p.id);
+                return `
+                  <article class="review-item" style="background:var(--bg-card); padding:18px 20px;">
+                    <div class="review-item-top">
+                      <div class="review-author">
+                        <span class="user-avatar-chip">${escapeHtml((p.author || 'U').charAt(0).toUpperCase())}</span>
+                        <span>${escapeHtml(p.author)}</span>
+                        <span class="tier-badge ${p.role === 'PRO VIP' ? 'tier-APEX' : 'tier-PRO'}" style="font-size:0.6rem;">${escapeHtml(p.role)}</span>
+                        <span class="id-badge">${escapeHtml(p.cat)}</span>
+                      </div>
+                      <button class="upvote-btn ${voted ? 'voted' : ''}" data-upvote="${p.id}">
+                        ${iconSvg('thumbsUp', 'ui-icon ui-icon-sm')}
+                        <span>${p.votes}</span>
+                      </button>
+                    </div>
+                    <h4 style="font-family:var(--font-display); font-size:1.02rem; font-weight:800;">${escapeHtml(p.title)}</h4>
+                    <p style="font-size:0.85rem; color:var(--text-secondary); line-height:1.58;">${escapeHtml(p.body)}</p>
+                    <div style="font-size:0.72rem; color:var(--text-muted);">${escapeHtml(p.date)}</div>
+                  </article>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+      $('commBackLink').onclick = () => navigateToCatalog('skills');
+      $('commBackBtn').onclick = () => navigateToCatalog('skills');
+      const cs = $('commSignInBtn');
+      if (cs) cs.onclick = () => openAuthModal('register');
+      const cf = $('commPostForm');
+      if (cf) {
+        cf.onsubmit = (e) => {
+          e.preventDefault();
+          const title = ($('commTitle').value || '').trim();
+          const bodyText = ($('commBody').value || '').trim();
+          if (title.length < 4 || bodyText.length < 8) {
+            return showProNotification({ kicker: 'VALIDATION', title: 'Vui lòng nhập đầy đủ tiêu đề và nội dung góp ý', icon: 'message' });
+          }
+          state.communityPosts.unshift({
+            id: 'FB-' + Date.now(),
+            author: user.name,
+            role: isVipUnlocked() ? 'PRO VIP' : 'MEMBER',
+            cat: $('commCat').value,
+            title,
+            body: bodyText,
+            votes: 1,
+            date: 'Vừa xong'
+          });
+          safeSaveJson('apexforge_community_v7', state.communityPosts);
+          syncAccountAndVipNav();
+          showProNotification({ kicker: 'FEEDBACK POSTED', title: 'Đã đăng góp ý của bạn lên cộng đồng!', icon: 'check' });
+          renderDedicatedPage();
+        };
+      }
+      shell.querySelectorAll('[data-upvote]').forEach((btn) => {
+        btn.onclick = () => {
+          const pid = btn.dataset.upvote;
+          const post = state.communityPosts.find((x) => x.id === pid);
+          if (!post) return;
+          if (state.upvotedIds.has(pid)) {
+            state.upvotedIds.delete(pid);
+            post.votes = Math.max(0, post.votes - 1);
+          } else {
+            state.upvotedIds.add(pid);
+            post.votes += 1;
+          }
+          safeSaveSet('apexforge_upvotes_v7', state.upvotedIds);
+          safeSaveJson('apexforge_community_v7', state.communityPosts);
+          renderDedicatedPage();
+        };
+      });
       return;
     }
 
@@ -5176,6 +7353,7 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
       const kit = KIT_MAP.get(id);
       if (!kit) return navigateToCatalog('installers');
       const skills = kit.skillIds.map((sid) => SKILL_MAP.get(sid)).filter(Boolean);
+      const unlockedSkills = skills.filter((s) => !isItemLocked(s));
 
       shell.innerHTML = `
         <div class="container page-enter">
@@ -5208,10 +7386,10 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
       `;
       $('backKitLink').onclick = () => navigateToCatalog('installers');
       $('backKitBtn').onclick = () => navigateToCatalog('installers');
-      $('kitPageAutoBtn').onclick = () => openAutoInstallModal(skills);
-      $('kitPagePs1Btn').onclick = () => downloadFile(`apexforge-${kit.id.toLowerCase()}.ps1`, buildInstallerScript(skills, state.stackPlatform, 'ps1'), 'text/plain;charset=utf-8', `Gồm ${skills.length} skills đầy đủ`);
-      $('kitPageShBtn').onclick = () => downloadFile(`apexforge-${kit.id.toLowerCase()}.sh`, buildInstallerScript(skills, state.stackPlatform, 'sh'), 'text/plain;charset=utf-8', `Gồm ${skills.length} skills đầy đủ`);
-      $('kitPageMdBtn').onclick = () => downloadFile(`apexforge-${kit.id.toLowerCase()}.md`, skills.map((s) => renderFullSkillMarkdown(s)).join('\n\n===\n\n'), 'text/markdown;charset=utf-8');
+      $('kitPageAutoBtn').onclick = () => openAutoInstallModal(unlockedSkills);
+      $('kitPagePs1Btn').onclick = () => downloadFile(`apexforge-${kit.id.toLowerCase()}.ps1`, buildInstallerScript(unlockedSkills, state.stackPlatform, 'ps1'), 'text/plain;charset=utf-8', `Gồm ${unlockedSkills.length} skills đã mở khóa`);
+      $('kitPageShBtn').onclick = () => downloadFile(`apexforge-${kit.id.toLowerCase()}.sh`, buildInstallerScript(unlockedSkills, state.stackPlatform, 'sh'), 'text/plain;charset=utf-8', `Gồm ${unlockedSkills.length} skills đã mở khóa`);
+      $('kitPageMdBtn').onclick = () => downloadFile(`apexforge-${kit.id.toLowerCase()}.md`, unlockedSkills.map((s) => renderFullSkillMarkdown(s)).join('\n\n===\n\n'), 'text/markdown;charset=utf-8');
       observeScrollReveals();
       return;
     }
@@ -5430,7 +7608,7 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
       state.stackIds.add(skillId);
       showProNotification({ kicker: 'INSTALLER STACK UPDATED', title: `Đã thêm ${skillId} vào Bộ Cài Của Tôi`, meta: `Tổng cộng ${state.stackIds.size} skills sẵn sàng xuất`, icon: 'bolt' });
     }
-    safeSaveSet('apexforge_stack_v6', state.stackIds);
+    safeSaveSet('apexforge_stack_v7', state.stackIds);
     updateCounters();
     if (state.route.type === 'catalog') renderCatalog();
     renderDrawer();
@@ -5444,7 +7622,7 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
       state.savedIds.add(id);
       showProNotification({ kicker: 'SAVED TO VAULT', title: `Đã lưu ${id} vào kho cá nhân`, icon: 'bookmark' });
     }
-    safeSaveSet('apexforge_saved_v6', state.savedIds);
+    safeSaveSet('apexforge_saved_v7', state.savedIds);
     updateCounters();
     if (state.route.type === 'catalog') renderCatalog();
   }
@@ -5473,12 +7651,14 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
 
   function resetAllFilters() {
     state.domain = 'all';
+    state.access = 'all';
     state.tier = 'all';
     state.compat = 'all';
     state.sort = 'featured';
     state.query = '';
     state.page = 1;
     $('searchInput').value = '';
+    $('accessFilter').value = 'all';
     $('tierFilter').value = 'all';
     $('compatFilter').value = 'all';
     $('sortFilter').value = 'featured';
@@ -5494,13 +7674,54 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
     btn.addEventListener('click', () => {
       const v = btn.dataset.view;
       if (v === 'guide') navigateToGuide();
+      else if (v === 'community') navigateToCommunity();
       else navigateToCatalog(v, false);
     });
   });
 
   $('ctaExploreSkills').addEventListener('click', () => navigateToCatalog('skills', true));
   $('ctaExplorePrompts').addEventListener('click', () => navigateToCatalog('prompts', true));
-  $('ctaOpenGuide').addEventListener('click', navigateToGuide);
+  $('ctaOpenVip').addEventListener('click', openVipModal);
+  $('openVipModalBtn').addEventListener('click', openVipModal);
+  $('accountNavBtn').addEventListener('click', () => openAuthModal('login'));
+  $('closeAuthModalBtn').addEventListener('click', closeAuthModal);
+  $('authModal').addEventListener('click', (e) => { if (e.target === $('authModal')) closeAuthModal(); });
+  $('closeVipModalBtn').addEventListener('click', closeVipModal);
+  $('vipModal').addEventListener('click', (e) => { if (e.target === $('vipModal')) closeVipModal(); });
+
+  // Hyper-Animated Zalo Concierge Dock Interactions
+  const zaloDock = $('zaloDock');
+  const zaloFab = $('zaloFabBtn');
+  if (zaloDock && zaloFab) {
+    zaloFab.addEventListener('click', () => {
+      const open = zaloDock.classList.toggle('open');
+      $('zaloPopover').setAttribute('aria-hidden', String(!open));
+    });
+    zaloFab.addEventListener('pointermove', (e) => {
+      const r = zaloFab.getBoundingClientRect();
+      const dx = (e.clientX - (r.left + r.width / 2)) * 0.14;
+      const dy = (e.clientY - (r.top + r.height / 2)) * 0.14;
+      zaloFab.style.transform = `translate3d(${dx.toFixed(1)}px, ${(dy - 3).toFixed(1)}px, 0) scale(1.03)`;
+    });
+    zaloFab.addEventListener('pointerleave', () => { zaloFab.style.transform = ''; });
+    $('closeZaloPopBtn').addEventListener('click', () => {
+      zaloDock.classList.remove('open');
+      $('zaloPopover').setAttribute('aria-hidden', 'true');
+    });
+    $('copyZaloPhoneBtn').addEventListener('click', () => copyText(ZALO_PHONE, `Đã copy Zalo: ${ZALO_DISPLAY}`, 'Liên hệ Zalo để nhận mã kích hoạt PRO VIP'));
+    $('zaloOpenVipKeyBtn').addEventListener('click', () => {
+      zaloDock.classList.remove('open');
+      openVipModal();
+    });
+  }
+
+  $('accessFilter').addEventListener('change', (e) => { state.access = e.target.value; state.page = 1; renderCatalog(); });
+  $('quickFilterVipBtn').addEventListener('click', () => {
+    state.access = state.access === 'vip' ? 'all' : 'vip';
+    $('accessFilter').value = state.access;
+    state.page = 1;
+    renderCatalog();
+  });
 
   $('pillarsGrid').addEventListener('click', (e) => {
     const card = e.target.closest('[data-pillar]');
@@ -5552,19 +7773,23 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
       else if (type === 'prompt') navigateToPromptPage(id);
       else if (type === 'kit') navigateToKitPage(id);
     } else if (action === 'open-install-tab') {
-      // Opens dedicated Full Skill Page directly to the integrated AI Installation & Guide tab!
       navigateToSkillPage(id, 'install');
+    } else if (action === 'open-vip') {
+      openVipModal();
     } else if (action === 'save') {
       toggleSave(id);
     } else if (action === 'copy') {
       if (type === 'prompt') {
         const pr = PROMPT_MAP.get(id);
-        if (pr) copyText(renderFullPrompt(pr), `Đã copy Studio Mega-Prompt ${pr.id}!`);
+        if (pr) {
+          if (isItemLocked(pr)) return openVipModal();
+          copyText(renderFullPrompt(pr), `Đã copy Studio Mega-Prompt ${pr.id}!`);
+        }
       }
     } else if (action.startsWith('kit-')) {
       const kit = KIT_MAP.get(id);
       if (!kit) return;
-      const skills = kit.skillIds.map((sid) => SKILL_MAP.get(sid)).filter(Boolean);
+      const skills = kit.skillIds.map((sid) => SKILL_MAP.get(sid)).filter((s) => s && !isItemLocked(s));
       if (action === 'kit-auto') openAutoInstallModal(skills);
       else if (action === 'kit-ps1') downloadFile(`apexforge-${kit.id.toLowerCase()}.ps1`, buildInstallerScript(skills, state.stackPlatform, 'ps1'), 'text/plain;charset=utf-8', `Gồm ${skills.length} skills đầy đủ`);
       else if (action === 'kit-sh') downloadFile(`apexforge-${kit.id.toLowerCase()}.sh`, buildInstallerScript(skills, state.stackPlatform, 'sh'), 'text/plain;charset=utf-8', `Gồm ${skills.length} skills đầy đủ`);
@@ -5632,10 +7857,10 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
   $('quickAddPageBtn').addEventListener('click', () => {
     let added = 0;
     state.currentPageItems.forEach(({ type, item }) => {
-      if (type === 'skill') { state.stackIds.add(item.id); added++; }
+      if (type === 'skill' && !isItemLocked(item)) { state.stackIds.add(item.id); added++; }
     });
-    if (!added) return showProNotification({ kicker: 'NOTICE', title: 'Chuyển sang tab Thư Viện Skills để thêm hàng loạt!', icon: 'bolt' });
-    safeSaveSet('apexforge_stack_v6', state.stackIds);
+    if (!added) return showProNotification({ kicker: 'NOTICE', title: 'Chuyển sang tab Thư Viện Skills (hoặc mở khóa VIP) để thêm hàng loạt!', icon: 'bolt' });
+    safeSaveSet('apexforge_stack_v7', state.stackIds);
     updateCounters();
     renderCatalog();
     showProNotification({ kicker: 'BATCH ADDED', title: `Đã thêm ${added} skills trên trang này vào Bộ Cài`, meta: `Tổng cộng ${state.stackIds.size} skills`, icon: 'bolt' });
@@ -5643,19 +7868,19 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
 
   $('exportCatalogJsonBtn').addEventListener('click', () => {
     const payload = {
-      brand: 'APEXFORGE V6',
+      brand: 'APEXFORGE V7',
       exportedAt: new Date().toISOString(),
       totals: { skills: ALL_SKILLS.length, prompts: ALL_PROMPTS.length, installerKits: INSTALLER_KITS.length, domains: DOMAINS.length },
-      skills: ALL_SKILLS.map(({ id, slug, domain, tier, title, version, words, hasPromptPack }) => ({ id, slug, domain, tier, title, version, words, hasPromptPack })),
-      prompts: ALL_PROMPTS.map(({ id, slug, domain, tier, mode, title, words }) => ({ id, slug, domain, tier, mode, title, words }))
+      skills: ALL_SKILLS.map(({ id, slug, domain, tier, isVip, title, version, words, hasPromptPack }) => ({ id, slug, domain, tier, isVip: Boolean(isVip), title, version, words, hasPromptPack })),
+      prompts: ALL_PROMPTS.map(({ id, slug, domain, tier, isVip, mode, title, words }) => ({ id, slug, domain, tier, isVip: Boolean(isVip), mode, title, words }))
     };
-    downloadFile('apexforge-v6-full-index.json', JSON.stringify(payload, null, 2), 'application/json;charset=utf-8', 'Toàn bộ mục lục 3,220 Skills & 2,010 Prompts');
+    downloadFile('apexforge-v7-full-index.json', JSON.stringify(payload, null, 2), 'application/json;charset=utf-8', `Toàn bộ mục lục ${ALL_SKILLS.length.toLocaleString()} Skills & ${ALL_PROMPTS.length.toLocaleString()} Prompts`);
   });
 
   $('footerGuideBtn').addEventListener('click', navigateToGuide);
   $('footerDownloadStarterBtn').addEventListener('click', () => {
-    const starter = ALL_SKILLS.filter((s) => s.tier === 'APEX').slice(0, 30);
-    downloadFile('apexforge-v6-starter-30-apex-skills.ps1', buildInstallerScript(starter, state.stackPlatform, 'ps1'), 'text/plain;charset=utf-8', '30 APEX Skills tinh hoa kèm Siêu Lệnh');
+    const starter = ALL_SKILLS.filter((s) => s.tier === 'APEX' && !s.isVip).slice(0, 30);
+    downloadFile('apexforge-v7-starter-30-free-apex-skills.ps1', buildInstallerScript(starter, state.stackPlatform, 'ps1'), 'text/plain;charset=utf-8', '30 Free APEX Skills tinh hoa kèm Siêu Lệnh');
   });
   $('footerBackTopBtn').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
@@ -5678,18 +7903,26 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
       setTimeout(() => { $('searchInput').focus(); $('searchInput').select(); }, 80);
     } else if (e.key === 'Escape') {
       if ($('autoInstallModal').classList.contains('open')) closeAutoInstallModal();
+      if ($('authModal').classList.contains('open')) closeAuthModal();
+      if ($('vipModal').classList.contains('open')) closeVipModal();
       if ($('stackDrawer').classList.contains('open')) $('stackDrawer').classList.remove('open');
+      if (zaloDock) zaloDock.classList.remove('open');
     }
   });
 
   window.__APEXFORGE__ = {
     getStats: () => ({
+      version: 'V7',
       skills: ALL_SKILLS.length,
       prompts: ALL_PROMPTS.length,
+      vipSkills: ALL_SKILLS.filter((s) => s.isVip).length,
+      vipPrompts: ALL_PROMPTS.filter((p) => p.isVip).length,
       kits: INSTALLER_KITS.length,
       domains: DOMAINS.length,
-      flagships: FLAGSHIP_SKILLS.length
-    })
+      flagships: FLAGSHIP_SKILLS.length,
+      vipUnlocked: isVipUnlocked()
+    }),
+    sha256: sha256HexSync
   };
 
   /* ==================== INIT ==================== */

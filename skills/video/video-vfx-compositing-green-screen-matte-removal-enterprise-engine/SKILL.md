@@ -1,7 +1,7 @@
 ---
 name: video-vfx-compositing-green-screen-matte-removal-enterprise-engine
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về VFX Compositing, Green Screen & Matte Removal (AI Video & Cinema) theo chuẩn Enterprise Engine. Tích hợp 4 siêu lệnh (/shot-bible, /write-shots, /ffmpeg-master, /karaoke-ass), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0527
+id: SKL-0607
 domain: AI Video & Cinema
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # VFX COMPOSITING, GREEN SCREEN & MATTE REMOVAL — ENTERPRISE ENGINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0527 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0607 | MASTER TIER)**
 > Lĩnh vực: **AI Video & Cinema** | Stack thực thi: `Gemini Omni / Veo 3 / Kling / Sora + FFmpeg 7 + Loudnorm -14 LUFS + ASS Subtitles`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

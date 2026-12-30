@@ -1,7 +1,7 @@
 ---
 name: uiux-luxury-black-white-gold-editorial-token-system-batch-builder
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Luxury Black-White-Gold Editorial Token System (UI/UX & Design) theo chuẩn Batch Builder. Tích hợp 4 siêu lệnh (/design-tokens, /bento-layout, /ux-audit, /micro-polish), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1371
+id: SKL-1591
 domain: UI/UX & Design
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # LUXURY BLACK-WHITE-GOLD EDITORIAL TOKEN SYSTEM — BATCH BUILDER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1371 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1591 | MASTER TIER)**
 > Lĩnh vực: **UI/UX & Design** | Stack thực thi: `CSS Variables + Fluid Clamp + Figma Variables + WCAG AAA`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

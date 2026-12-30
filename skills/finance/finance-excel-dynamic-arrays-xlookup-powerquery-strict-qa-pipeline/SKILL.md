@@ -1,7 +1,7 @@
 ---
 name: finance-excel-dynamic-arrays-xlookup-powerquery-strict-qa-pipeline
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Excel Dynamic Arrays, XLOOKUP & PowerQuery (Excel & Finance Ops) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/excel-engine, /dcf-model, /kpi-board, /quant-backtest), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2757
+id: SKL-3137
 domain: Excel & Finance Ops
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # EXCEL DYNAMIC ARRAYS, XLOOKUP & POWERQUERY — STRICT QA PIPELINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2757 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3137 | MASTER TIER)**
 > Lĩnh vực: **Excel & Finance Ops** | Stack thực thi: `Excel 365 XLOOKUP/VBA + Python openpyxl + NumPy`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

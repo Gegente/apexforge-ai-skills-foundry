@@ -1,7 +1,7 @@
 ---
 name: ecommerce-frictionless-1-page-checkout-cart-recovery-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Frictionless 1-Page Checkout & Cart Recovery (E-Commerce & SaaS) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/cro-audit, /pricing-tier, /checkout-flow, /winback-seq), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2721
+id: SKL-3101
 domain: E-Commerce & SaaS
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # FRICTIONLESS 1-PAGE CHECKOUT & CART RECOVERY — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2721 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3101 | ELITE TIER)**
 > Lĩnh vực: **E-Commerce & SaaS** | Stack thực thi: `GA4 Funnels + Stripe/Shopify + A/B Conversion`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

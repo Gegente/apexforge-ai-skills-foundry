@@ -1,7 +1,7 @@
 ---
 name: education-visual-concept-breakdown-analogy-engine-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Visual Concept Breakdown & Analogy Engine (Education & Courses) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/syllabus-pro, /lesson-deck, /quiz-bank, /socratic-tutor), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2962
+id: SKL-3342
 domain: Education & Courses
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # VISUAL CONCEPT BREAKDOWN & ANALOGY ENGINE — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2962 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3342 | MASTER TIER)**
 > Lĩnh vực: **Education & Courses** | Stack thực thi: `Bloom Taxonomy + Backward Design + Interactive PPTX`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

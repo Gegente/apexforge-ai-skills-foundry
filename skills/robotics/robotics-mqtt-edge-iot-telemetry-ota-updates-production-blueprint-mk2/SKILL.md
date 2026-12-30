@@ -1,7 +1,7 @@
 ---
 name: robotics-mqtt-edge-iot-telemetry-ota-updates-production-blueprint-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về MQTT / Edge IoT Telemetry & OTA Updates (Hardware & Robotics) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/esp32-fw, /pid-tune, /ros2-node, /bom-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3134
+id: SKL-3514
 domain: Hardware & Robotics
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # MQTT / EDGE IOT TELEMETRY & OTA UPDATES — PRODUCTION BLUEPRINT MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3134 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3514 | MASTER TIER)**
 > Lĩnh vực: **Hardware & Robotics** | Stack thực thi: `PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,7 +1,7 @@
 ---
 name: architecture-material-moodboard-acoustic-biophilic-design-auto-scaling-core
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Material Moodboard, Acoustic & Biophilic Design (Architecture & Interior) theo chuẩn Auto-Scaling Core. Tích hợp 4 siêu lệnh (/archviz-prompt, /space-plan, /lighting-plan, /material-board), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2880
+id: SKL-3260
 domain: Architecture & Interior
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # MATERIAL MOODBOARD, ACOUSTIC & BIOPHILIC DESIGN — AUTO-SCALING CORE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2880 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3260 | MASTER TIER)**
 > Lĩnh vực: **Architecture & Interior** | Stack thực thi: `Blender Cycles / D5 Render / SketchUp / Revit`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

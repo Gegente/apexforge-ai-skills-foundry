@@ -1,7 +1,7 @@
 ---
 name: architecture-bim-sketchup-blender-archviz-workflow-zero-bug-master
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về BIM / SketchUp / Blender ArchViz Workflow (Architecture & Interior) theo chuẩn Zero-Bug Master. Tích hợp 4 siêu lệnh (/archviz-prompt, /space-plan, /lighting-plan, /material-board), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2894
+id: SKL-3274
 domain: Architecture & Interior
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # BIM / SKETCHUP / BLENDER ARCHVIZ WORKFLOW — ZERO-BUG MASTER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2894 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3274 | PRO TIER)**
 > Lĩnh vực: **Architecture & Interior** | Stack thực thi: `Blender Cycles / D5 Render / SketchUp / Revit`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,7 +1,7 @@
 ---
 name: education-online-course-script-video-module-production-production-blueprint-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Online Course Script & Video Module Production (Education & Courses) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/syllabus-pro, /lesson-deck, /quiz-bank, /socratic-tutor), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2988
+id: SKL-3368
 domain: Education & Courses
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # ONLINE COURSE SCRIPT & VIDEO MODULE PRODUCTION — PRODUCTION BLUEPRINT MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2988 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3368 | PRO TIER)**
 > Lĩnh vực: **Education & Courses** | Stack thực thi: `Bloom Taxonomy + Backward Design + Interactive PPTX`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

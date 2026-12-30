@@ -1,7 +1,7 @@
 ---
 name: security-authentication-oauth2-pkce-session-hardening-interactive-pack
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Authentication, OAuth2/PKCE & Session Hardening (Cybersecurity & AppSec) theo chuẩn Interactive Pack. Tích hợp 4 siêu lệnh (/owasp-audit, /harden-headers, /threat-model, /patch-vuln), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2518
+id: SKL-2888
 domain: Cybersecurity & AppSec
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # AUTHENTICATION, OAUTH2/PKCE & SESSION HARDENING — INTERACTIVE PACK
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2518 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2888 | PRO TIER)**
 > Lĩnh vực: **Cybersecurity & AppSec** | Stack thực thi: `OWASP ASVS + Semgrep + Trivy + CSP + OAuth2/PKCE`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

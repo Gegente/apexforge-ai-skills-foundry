@@ -1,7 +1,7 @@
 ---
 name: robotics-pid-control-loops-sensor-fusion-imu-kalman-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về PID Control Loops & Sensor Fusion (IMU/Kalman) (Hardware & Robotics) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/esp32-fw, /pid-tune, /ros2-node, /bom-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3073
+id: SKL-3453
 domain: Hardware & Robotics
 tier: APEX
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # PID CONTROL LOOPS & SENSOR FUSION (IMU/KALMAN) — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3073 | APEX TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3453 | APEX TIER)**
 > Lĩnh vực: **Hardware & Robotics** | Stack thực thi: `PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

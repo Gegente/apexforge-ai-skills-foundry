@@ -1,7 +1,7 @@
 ---
 name: 3d-web3d-glb-gltf-optimization-draco-pipeline-rapid-studio-workflow
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Web3D GLB/GLTF Optimization & Draco Pipeline (3D, Blender & CAD) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/bpy-scene, /geo-nodes, /pbr-gold, /pack-glb), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1629
+id: SKL-1899
 domain: 3D, Blender & CAD
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # WEB3D GLB/GLTF OPTIMIZATION & DRACO PIPELINE — RAPID STUDIO WORKFLOW
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1629 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1899 | ELITE TIER)**
 > Lĩnh vực: **3D, Blender & CAD** | Stack thực thi: `Blender 4.2 bpy + Cycles AgX + CadQuery + glTF-Transform`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

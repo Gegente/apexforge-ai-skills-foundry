@@ -422,5 +422,363 @@ export function bootPageEntrance() {
   });
 }
 \`\`\``
+  },
+  {
+    id: 'SKL-0007',
+    slug: 'powerpoint-v7-apple-keynote-3d-morph-master-vip',
+    domain: 'powerpoint',
+    tier: 'APEX',
+    isVip: true,
+    hasPromptPack: true,
+    title: 'PowerPoint V7 Apple-Grade Keynote & 3D Morph Masterpiece Engine',
+    summary: '[PRO VIP EXCLUSIVE] Hệ thống dựng bài thuyết trình Keynote/Pitch chuẩn Apple & McKinsey bằng Python OOXML + Auto-Layout Engine + 3D Camera Morph + Kiểm duyệt PNG tự động bằng LibreOffice không 1 lỗi nhỏ.',
+    version: 'v7.0 VIP',
+    words: 5480,
+    rating: 5.0,
+    installs: 28900,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['PRO VIP', 'PowerPoint V7', '3D Morph', 'Apple Keynote', 'Zero-Repair OOXML'],
+    toolchain: 'Python 3.12, python-pptx, lxml, Pillow, LibreOffice Headless, pdftoppm Auto-QA',
+    commands: [
+      { cmd: '/vip-keynote', desc: 'Sinh toàn bộ deck 15-30 slide phong cách Apple Keynote với hệ lưới Bento + Morph 65% lượt chuyển.' },
+      { cmd: '/vip-chart-studio', desc: 'Tạo biểu đồ Native Editable PowerPoint chuẩn tạp chí Financial Times tự cân chỉnh nhãn.' },
+      { cmd: '/vip-visual-qa', desc: 'Xuất PNG 150 DPI từng slide và chạy thuật toán đo tương phản WCAG + kiểm tràn dấu tiếng Việt.' },
+      { cmd: '/vip-executive-polish', desc: 'Nâng cấp file .pptx có sẵn lên thẩm mỹ Light/Dark Luxury mà giữ nguyên 100% dữ liệu gốc.' }
+    ],
+    fullMarkdown: `---
+name: powerpoint-v7-apple-keynote-3d-morph-master-vip
+description: [PRO VIP EXCLUSIVE] Dùng khi người dùng cần tạo bộ slide PowerPoint đẳng cấp thương mại (Apple Keynote, Investor Pitch Deck triệu đô, Báo cáo Tập đoàn) bằng Python OOXML sạch 100% Repair, Morph vật thể lớn >=65%, biểu đồ Native Editable và tự kiểm ảnh từng trang.
+version: 7.0.0-vip
+tier: APEX
+vip_exclusive: true
+commands: [/vip-keynote, /vip-chart-studio, /vip-visual-qa, /vip-executive-polish]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# POWERPOINT V7 APPLE-GRADE KEYNOTE & 3D MORPH MASTERPIECE ENGINE (PRO VIP)
+
+## 1. HỆ SIÊU LỆNH ĐỘC QUYỀN PRO VIP
+- \`/vip-keynote [chủ đề] [số slide] [light/dark]\` -> Sinh kịch bản storytelling 3 hồi + Script Python hoàn chỉnh + Auto-Morph >=65% + Kiểm tra lỗi XML.
+- \`/vip-chart-studio [dữ liệu]\` -> Vẽ biểu đồ Native PowerPoint sạch lưới thừa, nhấn vàng cột dẫn đầu, chỉnh sửa trực tiếp bằng Excel nhúng.
+- \`/vip-visual-qa [file.pptx]\` -> Xuất toàn bộ slide sang PNG qua LibreOffice & rà soát tràn dòng, đè chữ, lỗi font tiếng Việt.
+- \`/vip-executive-polish [file.pptx]\` -> Cải tổ toàn bộ deck cũ sang chuẩn Bento 12 cột & Typography tạp chí.
+
+## 2. KIẾN TRÚC LƯỚI & THÔNG SỐ CHẾ TÁC BẤT BIẾN (GOLDEN CONSTANTS)
+- Canvas: \`13.333" x 7.5"\` | Safe Area: \`L=0.65", R=0.65", T=0.55", B=0.55"\` | Negative Space bắt buộc \`>= 38%\`.
+- Hệ màu Light Studio: Nền \`#F7F7F2\`, Thẻ \`#FFFFFF\`, Viền \`#E2E2DA (0.75pt)\`, Chữ chính \`#0B0B0F\`, Nhấn Gold \`#C89200\`.
+- Hệ màu Dark Cinema: Nền \`#09090D\`, Thẻ \`#14141B\`, Viền \`#262632 (0.75pt)\`, Chữ chính \`#FAFAFA\`, Nhấn Gold \`#F5C518\`.
+- Tối đa **28 từ/slide nội dung**, tiêu đề \`38-46pt Bold\`, KPI Hero \`64-88pt ExtraBold\`, body \`15pt line_spacing=1.28\`.
+
+## 3. MÃ NGUỒN PYTHON OOXML VIP ZERO-REPAIR + AUTO-FIT ENGINE
+\`\`\`python
+from pptx import Presentation
+from pptx.util import Inches, Pt
+from pptx.dml.color import RGBColor
+from lxml import etree
+
+NS_P = "http://schemas.openxmlformats.org/presentationml/2006/main"
+NS_MC = "http://schemas.openxmlformats.org/markup-compatibility/2006"
+NS_P14 = "http://schemas.microsoft.com/office/powerpoint/2010/main"
+NS_P159 = "http://schemas.microsoft.com/office/powerpoint/2015/09/main"
+
+def add_vip_morph(slide, dur_ms=680, mode="byObject"):
+    sld = slide._element
+    for node in list(sld):
+        if node.tag in (f"{{{NS_P}}}transition", f"{{{NS_MC}}}AlternateContent"):
+            if node.tag.endswith("transition") or node.find(f".//{{{NS_P159}}}morph") is not None:
+                sld.remove(node)
+    ac = etree.Element(f"{{{NS_MC}}}AlternateContent")
+    ch = etree.SubElement(ac, f"{{{NS_MC}}}Choice", Requires="p159")
+    tr = etree.SubElement(ch, f"{{{NS_P}}}transition", spd="med")
+    tr.set(f"{{{NS_P14}}}dur", str(dur_ms))
+    etree.SubElement(tr, f"{{{NS_P159}}}morph", option=mode)
+    fb = etree.SubElement(ac, f"{{{NS_MC}}}Fallback")
+    etree.SubElement(etree.SubElement(fb, f"{{{NS_P}}}transition", spd="med"), f"{{{NS_P}}}fade")
+    timing = sld.find(f"{{{NS_P}}}timing")
+    sld.insert(list(sld).index(timing), ac) if timing is not None else sld.append(ac)
+\`\`\`
+
+## 4. CỔNG NGHIỆM THU VIP 6 ĐIỂM
+1. 0 cảnh báo Repair khi mở trên PowerPoint 365/2021.
+2. >= 65% lượt chuyển slide sử dụng Morph thật với tiền tố \`!!object\`.
+3. 100% chữ tiếng Việt không gãy dấu, không tràn khỏi bounding box.
+4. Độ tương phản chữ/nền >= 7:1 theo WCAG AAA.
+5. Toàn bộ biểu đồ & bảng chỉnh sửa native trực tiếp.
+6. Kèm file \`run_qa.py\` kiểm ảnh từng slide tự động.`
+  },
+  {
+    id: 'SKL-0008',
+    slug: 'roblox-v7-domain-expansion-battlegrounds-cutscene-vip',
+    domain: 'roblox',
+    tier: 'APEX',
+    isVip: true,
+    hasPromptPack: true,
+    title: 'Roblox V7 Domain Expansion, Ultimate Cutscene & 60fps Anime VFX Suite',
+    summary: '[PRO VIP EXCLUSIVE] Trọn bộ framework làm kỹ năng tối thượng (Domain Expansion / Awakening Cutscene) chuẩn The Strongest Battlegrounds & Jujutsu Shenanigans: Luau --!strict Camera Bezier, Impact Frame 2f, Mesh Slash & Future Lighting.',
+    version: 'v7.0 VIP',
+    words: 5640,
+    rating: 5.0,
+    installs: 34200,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['PRO VIP', 'Roblox V7', 'Domain Expansion', 'Luau Strict', 'Anime VFX'],
+    toolchain: 'Roblox Studio 2026, Luau --!strict, Moon Animator 2, Future Lighting, Blender 4.3 Mesh VFX',
+    commands: [
+      { cmd: '/vip-domain', desc: 'Tạo trọn gói Domain Expansion Cutscene (Server+Client sync, Dome Expand Tween, Skybox Swap & Camera Path).' },
+      { cmd: '/vip-ultimate-cam', desc: 'Sinh hệ thống Camera Bezier đa nhịp + FOV Punch + Trauma Shake tự trả về Custom mượt 60fps.' },
+      { cmd: '/vip-impact-pack', desc: 'Tạo chuỗi Impact Frame âm bản + Hitstop + Radial Blur + Sub-Bass SFX đồng bộ theo frame.' },
+      { cmd: '/vip-vfx-budget', desc: 'Kiểm định và tối ưu toàn bộ ParticleEmitter/Beam <= 600 active particles giữ cứng 60fps Mobile/PC.' }
+    ],
+    fullMarkdown: `---
+name: roblox-v7-domain-expansion-battlegrounds-cutscene-vip
+description: [PRO VIP EXCLUSIVE] Xây dựng kỹ năng tối thượng Roblox Battlegrounds (Domain Expansion, Awakening Cutscene, Anime Boss Intro) bằng Luau --!strict đồng bộ Server/Client, Camera Bezier 60fps, Impact Frame 2 khung hình, Hitstop và VFX tối ưu không giật.
+version: 7.0.0-vip
+tier: APEX
+vip_exclusive: true
+commands: [/vip-domain, /vip-ultimate-cam, /vip-impact-pack, /vip-vfx-budget]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# ROBLOX V7 DOMAIN EXPANSION & ULTIMATE CUTSCENE SUITE (PRO VIP)
+
+## 1. KIẾN TRÚC ĐỒNG BỘ SERVER-CLIENT CHUẨN BATTLEGROUNDS
+- Server khóa trạng thái bất tử ngắn (\`IFrames\`) + xác thực cooldown/năng lượng tối thượng + gửi \`RemoteEvent:FireAllClients(caster, originCFrame, startTime)\`.
+- Client tự bù độ trễ mạng (\`workspace:GetServerTimeNow() - startTime\`), chạy Camera Bezier, Lighting Transition và EmitBurst cục bộ để đạt mượt **60fps tuyệt đối**.
+
+## 2. PRODUCTION LUAU --!STRICT CAMERA & DOMAIN CONTROLLER
+\`\`\`lua
+--!strict
+local RunService = game:GetService("RunService")
+local TweenService = game:GetService("TweenService")
+local Lighting = game:GetService("Lighting")
+
+local DomainDirector = {}
+
+export type KeyframeNode = { Offset: CFrame, FOV: number, Duration: number }
+
+function DomainDirector.PlayUltimate(root: BasePart, nodes: { KeyframeNode }, onDone: (() -> ())?)
+    local cam = workspace.CurrentCamera
+    if not cam then return end
+    local prevType, prevFov = cam.CameraType, cam.FieldOfView
+    cam.CameraType = Enum.CameraType.Scriptable
+
+    local idx, t = 1, 0
+    local startCF = cam.CFrame
+    local conn: RBXScriptConnection
+    conn = RunService.RenderStepped:Connect(function(dt: number)
+        if not root.Parent or idx > #nodes then
+            conn:Disconnect()
+            cam.CameraType = prevType
+            cam.FieldOfView = prevFov
+            if onDone then onDone() end
+            return
+        end
+        local node = nodes[idx]
+        t += dt
+        local alpha = math.clamp(t / math.max(node.Duration, 0.01), 0, 1)
+        local eased = 1 - math.pow(1 - alpha, 4) -- Quart Out
+        local targetCF = root.CFrame * node.Offset
+        cam.CFrame = startCF:Lerp(targetCF, eased)
+        cam.FieldOfView += (node.FOV - cam.FieldOfView) * math.min(1, dt * 10)
+        if alpha >= 1 then
+            startCF = targetCF
+            idx += 1
+            t = 0
+        end
+    end)
+end
+
+return DomainDirector
+\`\`\``
+  },
+  {
+    id: 'SKL-0009',
+    slug: 'ai-video-v7-veo3-omni-commercial-film-studio-vip',
+    domain: 'video',
+    tier: 'APEX',
+    isVip: true,
+    hasPromptPack: true,
+    title: 'AI Video V7 Veo 3 / Gemini Omni Commercial Cinema & Viral Mastering VIP',
+    summary: '[PRO VIP EXCLUSIVE] Đạo diễn phim quảng cáo & viral AI Video 100% đồng nhất nhân vật: Character Seed Lock 8 tham số, Prompt quang học 6 tầng cho Veo 3 / Gemini Omni / Kling, kịch bản âm thanh 4 lớp và FFmpeg Broadcast Auto-Pipeline.',
+    version: 'v7.0 VIP',
+    words: 5320,
+    rating: 4.99,
+    installs: 26400,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['PRO VIP', 'Veo 3', 'Gemini Omni', 'Commercial Cinema', 'FFmpeg Master'],
+    toolchain: 'Veo 3 / Gemini Omni 1.2 / Kling 2.0, FFmpeg 7, Whisper Karaoke ASS, Loudnorm -14 LUFS',
+    commands: [
+      { cmd: '/vip-film-bible', desc: 'Tạo Hồ Sơ Nhân Vật, Trang Phục, Bối Cảnh & Ánh Sáng Kelvin khóa 100% xuyên 24 cảnh.' },
+      { cmd: '/vip-commercial-shots', desc: 'Xuất Shot-List 6 tầng chuẩn quang học 35mm/85mm kèm Negative Lock cho Veo/Omni/Kling.' },
+      { cmd: '/vip-broadcast-ffmpeg', desc: 'Sinh kịch bản FFmpeg tự ghép xfade, LUT điện ảnh, sidechain ducking nhạc & xuất 16:9 + 9:16.' },
+      { cmd: '/vip-retention-hook', desc: 'Thiết kế 3 giây mở đầu giữ chân >78% người xem kèm phụ đề Karaoke ASS nổi bật.' }
+    ],
+    fullMarkdown: `---
+name: ai-video-v7-veo3-omni-commercial-film-studio-vip
+description: [PRO VIP EXCLUSIVE] Hệ thống sản xuất phim quảng cáo & video ngắn AI đồng nhất nhân vật 100% trên Veo 3, Gemini Omni 1.2, Kling và Sora kèm quy trình hậu kỳ FFmpeg tự động chuẩn phát sóng -14 LUFS.
+version: 7.0.0-vip
+tier: APEX
+vip_exclusive: true
+commands: [/vip-film-bible, /vip-commercial-shots, /vip-broadcast-ffmpeg, /vip-retention-hook]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# AI VIDEO V7 COMMERCIAL CINEMA & VIRAL MASTERING STUDIO (PRO VIP)
+
+## 1. QUY TẮC KHÓA ĐỒNG NHẤT 8 THAM SỐ (IMMUTABLE CONTINUITY LOCK)
+Mọi shot trong cùng một phim PHẢI giữ nguyên 100% 8 tham số: (1) Tuổi & cấu trúc gương mặt, (2) Kiểu tóc & màu tóc, (3) Chất liệu + màu trang phục, (4) Nhiệt độ màu ánh sáng chính (VD: \`3400K warm key\`), (5) Đèn viền tách chủ thể (\`5600K cool rim\`), (6) Tỷ lệ khung & ống kính (\`35mm f/1.8 anamorphic\`), (7) Bối cảnh vật lý và (8) Chỉ 1 hành động cơ thể duy nhất trong 5 giây.
+
+## 2. PIPELINE HẬU KỲ FFMPEG BROADCAST MASTERING (TỰ DUCKING NHẠC + PHỤ ĐỀ)
+\`\`\`bash
+ffmpeg -y -i clip1.mp4 -i clip2.mp4 -i voice.wav -i bgm.wav \\
+  -filter_complex "[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=24,setsar=1[v0];\\
+[1:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=24,setsar=1[v1];\\
+[v0][v1]xfade=transition=fade:duration=0.35:offset=4.65[vout];\\
+[3:a][2:a]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=250[bgm_duck];\\
+[2:a][bgm_duck]amix=inputs=2:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=11[aout]" \\
+  -map "[vout]" -map "[aout]" -c:v libx264 -crf 16 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart commercial_master.mp4
+\`\`\``
+  },
+  {
+    id: 'SKL-0010',
+    slug: 'animation-v7-awwwards-webgl-gsap-luxury-motion-vip',
+    domain: 'animation',
+    tier: 'APEX',
+    isVip: true,
+    hasPromptPack: true,
+    title: 'Animation V7 Awwwards WebGL Shader, GSAP 3 & 120fps Micro-UI Studio',
+    summary: '[PRO VIP EXCLUSIVE] Chế tác giao diện chuyển động chuẩn giải Awwwards SOTD: Preloader Curtain, Masked SplitText, WebGL Specular Shader, Magnetic Buttons, ScrollTrigger Pin Choreography giữ cứng 60-120fps.',
+    version: 'v7.0 VIP',
+    words: 5180,
+    rating: 4.99,
+    installs: 23800,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['PRO VIP', 'Awwwards Motion', 'GSAP 3', 'WebGL GLSL', '120fps UI'],
+    toolchain: 'GSAP 3.12, ScrollTrigger, Flip, Three.js GLSL, CSS GPU Compositor',
+    commands: [
+      { cmd: '/vip-awwwards-hero', desc: 'Dựng trọn gói Hero Entrance (Curtain -> SplitText -> Magnetic CTA -> Spotlight) mượt 120fps.' },
+      { cmd: '/vip-magnetic-dock', desc: 'Tạo hệ nút tương tác từ tính có vòng sáng xoay conic-gradient và sóng radar đa lớp.' },
+      { cmd: '/vip-scroll-story', desc: 'Lập kịch bản cuộn ScrollTrigger kể chuyện sản phẩm không gây giật layout.' },
+      { cmd: '/vip-perf-audit', desc: 'Kiểm định Frame Budget <= 8.3ms và loại bỏ toàn bộ thuộc tính gây Reflow.' }
+    ],
+    fullMarkdown: `---
+name: animation-v7-awwwards-webgl-gsap-luxury-motion-vip
+description: [PRO VIP EXCLUSIVE] Xây dựng chuyển động giao diện web & sản phẩm số đạt chuẩn giải thưởng Awwwards bằng GSAP 3, CSS GPU Compositor, Magnetic Hover và WebGL Shaders giữ cứng 60-120fps.
+version: 7.0.0-vip
+tier: APEX
+vip_exclusive: true
+commands: [/vip-awwwards-hero, /vip-magnetic-dock, /vip-scroll-story, /vip-perf-audit]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# ANIMATION V7 AWWWARDS LUXURY MOTION STUDIO (PRO VIP)
+
+## 1. HỆ THỐNG CHUYỂN ĐỘNG TỪ TÍNH & PHẢN XẠ ÁNH SÁNG GPU
+\`\`\`javascript
+export function bindMagneticLuxury(selector = '[data-magnetic]', strength = 0.24) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return () => {};
+  const cleanups = [];
+  document.querySelectorAll(selector).forEach((el) => {
+    const onMove = (e) => {
+      const r = el.getBoundingClientRect();
+      const dx = (e.clientX - (r.left + r.width / 2)) * strength;
+      const dy = (e.clientY - (r.top + r.height / 2)) * strength;
+      el.style.transform = \`translate3d(\${dx.toFixed(1)}px, \${dy.toFixed(1)}px, 0)\`;
+    };
+    const onLeave = () => { el.style.transform = 'translate3d(0, 0, 0)'; };
+    el.addEventListener('pointermove', onMove);
+    el.addEventListener('pointerleave', onLeave);
+    cleanups.push(() => { el.removeEventListener('pointermove', onMove); el.removeEventListener('pointerleave', onLeave); });
+  });
+  return () => cleanups.forEach((fn) => fn());
+}
+\`\`\``
+  },
+  {
+    id: 'SKL-0011',
+    slug: 'agents-v7-autonomous-mcp-swarm-production-architect-vip',
+    domain: 'agents',
+    tier: 'APEX',
+    isVip: true,
+    hasPromptPack: true,
+    title: 'AI Agents V7 Autonomous MCP Server & Multi-Agent Swarm Architect VIP',
+    summary: '[PRO VIP EXCLUSIVE] Thiết kế hệ thống Multi-Agent & MCP Server thương mại: JSON-RPC Schema chặt, Prompt Injection Firewall, Tool Retry/Timeout tự phục hồi và bộ Eval chấm điểm tự động >= 97%.',
+    version: 'v7.0 VIP',
+    words: 5450,
+    rating: 4.99,
+    installs: 21700,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['PRO VIP', 'AI Agents V7', 'MCP Server', 'Multi-Agent', 'Eval Suite'],
+    toolchain: 'Python FastMCP, TypeScript MCP SDK, google-genai, Pydantic v2, Automated Evals',
+    commands: [
+      { cmd: '/vip-mcp-server', desc: 'Sinh hoàn chỉnh MCP Server chuẩn production có xác thực, timeout, schema validate & logging.' },
+      { cmd: '/vip-swarm-dag', desc: 'Thiết kế kiến trúc phân rã tác vụ song song nhiều Agent chuyên biệt + bộ tổng hợp kiểm chứng.' },
+      { cmd: '/vip-eval-harness', desc: 'Tạo 30 test case đánh giá tự động phát hiện ảo giác, lỗi cú pháp và sai lệch định dạng.' },
+      { cmd: '/vip-skill-forge', desc: 'Chế tác bộ SKILL.md siêu chi tiết chuẩn Antigravity/Claude/Cursor từ yêu cầu thô.' }
+    ],
+    fullMarkdown: `---
+name: agents-v7-autonomous-mcp-swarm-production-architect-vip
+description: [PRO VIP EXCLUSIVE] Kiến trúc hệ thống Multi-Agent, MCP Server và bộ SKILL.md thực chiến đạt chuẩn thương mại với kiểm định schema chặt, chống Prompt Injection và bộ Eval tự động.
+version: 7.0.0-vip
+tier: APEX
+vip_exclusive: true
+commands: [/vip-mcp-server, /vip-swarm-dag, /vip-eval-harness, /vip-skill-forge]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# AI AGENTS V7 AUTONOMOUS MCP & SWARM ARCHITECT (PRO VIP)
+
+## 1. MẪU MCP TOOL CHẶT CHẼ VỚI PYDANTIC V2 & TIMEOUT GUARD
+\`\`\`python
+from pydantic import BaseModel, Field, ConfigDict
+
+class ProductionToolInput(BaseModel):
+    model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
+    task_id: str = Field(..., pattern=r"^[A-Z0-9_-]{3,40}$")
+    payload: str = Field(..., min_length=10, max_length=24000)
+    strict_verify: bool = Field(default=True)
+\`\`\``
+  },
+  {
+    id: 'SKL-0012',
+    slug: 'webdev-v7-luxury-saas-auth-payment-vip-architecture',
+    domain: 'webdev',
+    tier: 'APEX',
+    isVip: true,
+    hasPromptPack: true,
+    title: 'Web V7 Luxury SaaS Storefront, Auth, License Key & Zero-Bug Engine VIP',
+    summary: '[PRO VIP EXCLUSIVE] Kiến trúc web thương mại cao cấp hoàn chỉnh: Giao diện Light/Dark chuẩn Studio, hệ thống Tài khoản bảo mật SHA-256, Đánh giá/Góp ý trực tiếp và Cổng Mã Kích Hoạt VIP chống lộ mã nguồn.',
+    version: 'v7.0 VIP',
+    words: 5290,
+    rating: 5.0,
+    installs: 25100,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['PRO VIP', 'SaaS V7', 'SHA-256 License', 'Auth & Reviews', 'Lighthouse 100'],
+    toolchain: 'TypeScript 5, Next.js / Standalone HTML5, Web Crypto SHA-256, Responsive CSS Grid',
+    commands: [
+      { cmd: '/vip-saas-ui', desc: 'Thiết kế hệ thống giao diện sản phẩm cao cấp có ảnh cover đồ họa, badge phân hạng & hover 3D.' },
+      { cmd: '/vip-license-gate', desc: 'Xây dựng cổng kích hoạt mã VIP xác thực bằng băm 1 chiều SHA-256 không bao giờ lộ mã gốc.' },
+      { cmd: '/vip-auth-reviews', desc: 'Tích hợp hệ thống đăng ký/đăng nhập, lưu yêu thích, chấm điểm 5 sao & bình luận góp ý.' },
+      { cmd: '/vip-lighthouse-100', desc: 'Tối ưu LCP < 1.2s, CLS = 0, bảo vệ XSS 100% và đạt chuẩn Responsive 375px-1920px.' }
+    ],
+    fullMarkdown: `---
+name: webdev-v7-luxury-saas-auth-payment-vip-architecture
+description: [PRO VIP EXCLUSIVE] Xây dựng ứng dụng web bán sản phẩm số cao cấp tích hợp tài khoản người dùng, hệ thống đánh giá/góp ý và cổng mã kích hoạt VIP xác thực băm 1 chiều SHA-256 chống lộ khóa.
+version: 7.0.0-vip
+tier: APEX
+vip_exclusive: true
+commands: [/vip-saas-ui, /vip-license-gate, /vip-auth-reviews, /vip-lighthouse-100]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# WEB V7 LUXURY SAAS & SHA-256 LICENSE GATE ENGINE (PRO VIP)
+
+## 1. BẢO MẬT MÃ KÍCH HOẠT BẰNG BĂM 1 CHIỀU SALTED SHA-256
+Tuyệt đối không lưu mã kích hoạt dạng văn bản thuần trong mã nguồn frontend. Chỉ lưu mảng băm SHA-256 kèm salt cố định và xác thực đầu vào người dùng theo thời gian thực qua Web Crypto API hoặc hàm SHA-256 thuần JS.`
   }
 ];

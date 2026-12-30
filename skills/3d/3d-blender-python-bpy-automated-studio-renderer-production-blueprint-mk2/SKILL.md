@@ -1,7 +1,7 @@
 ---
 name: 3d-blender-python-bpy-automated-studio-renderer-production-blueprint-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Blender Python (bpy) Automated Studio Renderer (3D, Blender & CAD) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/bpy-scene, /geo-nodes, /pbr-gold, /pack-glb), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1721
+id: SKL-1991
 domain: 3D, Blender & CAD
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # BLENDER PYTHON (BPY) AUTOMATED STUDIO RENDERER — PRODUCTION BLUEPRINT MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1721 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1991 | MASTER TIER)**
 > Lĩnh vực: **3D, Blender & CAD** | Stack thực thi: `Blender 4.2 bpy + Cycles AgX + CadQuery + glTF-Transform`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,7 +1,7 @@
 ---
 name: webdev-pwa-offline-first-indexeddb-service-workers-rapid-studio-workflow-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về PWA Offline-First IndexedDB & Service Workers (Web & Full-Stack) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/scaffold-app, /perf-100, /api-contract, /e2e-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1275
+id: SKL-1465
 domain: Web & Full-Stack
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # PWA OFFLINE-FIRST INDEXEDDB & SERVICE WORKERS — RAPID STUDIO WORKFLOW MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1275 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1465 | MASTER TIER)**
 > Lĩnh vực: **Web & Full-Stack** | Stack thực thi: `TypeScript 5 + Next.js/React + PostgreSQL + Playwright`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

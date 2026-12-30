@@ -1,7 +1,7 @@
 ---
 name: creative-deep-fantasy-sci-fi-worldbuilding-power-systems-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Deep Fantasy / Sci-Fi Worldbuilding & Power Systems (Screenwriting & Worlds) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/write-script, /world-bible, /dialogue-punch, /plot-twist), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3143
+id: SKL-3523
 domain: Screenwriting & Worlds
 tier: APEX
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # DEEP FANTASY / SCI-FI WORLDBUILDING & POWER SYSTEMS — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3143 | APEX TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3523 | APEX TIER)**
 > Lĩnh vực: **Screenwriting & Worlds** | Stack thực thi: `3-Act Beats + Fountain Format + Character Voice`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

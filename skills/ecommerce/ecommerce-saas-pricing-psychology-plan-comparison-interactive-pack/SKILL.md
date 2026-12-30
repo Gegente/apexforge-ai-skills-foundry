@@ -1,7 +1,7 @@
 ---
 name: ecommerce-saas-pricing-psychology-plan-comparison-interactive-pack
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về SaaS Pricing Psychology & Plan Comparison (E-Commerce & SaaS) theo chuẩn Interactive Pack. Tích hợp 4 siêu lệnh (/cro-audit, /pricing-tier, /checkout-flow, /winback-seq), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2702
+id: SKL-3082
 domain: E-Commerce & SaaS
 tier: PRO
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # SAAS PRICING PSYCHOLOGY & PLAN COMPARISON — INTERACTIVE PACK
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2702 | PRO TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3082 | PRO TIER)**
 > Lĩnh vực: **E-Commerce & SaaS** | Stack thực thi: `GA4 Funnels + Stripe/Shopify + A/B Conversion`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

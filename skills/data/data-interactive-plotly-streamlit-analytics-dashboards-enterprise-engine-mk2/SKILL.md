@@ -1,7 +1,7 @@
 ---
 name: data-interactive-plotly-streamlit-analytics-dashboards-enterprise-engine-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Interactive Plotly/Streamlit Analytics Dashboards (Python & Data Ops) theo chuẩn Enterprise Engine. Tích hợp 4 siêu lệnh (/etl-fast, /auto-report, /sql-optimize, /extract-clean), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2254
+id: SKL-2594
 domain: Python & Data Ops
 tier: MASTER
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # INTERACTIVE PLOTLY/STREAMLIT ANALYTICS DASHBOARDS — ENTERPRISE ENGINE MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2254 | MASTER TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2594 | MASTER TIER)**
 > Lĩnh vực: **Python & Data Ops** | Stack thực thi: `Python 3.12 + Polars + DuckDB + Pydantic + SQL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

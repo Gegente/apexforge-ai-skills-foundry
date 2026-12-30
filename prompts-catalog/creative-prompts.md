@@ -1,6 +1,6 @@
 # APEXFORGE V6 — CREATIVE STUDIO MEGA-PROMPTS (55 Prompts)
 
-# [PRM-1956] [Architect] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2346] [Architect] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -54,7 +54,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1957] [Architect] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2347] [Architect] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -108,7 +108,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1958] [Architect] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2348] [Architect] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -162,7 +162,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1959] [Architect] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2349] [Architect] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -216,7 +216,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1960] [Architect] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2350] [Architect] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -270,7 +270,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1961] [Architect] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2351] [Architect] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -324,7 +324,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1962] [Generator] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2352] [Generator] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -378,7 +378,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1963] [Generator] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2353] [Generator] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -432,7 +432,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1964] [Generator] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2354] [Generator] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -486,7 +486,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1965] [Generator] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2355] [Generator] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -540,7 +540,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1966] [Generator] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2356] [Generator] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -594,7 +594,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1967] [Generator] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2357] [Generator] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -648,7 +648,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1968] [Director] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2358] [Director] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -702,7 +702,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1969] [Director] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2359] [Director] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -756,7 +756,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1970] [Director] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2360] [Director] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -810,7 +810,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1971] [Director] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2361] [Director] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -864,7 +864,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1972] [Director] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2362] [Director] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -918,7 +918,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1973] [Director] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2363] [Director] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -972,7 +972,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1974] [Auditor] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2364] [Auditor] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1026,7 +1026,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1975] [Auditor] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2365] [Auditor] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1080,7 +1080,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1976] [Auditor] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2366] [Auditor] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1134,7 +1134,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1977] [Auditor] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2367] [Auditor] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1188,7 +1188,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1978] [Auditor] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2368] [Auditor] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1242,7 +1242,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1979] [Auditor] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2369] [Auditor] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1296,7 +1296,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1980] [Automator] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2370] [Automator] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1350,7 +1350,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1981] [Automator] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2371] [Automator] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1404,7 +1404,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1982] [Automator] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2372] [Automator] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1458,7 +1458,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1983] [Automator] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2373] [Automator] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1512,7 +1512,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1984] [Automator] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2374] [Automator] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1566,7 +1566,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1985] [Automator] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2375] [Automator] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1620,7 +1620,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1986] [Optimizer] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2376] [Optimizer] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1674,7 +1674,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1987] [Optimizer] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2377] [Optimizer] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1728,7 +1728,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1988] [Optimizer] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2378] [Optimizer] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1782,7 +1782,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1989] [Optimizer] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2379] [Optimizer] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1836,7 +1836,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1990] [Optimizer] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2380] [Optimizer] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1890,7 +1890,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1991] [Optimizer] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2381] [Optimizer] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1944,7 +1944,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1992] [Mentor] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2382] [Mentor] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -1998,7 +1998,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1993] [Mentor] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2383] [Mentor] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2052,7 +2052,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1994] [Mentor] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2384] [Mentor] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2106,7 +2106,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1995] [Mentor] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2385] [Mentor] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2160,7 +2160,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1996] [Mentor] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2386] [Mentor] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2214,7 +2214,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1997] [Mentor] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2387] [Mentor] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2268,7 +2268,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1998] [Architect] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2388] [Architect] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2322,7 +2322,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-1999] [Architect] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2389] [Architect] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2376,7 +2376,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-2000] [Architect] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2390] [Architect] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2430,7 +2430,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-2001] [Architect] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2391] [Architect] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2484,7 +2484,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-2002] [Architect] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2392] [Architect] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2538,7 +2538,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-2003] [Architect] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2393] [Architect] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2592,7 +2592,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-2004] [Generator] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2394] [Generator] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2646,7 +2646,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-2005] [Generator] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2395] [Generator] Roblox Machinima & Short Film Dialogue Scripts — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2700,7 +2700,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-2006] [Generator] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2396] [Generator] Deep Fantasy / Sci-Fi Worldbuilding & Power Systems — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2754,7 +2754,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-2007] [Generator] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2397] [Generator] Character Arcs, Flaws & Emotional Subtext Mastery — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2808,7 +2808,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-2008] [Generator] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2398] [Generator] Plot Twist Engineering & Foreshadowing Webs — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2862,7 +2862,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-2009] [Generator] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2399] [Generator] Game Lore, Questlines & Branching RPG Narrative — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint
@@ -2916,7 +2916,7 @@ Trước khi xuất câu trả lời cuối cùng, tự chạy kiểm định 5 
 
 ---
 
-# [PRM-2010] [Director] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
+# [PRM-2400] [Director] Cinema & Anime Screenplay 3-Act Beat Architecture — APEXFORGE V6 Studio Mega-Prompt
 - **Lĩnh vực**: Screenwriting & Worlds
 - **Toolchain**: 3-Act Beats + Fountain Format + Character Voice
 - **Chuẩn chất lượng**: V6 Zero-Bug Studio Execution Blueprint

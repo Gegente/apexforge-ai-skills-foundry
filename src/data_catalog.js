@@ -14,8 +14,8 @@ const DOMAINS = [
     id: 'powerpoint',
     nameVi: 'PowerPoint & Slide Pro',
     nameEn: 'PowerPoint & Slides',
-    skillCount: 240,
-    promptCount: 150,
+    skillCount: 280,
+    promptCount: 185,
     pillar: true,
     pillarDescVi: 'Python OOXML sạch Repair, Morph vật thể lớn >=50%, Slide Show Game, Trigger, VBA, Bento & tiếng Việt.',
     pillarDescEn: 'Zero-repair OOXML python-pptx, large-object Morph >=50%, Slide Show Games, Triggers, VBA & Bento Grids.',
@@ -127,8 +127,8 @@ def auto_fit_vietnamese_textbox(shape, max_pt=24, min_pt=13):
     id: 'animation',
     nameVi: 'Animation & Motion',
     nameEn: 'Animation & Motion',
-    skillCount: 220,
-    promptCount: 140,
+    skillCount: 260,
+    promptCount: 175,
     pillar: true,
     pillarDescVi: 'GSAP 3, SplitText, Page Entrance, Three.js WebGL, Framer Motion, Manim Python, After Effects JSX & Blender bpy.',
     pillarDescEn: 'GSAP 3, SplitText, Page Entrance, Three.js WebGL, Framer Motion, Manim Python, After Effects JSX & Blender bpy.',
@@ -225,8 +225,8 @@ void main() {
     id: 'video',
     nameVi: 'AI Video & Cinema',
     nameEn: 'AI Video & Cinema',
-    skillCount: 220,
-    promptCount: 140,
+    skillCount: 260,
+    promptCount: 175,
     pillar: true,
     pillarDescVi: 'Gemini Omni, Veo 3, Kling, Sora, Runway: khóa đồng nhất nhân vật, Shot-List điện ảnh, FFmpeg & Viral Shorts.',
     pillarDescEn: 'Gemini Omni, Veo 3, Kling, Sora, Runway: character lock, shot-lists, FFmpeg mastering & viral shorts.',
@@ -297,8 +297,8 @@ ffmpeg -y -i raw_talk.mp4 -af "silenceremove=stop_periods=-1:stop_duration=0.45:
     id: 'roblox',
     nameVi: 'Roblox Video & VFX',
     nameEn: 'Roblox Video & VFX',
-    skillCount: 240,
-    promptCount: 150,
+    skillCount: 280,
+    promptCount: 185,
     pillar: true,
     pillarDescVi: 'Luau Camera Cutscene, Moon Animator 2, Anime Impact Frames, Flipbook VFX, Future Lighting & Viral Roblox Edit.',
     pillarDescEn: 'Luau Camera Cutscenes, Moon Animator 2, Anime Impact Frames, Flipbook VFX, Future Lighting & Viral Edits.',
@@ -397,8 +397,8 @@ return fireVFX`
     id: 'roblox_dev',
     nameVi: 'Roblox Luau & Game Systems',
     nameEn: 'Roblox Luau Systems',
-    skillCount: 180,
-    promptCount: 110,
+    skillCount: 210,
+    promptCount: 135,
     pillar: false,
     iconSvg: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
     commands: [
@@ -443,8 +443,8 @@ return { Validate = validateAction }`
     id: 'webdev',
     nameVi: 'Web & Full-Stack',
     nameEn: 'Web & Full-Stack',
-    skillCount: 180,
-    promptCount: 110,
+    skillCount: 210,
+    promptCount: 135,
     pillar: false,
     iconSvg: '<polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>',
     commands: [
@@ -485,8 +485,8 @@ export async function runSafe<T>(task: () => Promise<T>): Promise<Outcome<T>> {
     id: 'uiux',
     nameVi: 'UI/UX & Design System',
     nameEn: 'UI/UX & Design',
-    skillCount: 150,
-    promptCount: 95,
+    skillCount: 170,
+    promptCount: 115,
     pillar: false,
     iconSvg: '<circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M3 12h18"/>',
     commands: [
@@ -526,8 +526,8 @@ export async function runSafe<T>(task: () => Promise<T>): Promise<Outcome<T>> {
     id: 'agents',
     nameVi: 'AI Agents & MCP',
     nameEn: 'AI Agents & MCP',
-    skillCount: 170,
-    promptCount: 110,
+    skillCount: 200,
+    promptCount: 135,
     pillar: false,
     iconSvg: '<rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/>',
     commands: [
@@ -575,8 +575,8 @@ def verify_skill(inp: AuditInput) -> dict:
     id: '3d',
     nameVi: '3D, Blender & CAD',
     nameEn: '3D, Blender & CAD',
-    skillCount: 140,
-    promptCount: 90,
+    skillCount: 160,
+    promptCount: 110,
     pillar: false,
     iconSvg: '<path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 7v10l10 5V12"/><path d="M22 7v10l-10 5"/>',
     commands: [
@@ -617,8 +617,8 @@ bsdf.inputs["Roughness"].default_value = 0.21`
     id: 'gamedev',
     nameVi: 'Game Dev (Unity/UE/Godot)',
     nameEn: 'Game Dev Engines',
-    skillCount: 150,
-    promptCount: 95,
+    skillCount: 170,
+    promptCount: 115,
     pillar: false,
     iconSvg: '<rect x="2" y="6" width="20" height="12" rx="4"/><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><circle cx="16.5" cy="11" r="1"/><circle cx="18.5" cy="13" r="1"/>',
     commands: [
@@ -657,8 +657,8 @@ public sealed class CombatTiming {
     id: 'image',
     nameVi: 'AI Image & Concept Art',
     nameEn: 'AI Image & Branding',
-    skillCount: 130,
-    promptCount: 85,
+    skillCount: 150,
+    promptCount: 105,
     pillar: false,
     iconSvg: '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>',
     commands: [
@@ -696,8 +696,8 @@ aspect: "16:9"`
     id: 'audio',
     nameVi: 'Audio, Music & Voice AI',
     nameEn: 'Audio, Music & TTS',
-    skillCount: 110,
-    promptCount: 70,
+    skillCount: 120,
+    promptCount: 85,
     pillar: false,
     iconSvg: '<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
     commands: [
@@ -730,8 +730,8 @@ ffmpeg -y -i raw.wav -af "highpass=f=85,afftdn=nf=-24,acompressor=threshold=-18d
     id: 'data',
     nameVi: 'Python, Data & Scraping',
     nameEn: 'Python & Data Ops',
-    skillCount: 130,
-    promptCount: 80,
+    skillCount: 140,
+    promptCount: 95,
     pillar: false,
     iconSvg: '<line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>',
     commands: [
@@ -770,8 +770,8 @@ def clean_and_export(rows: list[dict], out_file: str) -> int:
     id: 'marketing',
     nameVi: 'Viral Content & Growth',
     nameEn: 'Viral & Marketing',
-    skillCount: 120,
-    promptCount: 80,
+    skillCount: 130,
+    promptCount: 95,
     pillar: false,
     iconSvg: '<polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/>',
     commands: [
@@ -807,8 +807,8 @@ def clean_and_export(rows: list[dict], out_file: str) -> int:
     id: 'devops',
     nameVi: 'DevOps, Cloud & Shell',
     nameEn: 'DevOps & Cloud',
-    skillCount: 100,
-    promptCount: 65,
+    skillCount: 110,
+    promptCount: 75,
     pillar: false,
     iconSvg: '<rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/>',
     commands: [
@@ -845,8 +845,8 @@ echo "[OK] Ready for deployment."`
     id: 'security',
     nameVi: 'Cybersecurity & AppSec',
     nameEn: 'Cybersecurity & AppSec',
-    skillCount: 90,
-    promptCount: 55,
+    skillCount: 100,
+    promptCount: 65,
     pillar: false,
     iconSvg: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
     commands: [
@@ -882,7 +882,7 @@ Referrer-Policy: "strict-origin-when-cross-origin"`
     nameVi: 'Mobile Apps (iOS/Android)',
     nameEn: 'Mobile Engineering',
     skillCount: 100,
-    promptCount: 60,
+    promptCount: 70,
     pillar: false,
     iconSvg: '<rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/>',
     commands: [
@@ -919,7 +919,7 @@ class ApexCurve {
     nameVi: 'E-Commerce & SaaS Growth',
     nameEn: 'E-Commerce & SaaS',
     skillCount: 80,
-    promptCount: 45,
+    promptCount: 55,
     pillar: false,
     iconSvg: '<circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>',
     commands: [
@@ -953,7 +953,7 @@ class ApexCurve {
     nameVi: 'Excel, Finance & Quant',
     nameEn: 'Excel & Finance Ops',
     skillCount: 90,
-    promptCount: 50,
+    promptCount: 60,
     pillar: false,
     iconSvg: '<line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>',
     commands: [
@@ -1215,36 +1215,40 @@ function buildAllSkills() {
 
       const r1 = seededRandom(dIdx * 1337 + i * 17 + 3);
       const r2 = seededRandom(dIdx * 613 + i * 31 + 11);
-      const tier = i < 6 ? 'APEX' : TIER_CYCLE[(i + dIdx) % TIER_CYCLE.length];
-      const hasPromptPack = tier === 'APEX' || tier === 'MASTER';
-      const words = 2400 + Math.floor(r1 * 1950) + (hasPromptPack ? 650 : 0);
-      const rating = Number((4.82 + r2 * 0.17).toFixed(2));
-      const installs = 2400 + Math.floor(r1 * 48000) + (tier === 'APEX' ? 15000 : 0);
+      const isVip = (i % 6 === 1);
+      const tier = isVip ? 'APEX' : (i < 6 ? 'APEX' : TIER_CYCLE[(i + dIdx) % TIER_CYCLE.length]);
+      const hasPromptPack = isVip || tier === 'APEX' || tier === 'MASTER';
+      const words = (isVip ? 4200 : 2400) + Math.floor(r1 * 1950) + (hasPromptPack ? 650 : 0);
+      const rating = Number(((isVip ? 4.94 : 4.82) + r2 * (isVip ? 0.06 : 0.17)).toFixed(2));
+      const installs = 2400 + Math.floor(r1 * 48000) + (isVip ? 22000 : tier === 'APEX' ? 15000 : 0);
       const toolchain = dom.toolchains[(i + dIdx) % dom.toolchains.length];
       const compat = COMPAT_SETS[(i + dIdx) % COMPAT_SETS.length];
 
       skills.push({
         id: idStr,
-        slug: `${dom.id}-${slugify(focus)}-${slugify(variant)}${mk > 1 ? '-mk' + mk : ''}`,
+        slug: `${dom.id}-${slugify(focus)}-${slugify(variant)}${mk > 1 ? '-mk' + mk : ''}${isVip ? '-vip' : ''}`,
         domain: dom.id,
         domainNameVi: dom.nameVi,
         domainNameEn: dom.nameEn,
         tier,
+        isVip,
         isFlagship: false,
         hasPromptPack,
-        title,
+        title: isVip ? `${title} [PRO VIP Edition]` : title,
         focus,
         variant,
         codeIndex: i % dom.codeSnippets.length,
         commands: dom.commands,
-        summary: `Bộ SKILL.md thực chiến (${words.toLocaleString()} từ) kèm 4 Siêu Lệnh (${dom.commands.map((c) => c.cmd).join(', ')}) huấn luyện AI làm chủ ${focus} theo chuẩn ${variant}${hasPromptPack ? ' — tặng kèm Bộ 3 Siêu Prompt thực thi!' : '.'}`,
-        version: `v${4 + (i % 2)}.${(i * 3) % 10}`,
+        summary: isVip
+          ? `[PRO VIP EXCLUSIVE • ${words.toLocaleString()} từ] Phiên bản Studio Độc Quyền cho ${focus}: trọn bộ kiến trúc đa tệp, 4 Siêu Lệnh (${dom.commands.map((c) => c.cmd).join(', ')}), bộ Test QA tự động & 3 Mega-Prompt thương mại chuyên sâu.`
+          : `Bộ SKILL.md thực chiến (${words.toLocaleString()} từ) kèm 4 Siêu Lệnh (${dom.commands.map((c) => c.cmd).join(', ')}) huấn luyện AI làm chủ ${focus} theo chuẩn ${variant}${hasPromptPack ? ' — tặng kèm Bộ 3 Siêu Prompt thực thi!' : '.'}`,
+        version: isVip ? `v7.${i % 5} VIP` : `v6.${(i * 3) % 10}`,
         words,
         rating,
         installs,
         compat,
         toolchain,
-        tags: [dom.nameEn.split(' ')[0], focus.split(' ')[0], variant.split(' ')[0], hasPromptPack ? '+3 Prompts' : tier]
+        tags: [isVip ? 'PRO VIP' : 'FREE', dom.nameEn.split(' ')[0], focus.split(' ')[0], hasPromptPack ? '+3 Prompts' : tier]
       });
     }
   });
@@ -1277,34 +1281,39 @@ function buildAllPrompts() {
 
       const r1 = seededRandom(dIdx * 777 + i * 23 + 5);
       const r2 = seededRandom(dIdx * 333 + i * 19 + 9);
-      const tier = i < 8 ? 'APEX' : TIER_CYCLE[(i + dIdx + 1) % TIER_CYCLE.length];
-      const words = 1050 + Math.floor(r1 * 1450);
-      const rating = Number((4.83 + r2 * 0.16).toFixed(2));
-      const installs = 1600 + Math.floor(r1 * 38000);
+      const isVip = (i % 6 === 1);
+      const tier = isVip ? 'APEX' : (i < 8 ? 'APEX' : TIER_CYCLE[(i + dIdx + 1) % TIER_CYCLE.length]);
+      const words = (isVip ? 2650 : 1150) + Math.floor(r1 * 1450);
+      const rating = Number(((isVip ? 4.95 : 4.83) + r2 * (isVip ? 0.05 : 0.16)).toFixed(2));
+      const installs = 1600 + Math.floor(r1 * 38000) + (isVip ? 14000 : 0);
       const compat = COMPAT_SETS[(i + dIdx) % COMPAT_SETS.length];
 
-      const title = cycle > 1
+      const baseTitle = cycle > 1
         ? `[${mode.key}] ${focus} — Super Prompt Pro #${cycle}`
         : `[${mode.key}] ${focus} — ${mode.label}`;
+      const title = isVip ? `${baseTitle} [PRO VIP]` : baseTitle;
 
       prompts.push({
         id: idStr,
-        slug: `prompt-${dom.id}-${slugify(focus)}-${mode.key.toLowerCase()}${cycle > 1 ? '-' + cycle : ''}`,
+        slug: `prompt-${dom.id}-${slugify(focus)}-${mode.key.toLowerCase()}${cycle > 1 ? '-' + cycle : ''}${isVip ? '-vip' : ''}`,
         domain: dom.id,
         domainNameVi: dom.nameVi,
         domainNameEn: dom.nameEn,
         tier,
+        isVip,
         mode: mode.key,
         focus,
         title,
-        summary: `Siêu Mega-Prompt 7 tầng (${words.toLocaleString()} từ) cho ${focus}: ${mode.desc}`,
-        version: `v${3 + (i % 3)}.${(i * 2) % 10}`,
+        summary: isVip
+          ? `[PRO VIP EXCLUSIVE • ${words.toLocaleString()} từ] Siêu Mega-Prompt thương mại 9 tầng cho ${focus}: khóa cứng kiến trúc đa tệp, tự sinh bộ Test QA, ma trận xử lý lỗi biên & tối ưu 10x.`
+          : `Siêu Mega-Prompt 7 tầng (${words.toLocaleString()} từ) cho ${focus}: ${mode.desc}`,
+        version: isVip ? `v7.${i % 5} VIP` : `v6.${(i * 2) % 10}`,
         words,
         rating,
         installs,
         compat,
         toolchain: dom.toolchains[i % dom.toolchains.length],
-        tags: [dom.nameEn.split(' ')[0], mode.key, 'Mega-Prompt', tier],
+        tags: [isVip ? 'PRO VIP' : 'FREE', dom.nameEn.split(' ')[0], mode.key, tier],
         variables: [
           { key: 'PROJECT_GOAL', label: 'Mục tiêu dự án / Chủ đề chính', defaultVal: `${focus} chuẩn studio thương mại` },
           { key: 'TARGET_AUDIENCE', label: 'Đối tượng người xem / người dùng', defaultVal: 'Khán giả khó tính đòi hỏi chất lượng hình ảnh & kỹ thuật đỉnh cao' },
@@ -1577,7 +1586,22 @@ ${dom.antiPatterns.map((a) => `- **[CẤM]** ${a}`).join('\n')}
 - [ ] **Zero-Error Syntax**: Đã tự rà soát 100% cú pháp, đường dẫn, import, thứ tự XML/JSON và thoát ký tự đặc biệt.
 - [ ] **Zero-Placeholder**: Không còn \`// TODO\`, không cắt bớt logic, sản phẩm chạy thật ngay lần đầu.
 - [ ] **Studio Aesthetics**: Đạt chuẩn độ tương phản, typography tiếng Việt sắc nét, bố cục cân đối, không dùng emoji thiếu chuyên nghiệp.
-- [ ] **Actionable Delivery**: Cung cấp chính xác lệnh chạy và cách kiểm chứng kết quả ngay cho người dùng.${promptSection}
+- [ ] **Actionable Delivery**: Cung cấp chính xác lệnh chạy và cách kiểm chứng kết quả ngay cho người dùng.${skill.isVip ? `
+
+---
+
+## 9. GÓI MỞ RỘNG ĐỘC QUYỀN PRO VIP (ENTERPRISE COMMERCIAL BLUEPRINT)
+> Phần nâng cấp này chỉ có trong phiên bản **PRO VIP EXCLUSIVE**, giúp AI đạt chất lượng thành phẩm thương mại cao cấp vượt trội gấp 3x:
+
+1. **Kiến Trúc Đa Tệp Chuẩn Production**: Tách rạch ròi tầng cấu hình (\`config\`), tầng lõi xử lý (\`core\`), tầng giao diện/hiển thị (\`render/view\`) và kịch bản kiểm chứng (\`verify\`) để bảo trì & mở rộng không xung đột.
+2. **Ma Trận Xử Lý Lỗi Biên Toàn Diện (Edge-Case Hardening)**:
+   - Xử lý dữ liệu rỗng, chuỗi tiếng Việt siêu dài, giá trị âm/null/undefined và tràn khung hình trên mọi độ phân giải (\`375px\` -> \`3840px\`).
+   - Tự động dọn dẹp tài nguyên (listener, timer, particle emitter, file handle) sau khi chạy xong.
+3. **Kịch Bản Nghiệm Thu Tự Động (VIP Automated Verification Harness)**:
+   - Kèm lệnh kiểm tra cú pháp, kiểm định độ tương phản thị giác, đo FPS/dung lượng và chấm điểm tự động trước khi bàn giao.
+4. **Quy Trình Nâng Cấp 2 Vòng (Double-Pass Studio Refinement)**:
+   - Vòng 1 dựng hoàn chỉnh 100% tính năng chạy thật.
+   - Vòng 2 tự đóng vai Giám đốc Nghệ thuật & Kỹ sư Trưởng đánh bóng chi tiết nhỏ nhất (nhịp chuyển động, ánh sáng, typography, hiệu năng) cho đến khi mọi tiêu chí đạt \`>= 9.8/10\`.` : ''}${promptSection}
 `;
 }
 
@@ -1660,7 +1684,14 @@ Hãy trình bày câu trả lời theo đúng 4 phần mạch lạc sau:
    - [3] Bố cục, màu sắc, typography tiếng Việt, ánh sáng/chuyển động đạt chuẩn thẩm mỹ cao cấp >= 9.5/10?
    - [4] Đã chặn sạch mọi Anti-Pattern ở Mục 6?
    - [5] Người dùng có thể dùng ngay mà không phải sửa lỗi vặt?
-Nếu bất kỳ tiêu chí nào chưa đạt, tự sửa hoàn chỉnh ngay trước khi xuất kết quả cuối cùng.`;
+Nếu bất kỳ tiêu chí nào chưa đạt, tự sửa hoàn chỉnh ngay trước khi xuất kết quả cuối cùng.${prompt.isVip ? `
+
+---
+
+## 8. TẦNG ĐỘC QUYỀN PRO VIP — DOUBLE-PASS COMMERCIAL MASTERING
+- **Vòng Đánh Bóng Bắt Buộc (Pass 2 Studio Polish)**: Sau khi hoàn tất thành phẩm lõi, tự đóng vai Giám Đốc Sáng Tạo & Kiến Trúc Sư Trưởng rà soát lại độ sắc nét hình ảnh, bố cục không gian âm, nhịp chuyển động, độ ổn định hiệu năng và tính nhất quán từng chi tiết nhỏ.
+- **Bộ Test Tự Nghiệm Thu Đi Kèm**: Xuất kèm ít nhất 3 bài kiểm thử thực tế (Smoke Test + Edge-Case Test + Visual/Output Audit) để người dùng xác minh thành phẩm chạy hoàn hảo ngay lần đầu.
+- **Chế Độ Thương Mại Đẳng Cấp**: Mọi thông số, cấu hình và mã nguồn đều sẵn sàng đem giao khách hàng hoặc triển khai thực tế ngay lập tức.` : ''}`;
 }
 
 /* ==================== AUTO-INSTALL DISPATCH PAYLOADS ==================== */

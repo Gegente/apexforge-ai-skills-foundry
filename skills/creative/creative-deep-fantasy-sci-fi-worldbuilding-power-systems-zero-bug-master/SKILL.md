@@ -1,7 +1,7 @@
 ---
 name: creative-deep-fantasy-sci-fi-worldbuilding-power-systems-zero-bug-master
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Deep Fantasy / Sci-Fi Worldbuilding & Power Systems (Screenwriting & Worlds) theo chuẩn Zero-Bug Master. Tích hợp 4 siêu lệnh (/write-script, /world-bible, /dialogue-punch, /plot-twist), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3203
+id: SKL-3583
 domain: Screenwriting & Worlds
 tier: ELITE
 version: 6.0.0
@@ -11,7 +11,7 @@ strict_mode: true
 
 # DEEP FANTASY / SCI-FI WORLDBUILDING & POWER SYSTEMS — ZERO-BUG MASTER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3203 | ELITE TIER)**
+> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3583 | ELITE TIER)**
 > Lĩnh vực: **Screenwriting & Worlds** | Stack thực thi: `3-Act Beats + Fountain Format + Character Voice`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)
