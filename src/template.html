@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APEXFORGE V5 — 3,220+ AI Skills, 2,010+ Mega-Prompts &amp; Auto-Install Foundry</title>
+  <meta name="description" content="APEXFORGE V5 — Siêu kho 3,220+ AI Skills chuyên sâu kèm siêu lệnh thực thi, 2,010+ Mega-Prompts, trang chi tiết từng skill, nút Tự Động Cài cho Antigravity &amp; Gemini và 48+ Bộ Cài 1-Click." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+/*__INLINE_CSS__*/
+  </style>
+</head>
+<body>
+  <!-- ==================== CINEMATIC PRELOADER CURTAIN ==================== -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-emblem">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="12 2 2 19 22 19"></polygon>
+        <polygon points="12 8.5 6.8 17.5 17.2 17.5" fill="currentColor"></polygon>
+      </svg>
+    </div>
+    <div class="preloader-brand">APEX<span>FORGE</span></div>
+    <div class="preloader-bar-wrap"><div class="preloader-bar-fill" id="preloaderFill"></div></div>
+    <div class="preloader-meta" id="preloaderMeta">INITIALIZING 3,220 SKILLS • 2,010 PROMPTS • 0%</div>
+  </div>
+
+  <!-- ==================== STICKY NAVBAR (ONLY STICKY BAR!) ==================== -->
+  <header class="navbar" id="mainNavbar">
+    <div class="container nav-inner">
+      <div class="brand" id="brandHomeBtn" role="button" tabindex="0">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 19 22 19"></polygon>
+            <polygon points="12 8.5 6.8 17.5 17.2 17.5" fill="currentColor"></polygon>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">APEX<span>FORGE</span></div>
+          <div class="brand-sub" data-i18n="brandSub">AI Skill &amp; Prompt Foundry</div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Primary sections">
+        <button class="nav-tab active" data-view="skills">
+          <span data-i18n="tabSkills">Thư Viện Skills</span>
+          <span class="tab-pill" id="navSkillCount">3,220</span>
+        </button>
+        <button class="nav-tab" data-view="prompts">
+          <span data-i18n="tabPrompts">Siêu Prompts</span>
+          <span class="tab-pill" id="navPromptCount">2,010</span>
+        </button>
+        <button class="nav-tab" data-view="installers">
+          <span data-i18n="tabInstallers">Bộ Cài Skill</span>
+          <span class="tab-pill" id="navKitCount">48</span>
+        </button>
+        <button class="nav-tab" data-view="guide">
+          <span data-i18n="tabGuide">Hướng Dẫn Cài</span>
+        </button>
+        <button class="nav-tab" data-view="saved">
+          <span data-i18n="tabSaved">Đã Lưu</span>
+          <span class="tab-pill" id="navSavedCount">0</span>
+        </button>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="langToggleBtn" title="Switch Vietnamese / English">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span id="langLabel">VI</span>
+        </button>
+        <button class="icon-btn" id="themeToggleBtn" title="Chuyển chế độ Đen / Trắng">
+          <svg id="themeIcon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+        <button class="stack-btn" id="openStackBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          <span data-i18n="stackBtn">Bộ Cài Của Tôi</span>
+          <span class="stack-count" id="stackCountBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-tabs">
+    <button class="nav-tab active" data-view="skills"><span data-i18n="tabSkills">Skills</span> <span class="tab-pill">3,220</span></button>
+    <button class="nav-tab" data-view="prompts"><span data-i18n="tabPrompts">Prompts</span> <span class="tab-pill">2,010</span></button>
+    <button class="nav-tab" data-view="installers"><span data-i18n="tabInstallers">Bộ Cài</span> <span class="tab-pill">48</span></button>
+    <button class="nav-tab" data-view="guide"><span data-i18n="tabGuide">Hướng Dẫn Cài</span></button>
+    <button class="nav-tab" data-view="saved"><span data-i18n="tabSaved">Đã Lưu</span></button>
+  </div>
+
+  <!-- ==================== MAIN HOME / CATALOG VIEW ==================== -->
+  <div id="catalogShell">
+    <section class="hero" id="heroSection">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-spotlight"></div>
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-eyebrow fade-up-init">
+            <span class="pulse-dot"></span>
+            <span data-i18n="heroBadge">APEXFORGE V5.0 • PRODUCTION-VERIFIED AI FOUNDRY</span>
+          </div>
+          <h1 class="hero-title" id="heroTitle">
+            <span class="reveal-mask"><span class="reveal-line reveal-d1">Kho <span class="gold-shimmer">3,220+ AI Skills</span></span></span><br />
+            <span class="reveal-mask"><span class="reveal-line reveal-d2"><span class="white-highlight">2,010+ Siêu Prompts</span> &amp;</span></span><br />
+            <span class="reveal-mask"><span class="reveal-line reveal-d3">Tự Động Cài Chuẩn AI</span></span>
+          </h1>
+          <p class="hero-desc fade-up-init delay-2" data-i18n="heroDesc">
+            Mỗi bộ skill là một bản kỹ thuật <strong>SKILL.md thực thi thật</strong> gồm <strong>4 Siêu Lệnh (/command)</strong>, code chạy thật, hằng số chuẩn, bộ Prompt đi kèm và nút <strong>Tự Động Cài cho Antigravity &amp; Gemini</strong> — phủ trọn 24 lĩnh vực từ PowerPoint, Animation, AI Video, Roblox Video/VFX đến Full-Stack, 3D, Bảo Mật và Robotics.
+          </p>
+          <div class="hero-cta-row fade-up-init delay-3">
+            <button class="btn-primary" id="ctaExploreSkills">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span data-i18n="ctaSkills">Khám Phá 3,220 Skills</span>
+            </button>
+            <button class="btn-contrast" id="ctaExplorePrompts">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              <span data-i18n="ctaPrompts">Mở 2,010 Prompts</span>
+            </button>
+            <button class="btn-outline" id="ctaOpenGuide">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              <span data-i18n="ctaGuide">Hướng Dẫn Cài &amp; Test AI</span>
+            </button>
+          </div>
+          <div class="compat-strip fade-up-init delay-4">
+            <span data-i18n="compatLabel">Cài tự động &amp; dùng ngay trên:</span>
+            <span class="compat-pill">Antigravity SKILL.md</span>
+            <span class="compat-pill">Google Gemini / Gems</span>
+            <span class="compat-pill">Claude Code / Opus</span>
+            <span class="compat-pill">Cursor .mdc</span>
+            <span class="compat-pill">ChatGPT / Codex</span>
+          </div>
+        </div>
+
+        <div class="hero-bento fade-up-init delay-2">
+          <div class="metric-card gold-card">
+            <div class="metric-label" data-i18n="mSkillsLbl">Bộ Skill Thực Chiến</div>
+            <div class="metric-value count-up" id="heroSkillStat" data-target="3220">0</div>
+            <div class="metric-sub" data-i18n="mSkillsSub">Kèm Siêu Lệnh + Code + Prompt</div>
+          </div>
+          <div class="metric-card white-card">
+            <div class="metric-label" data-i18n="mPromptsLbl">Siêu Mega-Prompts</div>
+            <div class="metric-value count-up" id="heroPromptStat" data-target="2010">0</div>
+            <div class="metric-sub" data-i18n="mPromptsSub">Tùy biến tham số trực tiếp</div>
+          </div>
+          <div class="metric-card span-2">
+            <div class="metric-label" data-i18n="mCoreLbl">24 Lĩnh Vực Toàn Diện • 48 Bộ Cài 1-Click</div>
+            <div class="metric-value" style="font-size:1.38rem;">PowerPoint • Animation • AI Video • Roblox Video &amp; 20 Ngành Khác</div>
+            <div class="spotlight-pills">
+              <span class="mini-tag">240 PowerPoint</span>
+              <span class="mini-tag">220 Animation</span>
+              <span class="mini-tag">220 AI Video</span>
+              <span class="mini-tag">420 Roblox Video &amp; Luau</span>
+              <span class="mini-tag">+2,120 Đa Ngành</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 CORE PILLARS -->
+    <section class="pillars-section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <div class="section-kicker">CORE SPECIALIZATIONS</div>
+            <h2 class="section-title" data-i18n="pillarHeading">Chọn Nhanh 4 Hệ Skill Trọng Tâm Siêu Chuyên Sâu</h2>
+          </div>
+          <button class="mini-btn" id="resetFiltersTopBtn" data-i18n="showAllDomains">Xem Tất Cả 24 Lĩnh Vực (3,220 Skills)</button>
+        </div>
+        <div class="pillars-grid" id="pillarsGrid"></div>
+      </div>
+    </section>
+
+    <!-- NON-STICKY SEARCH BAR & 24-DOMAIN MAP -->
+    <section class="controls-shell" id="catalogControls">
+      <div class="container">
+        <div class="search-bar-row">
+          <div class="search-input-wrap">
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="searchInput" class="search-input" placeholder="Tìm trong 3,220 Skills &amp; 2,010 Prompts (VD: PowerPoint Morph, Roblox VFX, /cutscene, FFmpeg, GSAP, Bảo mật, Excel...)" />
+            <span class="search-kbd">Ctrl + K</span>
+          </div>
+
+          <select id="tierFilter" class="filter-select" aria-label="Filter by tier">
+            <option value="all">Mọi Cấp Độ (All Tiers)</option>
+            <option value="APEX">APEX (Flagship + Bộ Prompt)</option>
+            <option value="MASTER">MASTER (Chuyên Gia + Prompt)</option>
+            <option value="ELITE">ELITE (Nâng Cao)</option>
+            <option value="PRO">PRO (Thực Chiến)</option>
+          </select>
+
+          <select id="compatFilter" class="filter-select" aria-label="Filter by platform">
+            <option value="all">Mọi Nền Tảng AI</option>
+            <option value="Antigravity">Antigravity</option>
+            <option value="Gemini">Gemini / Gems</option>
+            <option value="Claude">Claude Code</option>
+            <option value="Cursor">Cursor IDE</option>
+            <option value="GPT">ChatGPT / Codex</option>
+          </select>
+
+          <select id="sortFilter" class="filter-select" aria-label="Sort items">
+            <option value="featured">Ưu Tiên Siêu Đỉnh (Flagship)</option>
+            <option value="popular">Nhiều Lượt Cài Nhất</option>
+            <option value="rating">Đánh Giá Cao Nhất</option>
+            <option value="newest">Mã Mới Nhất</option>
+          </select>
+        </div>
+
+        <div class="category-rail" id="categoryRail"></div>
+      </div>
+    </section>
+
+    <!-- MAIN CATALOG GRID -->
+    <main class="catalog-section">
+      <div class="container">
+        <div class="results-toolbar">
+          <div class="results-summary" id="resultsSummary"></div>
+          <div class="quick-actions-row">
+            <button class="mini-btn" id="quickAddPageBtn">+ Thêm Trang Này Vào Bộ Cài</button>
+            <button class="mini-btn" id="exportCatalogJsonBtn">↓ Xuất Mục Lục JSON</button>
+          </div>
+        </div>
+        <div id="catalogContainer"></div>
+        <div class="pagination-bar" id="paginationBar"></div>
+      </div>
+    </main>
+  </div>
+
+  <!-- ==================== DEDICATED FULL-PAGE VIEW (SKILL / PROMPT / GUIDE) ==================== -->
+  <section id="dedicatedPageShell" class="detail-page" style="display:none;"></section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand-name" style="font-size:1.1rem;">APEX<span>FORGE</span> V5</div>
+        <p style="font-size:0.82rem; color:var(--text-muted); margin-top:4px;" data-i18n="footerCopy">
+          3,220+ Executable AI Skills • 1,980+ Super Mega-Prompts • 48+ 1-Click Installers • Auto-Install for Antigravity &amp; Gemini.
+        </p>
+      </div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <button class="mini-btn" id="footerGuideBtn">Xem Hướng Dẫn Cài Skill</button>
+        <button class="mini-btn" id="footerDownloadStarterBtn">Tải Starter Pack 30 APEX Skills (.ps1)</button>
+        <button class="mini-btn" id="footerBackTopBtn">Lên Đầu Trang ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== AUTO-INSTALL DISPATCH MODAL ==================== -->
+  <div class="modal-backdrop" id="autoInstallModal" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div class="section-kicker" style="margin-bottom:3px;">⚡ AI AUTO-INSTALL DISPATCHER</div>
+          <h3 id="autoInstallTitle" style="font-family:var(--font-display); font-size:1.28rem;">Tự Động Cài Skill Cho Antigravity &amp; Gemini</h3>
+        </div>
+        <button class="modal-close" id="closeAutoModalBtn" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="autoInstallBody"></div>
+    </div>
+  </div>
+
+  <!-- ==================== CUSTOM STACK INSTALLER DRAWER ==================== -->
+  <div class="drawer-backdrop" id="stackDrawer" role="dialog" aria-modal="true">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <div>
+          <div class="section-kicker" style="margin-bottom:2px;">1-CLICK INSTALLER BUILDER</div>
+          <h3 style="font-family:var(--font-display); font-size:1.18rem;">Bộ Cài Skill Tùy Chỉnh (<span id="drawerCount">0</span>)</h3>
+        </div>
+        <button class="modal-close" id="closeDrawerBtn" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="drawer-body" id="drawerBody"></div>
+      <div class="drawer-foot">
+        <div style="font-size:0.74rem; font-weight:700; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.08em;">Chọn Nền Tảng Đích (Target Path)</div>
+        <div class="platform-pills" id="drawerPlatformPills">
+          <button class="plat-pill active" data-plat="antigravity">Antigravity</button>
+          <button class="plat-pill" data-plat="claude">Claude Code</button>
+          <button class="plat-pill" data-plat="cursor">Cursor IDE</button>
+        </div>
+        <button class="btn-sm-gold btn-full" id="autoInstallStackBtn" style="height:42px;">⚡ Tự Động Cài Stack Này Cho Antigravity / Gemini</button>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+          <button class="btn-sm-outline" id="downloadStackPs1Btn" style="justify-content:center; height:40px;">↓ Windows (.ps1)</button>
+          <button class="btn-sm-outline" id="downloadStackShBtn" style="justify-content:center; height:40px;">↓ Mac/Linux (.sh)</button>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr auto; gap:8px;">
+          <button class="btn-sm-outline" id="downloadStackMdBtn" style="justify-content:center; height:38px;">↓ Xuất Gộp Full SKILL.md (.md)</button>
+          <button class="btn-sm-outline" id="clearStackBtn" style="height:38px; color:#F87171;">Xóa Hết</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PRO NOTIFICATION HUD STACK ==================== -->
+  <div class="notif-stack" id="notifStack" aria-live="polite"></div>
+
+  <script>
+/*__INLINE_JS__*/
+  </script>
+</body>
+</html>
