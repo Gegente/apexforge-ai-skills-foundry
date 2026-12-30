@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="vi" data-theme="dark">
+<html lang="vi" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>APEXFORGE V5 — 3,220+ AI Skills, 2,010+ Mega-Prompts &amp; Auto-Install Foundry</title>
-  <meta name="description" content="APEXFORGE V5 — Siêu kho 3,220+ AI Skills chuyên sâu kèm siêu lệnh thực thi, 2,010+ Mega-Prompts, trang chi tiết từng skill, nút Tự Động Cài cho Antigravity &amp; Gemini và 48+ Bộ Cài 1-Click." />
+  <title>APEXFORGE V6 — 3,220+ AI Skills, 2,010+ Studio Mega-Prompts &amp; Auto-Install Foundry</title>
+  <meta name="description" content="APEXFORGE V6 — Siêu kho 3,220+ AI Skills thực chiến tách rời chuẩn SKILL.md, 2,010+ Studio Mega-Prompts chuẩn sản xuất và 48+ Bộ Cài 1-Click cho PowerPoint, Animation, AI Video, Roblox Video &amp; VFX cùng 20 lĩnh vực chuyên sâu." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230A0A0E'/%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='none' stroke='%23F5C518' stroke-width='2.5'/%3E%3Cpolygon points='32,12 12,48 52,48' fill='none' stroke='%23F5C518' stroke-width='4' stroke-linejoin='round'/%3E%3Cpolygon points='32,26 22,44 42,44' fill='%23F5C518'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -54,33 +55,49 @@
 }
 
 [data-theme="light"] {
-  --bg-primary: #F7F7F3;
+  --bg-primary: #F6F6F2;
   --bg-secondary: #FFFFFF;
   --bg-card: #FFFFFF;
-  --bg-card-hover: #FFFDF2;
-  --bg-elevated: #EFEFE8;
-  --bg-code: #0B0B10;
+  --bg-card-hover: #FFFDF5;
+  --bg-elevated: #F1F1EB;
+  --bg-code: #0D0D13;
 
-  --surface-contrast: #08080B;
+  --surface-contrast: #0A0A0E;
   --surface-contrast-text: #FFFFFF;
 
-  --text-primary: #08080B;
-  --text-secondary: #3C3C49;
-  --text-muted: #696979;
+  --text-primary: #0A0A0E;
+  --text-secondary: #3B3B48;
+  --text-muted: #686878;
 
-  --gold: #D49C00;
+  --gold: #C89200;
   --gold-bright: #F5C518;
-  --gold-deep: #9E7300;
-  --gold-soft: rgba(245, 197, 24, 0.16);
-  --gold-border: rgba(212, 156, 0, 0.46);
-  --gold-glow: rgba(212, 156, 0, 0.20);
+  --gold-deep: #966B00;
+  --gold-soft: rgba(245, 197, 24, 0.14);
+  --gold-border: rgba(200, 146, 0, 0.42);
+  --gold-glow: rgba(212, 156, 0, 0.18);
 
-  --border-subtle: rgba(8, 8, 11, 0.10);
-  --border-strong: rgba(8, 8, 11, 0.22);
+  --border-subtle: rgba(10, 10, 14, 0.09);
+  --border-strong: rgba(10, 10, 14, 0.18);
 
-  --shadow-card: 0 12px 30px rgba(8, 8, 11, 0.08);
-  --shadow-gold: 0 10px 30px rgba(212, 156, 0, 0.24);
-  --shadow-modal: 0 32px 90px rgba(8, 8, 11, 0.28);
+  --shadow-card: 0 16px 36px rgba(10, 10, 14, 0.07), 0 2px 6px rgba(10, 10, 14, 0.04);
+  --shadow-gold: 0 12px 28px rgba(200, 146, 0, 0.18);
+  --shadow-modal: 0 32px 90px rgba(10, 10, 14, 0.24);
+}
+
+.ui-icon {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ui-icon-sm {
+  width: 13px;
+  height: 13px;
 }
 
 *, *::before, *::after {
@@ -134,13 +151,17 @@ button { cursor: pointer; border: none; background: none; }
   position: fixed;
   inset: 0;
   z-index: 9999;
-  background: #050507;
+  background: #F7F7F3;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 20px;
   transition: opacity 0.55s var(--ease-luxury), transform 0.65s var(--ease-luxury), visibility 0.65s;
+}
+
+[data-theme="dark"] .preloader {
+  background: #060608;
 }
 
 .preloader.done {
@@ -154,11 +175,12 @@ button { cursor: pointer; border: none; background: none; }
   width: 68px;
   height: 68px;
   border-radius: 18px;
-  background: linear-gradient(135deg, #FFE066 0%, #F5C518 55%, #C99A08 100%);
-  color: #060608;
+  background: #0A0A0E;
+  border: 2px solid #F5C518;
+  color: #F5C518;
   display: grid;
   place-items: center;
-  box-shadow: 0 0 60px rgba(245, 197, 24, 0.45);
+  box-shadow: 0 16px 40px rgba(10, 10, 14, 0.14);
   animation: emblemPop 0.6s var(--ease-luxury) both;
 }
 
@@ -172,23 +194,26 @@ button { cursor: pointer; border: none; background: none; }
   font-size: 1.75rem;
   font-weight: 800;
   letter-spacing: 0.22em;
-  color: #FFFFFF;
+  color: #0A0A0E;
 }
 
-.preloader-brand span { color: #F5C518; }
+[data-theme="dark"] .preloader-brand { color: #FFFFFF; }
+.preloader-brand span { color: #C89200; }
 
 .preloader-bar-wrap {
   width: 240px;
   height: 3px;
   border-radius: 99px;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(10, 10, 14, 0.1);
   overflow: hidden;
 }
+
+[data-theme="dark"] .preloader-bar-wrap { background: rgba(255, 255, 255, 0.1); }
 
 .preloader-bar-fill {
   height: 100%;
   width: 0%;
-  background: linear-gradient(90deg, #F5C518, #FFE066, #FFFFFF);
+  background: linear-gradient(90deg, #C89200, #F5C518, #0A0A0E);
   transition: width 0.15s linear;
 }
 
@@ -196,7 +221,7 @@ button { cursor: pointer; border: none; background: none; }
   font-family: var(--font-mono);
   font-size: 0.72rem;
   letter-spacing: 0.14em;
-  color: #8E8EA0;
+  color: #686878;
   text-transform: uppercase;
 }
 
@@ -868,15 +893,27 @@ body.page-ready .fade-up-init {
 .cards-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 
 .item-card {
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg);
   border: 1px solid var(--border-subtle);
   background: var(--bg-card);
-  padding: 20px;
+  padding: 22px 22px 20px;
   display: flex;
   flex-direction: column;
-  gap: 11px;
+  gap: 12px;
   position: relative;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(10, 10, 14, 0.03);
   transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.item-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold) 0%, var(--gold-bright) 55%, transparent 100%);
+  opacity: 0;
+  transition: opacity var(--transition);
 }
 
 .item-card:hover {
@@ -885,9 +922,47 @@ body.page-ready .fade-up-init {
   box-shadow: var(--shadow-card);
 }
 
+.item-card:hover::before,
+.item-card.flagship::before {
+  opacity: 1;
+}
+
 .item-card.flagship {
-  border-color: rgba(245, 197, 24, 0.44);
-  background: linear-gradient(180deg, rgba(245, 197, 24, 0.065) 0%, var(--bg-card) 44%);
+  border-color: var(--gold-border);
+  background: linear-gradient(180deg, rgba(245, 197, 24, 0.055) 0%, var(--bg-card) 38%);
+}
+
+.card-domain-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.73rem;
+  font-family: var(--font-mono);
+  color: var(--gold);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.card-spec-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  color: var(--text-secondary);
+}
+
+.card-spec-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .card-top-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
@@ -954,26 +1029,25 @@ body.page-ready .fade-up-init {
   padding-top: 8px; border-top: 1px dashed var(--border-subtle);
 }
 
-.card-actions { display: grid; grid-template-columns: 1fr auto auto; gap: 7px; margin-top: 2px; }
+.card-actions { display: grid; grid-template-columns: 1fr auto; gap: 8px; margin-top: 4px; }
 
 .btn-inspect {
-  height: 38px; padding: 0 13px; border-radius: 9px;
+  height: 40px; padding: 0 14px; border-radius: 10px;
   background: var(--surface-contrast); color: var(--surface-contrast-text);
-  font-size: 0.79rem; font-weight: 700;
-  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  font-size: 0.8rem; font-weight: 700;
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
   transition: all var(--transition);
 }
 .btn-inspect:hover { background: var(--gold); color: #060608; }
 
 .btn-card-sub {
-  height: 38px; padding: 0 10px; border-radius: 9px;
-  border: 1px solid var(--border-subtle); background: var(--bg-secondary);
-  color: var(--text-primary); font-size: 0.77rem; font-weight: 600;
-  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  height: 40px; padding: 0 13px; border-radius: 10px;
+  border: 1px solid var(--gold-border); background: var(--gold-soft);
+  color: var(--text-primary); font-size: 0.79rem; font-weight: 700;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
   transition: all var(--transition);
 }
-.btn-card-sub:hover { border-color: var(--gold); color: var(--gold); }
-.btn-card-sub.in-stack { background: var(--gold-soft); border-color: var(--gold); color: var(--gold); }
+.btn-card-sub:hover { background: var(--gold); border-color: var(--gold); color: #060608; }
 
 /* ==================== DEDICATED FULL-PAGE SKILL / PROMPT / GUIDE VIEW ==================== */
 .detail-page {
@@ -1477,9 +1551,9 @@ body.page-ready .fade-up-init {
   <!-- ==================== CINEMATIC PRELOADER CURTAIN ==================== -->
   <div class="preloader" id="preloader" aria-hidden="true">
     <div class="preloader-emblem">
-      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <polygon points="12 2 2 19 22 19"></polygon>
-        <polygon points="12 8.5 6.8 17.5 17.2 17.5" fill="currentColor"></polygon>
+        <polygon points="12 9 7.2 17.5 16.8 17.5"></polygon>
       </svg>
     </div>
     <div class="preloader-brand">APEX<span>FORGE</span></div>
@@ -1492,9 +1566,9 @@ body.page-ready .fade-up-init {
     <div class="container nav-inner">
       <div class="brand" id="brandHomeBtn" role="button" tabindex="0">
         <div class="brand-mark" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
             <polygon points="12 2 2 19 22 19"></polygon>
-            <polygon points="12 8.5 6.8 17.5 17.2 17.5" fill="currentColor"></polygon>
+            <polygon points="12 9.2 7.4 17.4 16.6 17.4"></polygon>
           </svg>
         </div>
         <div class="brand-text">
@@ -1527,14 +1601,14 @@ body.page-ready .fade-up-init {
 
       <div class="nav-actions">
         <button class="icon-btn" id="langToggleBtn" title="Switch Vietnamese / English">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <svg class="ui-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
           <span id="langLabel">VI</span>
         </button>
-        <button class="icon-btn" id="themeToggleBtn" title="Chuyển chế độ Đen / Trắng">
-          <svg id="themeIcon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        <button class="icon-btn" id="themeToggleBtn" title="Chuyển chế độ Sáng / Tối">
+          <svg id="themeIcon" class="ui-icon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
         <button class="stack-btn" id="openStackBtn">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          <svg class="ui-icon" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
           <span data-i18n="stackBtn">Bộ Cài Của Tôi</span>
           <span class="stack-count" id="stackCountBadge">0</span>
         </button>
@@ -1559,7 +1633,7 @@ body.page-ready .fade-up-init {
         <div>
           <div class="hero-eyebrow fade-up-init">
             <span class="pulse-dot"></span>
-            <span data-i18n="heroBadge">APEXFORGE V5.0 • PRODUCTION-VERIFIED AI FOUNDRY</span>
+            <span data-i18n="heroBadge">APEXFORGE V6.0 • STUDIO-VERIFIED AI FOUNDRY</span>
           </div>
           <h1 class="hero-title" id="heroTitle">
             <span class="reveal-mask"><span class="reveal-line reveal-d1">Kho <span class="gold-shimmer">3,220+ AI Skills</span></span></span><br />
@@ -1567,19 +1641,19 @@ body.page-ready .fade-up-init {
             <span class="reveal-mask"><span class="reveal-line reveal-d3">Tự Động Cài Chuẩn AI</span></span>
           </h1>
           <p class="hero-desc fade-up-init delay-2" data-i18n="heroDesc">
-            Mỗi bộ skill là một bản kỹ thuật <strong>SKILL.md thực thi thật</strong> gồm <strong>4 Siêu Lệnh (/command)</strong>, code chạy thật, hằng số chuẩn, bộ Prompt đi kèm và nút <strong>Tự Động Cài cho Antigravity &amp; Gemini</strong> — phủ trọn 24 lĩnh vực từ PowerPoint, Animation, AI Video, Roblox Video/VFX đến Full-Stack, 3D, Bảo Mật và Robotics.
+            Mỗi bộ skill và prompt được chế tác ở tiêu chuẩn <strong>sản xuất thực chiến không lỗi</strong>: khóa cứng thông số kỹ thuật, mã nguồn chạy thật, hàng rào chống lỗi, <strong>4 Siêu Lệnh (/command)</strong> và hướng dẫn tự động cài cho <strong>Antigravity, Google Gemini, Claude Code &amp; Cursor</strong> trên toàn bộ 24 lĩnh vực.
           </p>
           <div class="hero-cta-row fade-up-init delay-3">
             <button class="btn-primary" id="ctaExploreSkills">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <svg class="ui-icon" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
               <span data-i18n="ctaSkills">Khám Phá 3,220 Skills</span>
             </button>
             <button class="btn-contrast" id="ctaExplorePrompts">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              <svg class="ui-icon" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
               <span data-i18n="ctaPrompts">Mở 2,010 Prompts</span>
             </button>
             <button class="btn-outline" id="ctaOpenGuide">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              <svg class="ui-icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
               <span data-i18n="ctaGuide">Hướng Dẫn Cài &amp; Test AI</span>
             </button>
           </div>
@@ -1595,18 +1669,18 @@ body.page-ready .fade-up-init {
 
         <div class="hero-bento fade-up-init delay-2">
           <div class="metric-card gold-card">
-            <div class="metric-label" data-i18n="mSkillsLbl">Bộ Skill Thực Chiến</div>
+            <div class="metric-label" data-i18n="mSkillsLbl">Bộ Skill Tách Rời</div>
             <div class="metric-value count-up" id="heroSkillStat" data-target="3220">0</div>
             <div class="metric-sub" data-i18n="mSkillsSub">Kèm Siêu Lệnh + Code + Prompt</div>
           </div>
           <div class="metric-card white-card">
-            <div class="metric-label" data-i18n="mPromptsLbl">Siêu Mega-Prompts</div>
+            <div class="metric-label" data-i18n="mPromptsLbl">Studio Mega-Prompts</div>
             <div class="metric-value count-up" id="heroPromptStat" data-target="2010">0</div>
-            <div class="metric-sub" data-i18n="mPromptsSub">Tùy biến tham số trực tiếp</div>
+            <div class="metric-sub" data-i18n="mPromptsSub">Chuẩn sản xuất không lỗi</div>
           </div>
           <div class="metric-card span-2">
             <div class="metric-label" data-i18n="mCoreLbl">24 Lĩnh Vực Toàn Diện • 48 Bộ Cài 1-Click</div>
-            <div class="metric-value" style="font-size:1.38rem;">PowerPoint • Animation • AI Video • Roblox Video &amp; 20 Ngành Khác</div>
+            <div class="metric-value" style="font-size:1.34rem;">PowerPoint • Animation • AI Video • Roblox Video &amp; 20 Ngành Khác</div>
             <div class="spotlight-pills">
               <span class="mini-tag">240 PowerPoint</span>
               <span class="mini-tag">220 Animation</span>
@@ -1627,7 +1701,10 @@ body.page-ready .fade-up-init {
             <div class="section-kicker">CORE SPECIALIZATIONS</div>
             <h2 class="section-title" data-i18n="pillarHeading">Chọn Nhanh 4 Hệ Skill Trọng Tâm Siêu Chuyên Sâu</h2>
           </div>
-          <button class="mini-btn" id="resetFiltersTopBtn" data-i18n="showAllDomains">Xem Tất Cả 24 Lĩnh Vực (3,220 Skills)</button>
+          <button class="mini-btn" id="resetFiltersTopBtn">
+            <svg class="ui-icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            <span data-i18n="showAllDomains">Xem Tất Cả 24 Lĩnh Vực (3,220 Skills)</span>
+          </button>
         </div>
         <div class="pillars-grid" id="pillarsGrid"></div>
       </div>
@@ -1638,7 +1715,7 @@ body.page-ready .fade-up-init {
       <div class="container">
         <div class="search-bar-row">
           <div class="search-input-wrap">
-            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <svg class="search-icon ui-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
             <input type="text" id="searchInput" class="search-input" placeholder="Tìm trong 3,220 Skills &amp; 2,010 Prompts (VD: PowerPoint Morph, Roblox VFX, /cutscene, FFmpeg, GSAP, Bảo mật, Excel...)" />
             <span class="search-kbd">Ctrl + K</span>
           </div>
@@ -1678,8 +1755,14 @@ body.page-ready .fade-up-init {
         <div class="results-toolbar">
           <div class="results-summary" id="resultsSummary"></div>
           <div class="quick-actions-row">
-            <button class="mini-btn" id="quickAddPageBtn">+ Thêm Trang Này Vào Bộ Cài</button>
-            <button class="mini-btn" id="exportCatalogJsonBtn">↓ Xuất Mục Lục JSON</button>
+            <button class="mini-btn" id="quickAddPageBtn">
+              <svg class="ui-icon" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <span>Thêm Trang Này Vào Bộ Cài</span>
+            </button>
+            <button class="mini-btn" id="exportCatalogJsonBtn">
+              <svg class="ui-icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Xuất Mục Lục JSON</span>
+            </button>
           </div>
         </div>
         <div id="catalogContainer"></div>
@@ -1695,15 +1778,24 @@ body.page-ready .fade-up-init {
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <div class="brand-name" style="font-size:1.1rem;">APEX<span>FORGE</span> V5</div>
+        <div class="brand-name" style="font-size:1.1rem;">APEX<span>FORGE</span> V6</div>
         <p style="font-size:0.82rem; color:var(--text-muted); margin-top:4px;" data-i18n="footerCopy">
-          3,220+ Executable AI Skills • 1,980+ Super Mega-Prompts • 48+ 1-Click Installers • Auto-Install for Antigravity &amp; Gemini.
+          3,220+ Executable AI Skills • 2,010+ Studio Mega-Prompts • 48+ 1-Click Installers • Auto-Install for Antigravity &amp; Gemini.
         </p>
       </div>
       <div style="display:flex; gap:10px; flex-wrap:wrap;">
-        <button class="mini-btn" id="footerGuideBtn">Xem Hướng Dẫn Cài Skill</button>
-        <button class="mini-btn" id="footerDownloadStarterBtn">Tải Starter Pack 30 APEX Skills (.ps1)</button>
-        <button class="mini-btn" id="footerBackTopBtn">Lên Đầu Trang ↑</button>
+        <button class="mini-btn" id="footerGuideBtn">
+          <svg class="ui-icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Hướng Dẫn Cài Skill</span>
+        </button>
+        <button class="mini-btn" id="footerDownloadStarterBtn">
+          <svg class="ui-icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Tải Starter Pack 30 APEX Skills (.ps1)</span>
+        </button>
+        <button class="mini-btn" id="footerBackTopBtn">
+          <svg class="ui-icon" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+          <span>Lên Đầu Trang</span>
+        </button>
       </div>
     </div>
   </footer>
@@ -1713,11 +1805,11 @@ body.page-ready .fade-up-init {
     <div class="modal-dialog">
       <div class="modal-header">
         <div>
-          <div class="section-kicker" style="margin-bottom:3px;">⚡ AI AUTO-INSTALL DISPATCHER</div>
-          <h3 id="autoInstallTitle" style="font-family:var(--font-display); font-size:1.28rem;">Tự Động Cài Skill Cho Antigravity &amp; Gemini</h3>
+          <div class="section-kicker" style="margin-bottom:3px;">AI AUTO-INSTALL DISPATCHER</div>
+          <h3 id="autoInstallTitle" style="font-family:var(--font-display); font-size:1.25rem;">Tự Động Cài Skill Cho Antigravity &amp; Gemini</h3>
         </div>
         <button class="modal-close" id="closeAutoModalBtn" aria-label="Close">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          <svg class="ui-icon" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
         </button>
       </div>
       <div class="modal-body" id="autoInstallBody"></div>
@@ -1733,7 +1825,7 @@ body.page-ready .fade-up-init {
           <h3 style="font-family:var(--font-display); font-size:1.18rem;">Bộ Cài Skill Tùy Chỉnh (<span id="drawerCount">0</span>)</h3>
         </div>
         <button class="modal-close" id="closeDrawerBtn" aria-label="Close">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          <svg class="ui-icon" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
         </button>
       </div>
       <div class="drawer-body" id="drawerBody"></div>
@@ -1744,14 +1836,29 @@ body.page-ready .fade-up-init {
           <button class="plat-pill" data-plat="claude">Claude Code</button>
           <button class="plat-pill" data-plat="cursor">Cursor IDE</button>
         </div>
-        <button class="btn-sm-gold btn-full" id="autoInstallStackBtn" style="height:42px;">⚡ Tự Động Cài Stack Này Cho Antigravity / Gemini</button>
+        <button class="btn-sm-gold btn-full" id="autoInstallStackBtn" style="height:42px;">
+          <svg class="ui-icon" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span>Tự Động Cài Stack Này Cho Antigravity / Gemini</span>
+        </button>
         <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
-          <button class="btn-sm-outline" id="downloadStackPs1Btn" style="justify-content:center; height:40px;">↓ Windows (.ps1)</button>
-          <button class="btn-sm-outline" id="downloadStackShBtn" style="justify-content:center; height:40px;">↓ Mac/Linux (.sh)</button>
+          <button class="btn-sm-outline" id="downloadStackPs1Btn" style="justify-content:center; height:40px;">
+            <svg class="ui-icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Windows (.ps1)</span>
+          </button>
+          <button class="btn-sm-outline" id="downloadStackShBtn" style="justify-content:center; height:40px;">
+            <svg class="ui-icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Mac/Linux (.sh)</span>
+          </button>
         </div>
         <div style="display:grid; grid-template-columns:1fr auto; gap:8px;">
-          <button class="btn-sm-outline" id="downloadStackMdBtn" style="justify-content:center; height:38px;">↓ Xuất Gộp Full SKILL.md (.md)</button>
-          <button class="btn-sm-outline" id="clearStackBtn" style="height:38px; color:#F87171;">Xóa Hết</button>
+          <button class="btn-sm-outline" id="downloadStackMdBtn" style="justify-content:center; height:38px;">
+            <svg class="ui-icon" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            <span>Xuất Gộp Full SKILL.md (.md)</span>
+          </button>
+          <button class="btn-sm-outline" id="clearStackBtn" style="height:38px; color:#DC2626;">
+            <svg class="ui-icon" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg>
+            <span>Xóa Hết</span>
+          </button>
         </div>
       </div>
     </div>
@@ -3509,46 +3616,192 @@ function buildAllPrompts() {
   return prompts;
 }
 
-/* ==================== COMPANION 3-PROMPT BUNDLE FOR SKILLS ==================== */
+/* ==================== V6 DEEP DOMAIN EXECUTION SPECS (ANTI-BUG & STUDIO CRAFT) ==================== */
+const DOMAIN_EXECUTION_SPECS = {
+  powerpoint: {
+    deliverableContract: [
+      'Xuất đầy đủ 1 script Python tự chạy (`build_deck.py`) dùng `python-pptx` + `lxml` + `Pillow` (kèm lệnh `pip install python-pptx lxml Pillow`) sinh ra tệp `.pptx` 16:9 (`13.333" x 7.5"`) mở sạch 100% trên Microsoft PowerPoint không bao giờ hiện hộp thoại Repair.',
+      'Lập bảng Storyboard đầy đủ trước khi viết code: số thứ tự slide, Chế độ thẩm mỹ (A: Ảnh Điện Ảnh Full-Bleed hoặc B: Đồ Họa Bento 12 cột), tiêu đề <= 8 từ, dữ liệu chính, và danh sách vật thể Morph `!!object_id` đi từ slide trước sang slide sau (>= 50% tổng lượt chuyển slide).',
+      'Tích hợp sẵn hàm `add_true_morph()` chèn `<mc:AlternateContent><mc:Choice Requires="p159">...` ĐÚNG vị trí schema (sau `clrMapOvr`, TRƯỚC `p:timing`) và hàm `auto_fit_vietnamese()` tự đo chiều rộng/cao khung chữ chống tràn dấu tiếng Việt.'
+    ],
+    visualMastery: [
+      'Bảng màu tương phản cao chuẩn tạp chí (tối đa 3 màu: Nền sạch `#FFFFFF` hoặc `#0A0A0E`, Khối cấu trúc tương phản, Điểm nhấn Gold `#D49C00` / `#F5C518` <= 12% diện tích slide).',
+      'Typography 2 font duy nhất hỗ trợ 100% tiếng Việt (`Be Vietnam Pro` / `Montserrat` cho chữ, `Space Grotesk` cho số KPI). Tiêu đề 36–48pt Bold, phụ đề 16–18pt, nội dung 14–16pt, `line_spacing = 1.28`, khoảng trắng âm (negative space) >= 35% slide.',
+      'Chế độ A (Ảnh): ảnh tỉ lệ gốc không kéo méo, lớp phủ scrim đen mờ gradient 65% -> 0% vùng đặt chữ, CẤM dán box viền thô hay sticker đè chủ thể. Chế độ B (Bento): lề an toàn `0.65"` ngang, `0.55"` dọc, khe cách thẻ đúng `0.22"`, thanh nhấn mỏng `2pt`.'
+    ],
+    bugTraps: [
+      'LỖI REPAIR 100%: Chèn `p:transition` sau `p:timing` hoặc dùng sai namespace `p159`. Bắt buộc kiểm tra thứ tự phần tử XML trước khi lưu `.pptx`.',
+      'LỖI TRÀN CHỮ & CẮT DẤU TIẾNG VIỆT: Quên bật `word_wrap = True`, quên đặt `margin_left/right/top/bottom`, hoặc nhồi > 55 từ vào 1 slide.',
+      'LỖI MORPH GIẢ: Không đặt tiền tố `!!` trùng nhau trên vật thể lớn (>= 12% khung hình) giữa 2 slide liên tiếp.'
+    ]
+  },
+  animation: {
+    deliverableContract: [
+      'Xuất đầy đủ mã nguồn HTML/CSS/JS hoặc Python Manim / After Effects `.jsx` / Blender `bpy` chạy được ngay không thiếu import, không cắt đoạn `// ...`.',
+      'Định nghĩa rõ Bảng Choreography Timeline theo từng mốc mili-giây (`0ms`, `120ms`, `240ms`, `420ms`, `680ms`), đường cong gia tốc cụ thể (`cubic-bezier(0.16, 1, 0.3, 1)` / `power4.out` / Spring `stiffness: 320, damping: 26`), và cơ chế dọn dẹp listener tránh memory leak.',
+      'Hỗ trợ đầy đủ `@media (prefers-reduced-motion: reduce)` và fallback an toàn để không bao giờ kẹt phần tử ở `opacity: 0`.'
+    ],
+    visualMastery: [
+      'Chỉ animate các thuộc tính chạy thuần GPU Compositor (`transform: translate3d/scale/rotate`, `opacity`, `clip-path`, WebGL uniforms) giữ cứng 60fps (`<= 16.67ms/frame`).',
+      'Tạo nhịp điệu có phân cấp thị giác rõ ràng: phần tử chủ đạo xuất hiện trước (Masked SplitText trượt lên từ `translateY(110%)`), thành phần phụ stagger `60–90ms`, tuyệt đối không để mọi thứ bay vào hỗn loạn cùng lúc.',
+      'Ánh sáng/đổ bóng tinh tế, độ tương phản cao, kết thúc dứt khoát có độ nặng vật lý tự nhiên (Anticipation -> Burst -> Smooth Settle).'
+    ],
+    bugTraps: [
+      'LỖI GIẬT KHUNG HÌNH: Animate `top`, `left`, `width`, `height`, `margin`, `padding` gây Layout Reflow liên tục.',
+      'LỖI TREO HIỂN THỊ: Gắn `opacity: 0` ban đầu mà thiếu fallback khi `IntersectionObserver` hoặc thư viện ngoài chưa tải kịp.',
+      'LỖI ĐƯỜNG CONG CỨNG: Dùng `linear` hoặc `ease` mặc định cho các thành phần UI cao cấp.'
+    ]
+  },
+  video: {
+    deliverableContract: [
+      'Xuất trọn bộ hồ sơ sản xuất phim gồm: (1) Immutable Character & Lighting Bible khóa ngoại hình/trang phục/ánh sáng bất biến, (2) Shot-List đầy đủ từng cảnh 4–6 giây theo công thức quang học 6 tầng sẵn sàng copy dán vào Veo / Gemini Omni / Kling / Sora / Runway, và (3) Lệnh FFmpeg hoàn chỉnh ghép cảnh + màu + âm thanh + phụ đề.',
+      'Mỗi shot bắt buộc ghi rõ: Tiêu cự ống kính (`24mm / 35mm / 85mm`), 1 chuyển động camera duy nhất, hành động vật lý rõ ràng theo nhịp giây, lớp tiền cảnh/hậu cảnh, nhiệt độ màu Kelvin và Negative Prompt khóa biến dạng.',
+      'Tích hợp kịch bản âm thanh 4 lớp (Voiceover, BGM Ducking -18dB, Foley Impacts, Ambience) và vùng an toàn chữ Safe Zone (`Y: 22% - 74%`) cho khung dọc 9:16.'
+    ],
+    visualMastery: [
+      'Mô tả ánh sáng bằng vật lý điện ảnh thực tế (`3200K warm tungsten key light`, `rim backlight separating silhouette`, `subtle volumetric haze`, `Kodak 500T natural grain`), CẤM dùng các tính từ rỗng như "8k masterpiece ultra realistic".',
+      'Giữ nhịp cắt cảnh chặt chẽ: Hook 0.0s–2.5s vào thẳng khung hình cao trào nhất kèm dòng chữ tương phản cực cao; chuyển cảnh bằng xfade `0.30–0.40s` hoặc match-cut theo chuyển động.',
+      'Chuẩn phát sóng: Rec.709 `yuv420p`, `crf 16–17`, âm thanh chuẩn hóa `loudnorm=I=-14:TP=-1.5:LRA=11`.'
+    ],
+    bugTraps: [
+      'LỖI ĐỔI MẶT / BIẾN DẠNG TAY: Nhồi 3 hành động khác nhau vào cùng 1 clip 5 giây hoặc quên lặp lại mô tả trang phục/ánh sáng cố định.',
+      'LỖI VỠ TIẾNG / NHẠC ÁT THOẠI: Không áp dụng sidechain ducking hoặc để đỉnh sóng chạm `0 dBFS`.',
+      'LỖI PHỤ ĐỀ BỊ CHE: Đặt chữ sát đáy màn hình 9:16 bị nút Like/Caption của TikTok & Shorts đè lên.'
+    ]
+  },
+  roblox: {
+    deliverableContract: [
+      'Xuất đầy đủ các ModuleScript / LocalScript chuẩn `--!strict` Luau có thể dán trực tiếp vào Roblox Studio (`ReplicatedStorage`, `StarterPlayerScripts`, `Lighting`) và chạy ngay không lỗi syntax hay thiếu service.',
+      'Kèm đầy đủ: (1) CameraDirector nội suy Catmull-Rom/Bezier + Rack Focus `DepthOfFieldEffect` + Perlin Trauma Shake, (2) Preset ánh sáng `LightingTechnology.Future` + `Atmosphere` + `Bloom` cân chỉnh chi tiết, và (3) Script kích hoạt VFX `EmitCount`/`EmitDelay` + Hitstop + Impact Frame 2 khung hình.',
+      'Cung cấp bảng thông số quay OBS 60fps Lossless (Graphics Level 21, ẩn CoreGui + chuột) và quy trình xuất R15/R6 sang Blender 4.2 Cycles AgX làm Thumbnail CTR > 12%.'
+    ],
+    visualMastery: [
+      'Sử dụng tiêu cự điện ảnh thực thụ: `FOV 34–42` cho cận cảnh chân dung R15 xóa phông mịn, `FOV 70 -> 96` (Quart Out `0.11s`) cho cú lao/đòn đánh tốc độ cao, kèm thanh Letterbox 2.39:1 trượt mượt.',
+      'VFX phân tầng sáng tối rõ ràng: `LightEmission = 0.8–1.0` cho năng lượng/sét/aura, `LightEmission = 0` cho khói bụi/đá vỡ, giữ `Bloom.Intensity <= 0.55` để không cháy trắng chi tiết nhân vật.',
+      'Chiến đấu chuẩn Anime 60fps: Anticipation (8–14f) -> Overshoot Burst (2–4f) -> Hitstop (45–85ms) + Impact Frame âm bản 2 khung hình -> Follow-through trễ pha 3f.'
+    ],
+    bugTraps: [
+      'LỖI GIẬT KHUNG HÌNH / MEMORY LEAK: Dùng `wait()` cũ thay vì `task.wait()`, hoặc quên `conn:Disconnect()` trên `RunService.RenderStepped`.',
+      'LỖI KẸT MÀN HÌNH TRẮNG ĐEN: Tạo `ColorCorrectionEffect` cho Impact Frame nhưng không hủy `cc:Destroy()` sau khi Tween kết thúc.',
+      'LỖI QUAY THÔ XẤU: Quên tắt `StarterGui:SetCoreGuiEnabled(All, false)`, để quên chuột hoặc đặt quá 650 active particles gây rớt FPS.'
+    ]
+  },
+  roblox_dev: {
+    deliverableContract: [
+      'Xuất kiến trúc Luau `--!strict` tách bạch rạch ròi Server (`ServerScriptService`), Shared (`ReplicatedStorage`), và Client (`StarterPlayerScripts`) kèm rõ tên từng Script & RemoteEvent.',
+      'Mọi cơ chế sát thương, tiền tệ, giao dịch, kỹ năng đều kiểm chứng 100% phía Server (Server-Authoritative), có Rate-Limiting chống spam Remote và Trove/Maid dọn sạch connection khi nhân vật respawn/rời phòng.'
+    ],
+    visualMastery: [
+      'Phản hồi chiến đấu và UI mượt mà: Client chạy dự đoán hiệu ứng âm thanh/hình ảnh tức thì (0ms latency feel), Server xác thực hitbox/cooldown và đồng bộ trạng thái chuẩn.',
+      'UI Roblox thiết kế responsive bằng `UDim2.fromScale` + `UIAspectRatioConstraint`, chuyển động bằng `TweenService` đường cong `Quint/Expo Out`.'
+    ],
+    bugTraps: [
+      'LỖI EXPLOIT / HACK: Tin tưởng giá trị sát thương, vị trí hoặc số tiền gửi từ LocalScript lên Server.',
+      'LỖI MẤT DỮ LIỆU / DUPING: Gọi `DataStore:SetAsync()` trực tiếp không có Session Locking hoặc `pcall` retry.',
+      'LỖI MEMORY LEAK: Tạo kết nối sự kiện trong vòng lặp hoặc sự kiện `CharacterAdded` mà không hủy.'
+    ]
+  },
+  webdev: {
+    deliverableContract: [
+      'Xuất trọn bộ mã nguồn sạch, chạy ngay không lỗi console, không thiếu import hay file phụ thuộc. Tách rõ cấu trúc HTML ngữ nghĩa, CSS Design Tokens (hỗ trợ Light & Dark theme), và JavaScript/TypeScript mô-đun có xử lý lỗi ở mọi biên I/O.',
+      'Đảm bảo tương thích Responsive mượt từ `360px` (mobile) đến `1920px+` (desktop), hỗ trợ phím tắt bàn phím, trạng thái Loading/Empty/Error rõ ràng và Core Web Vitals tối ưu (CLS = 0, LCP < 1.5s).'
+    ],
+    visualMastery: [
+      'Thẩm mỹ hiện đại tối giản cao cấp: khoảng trắng thoáng, phân cấp chữ rõ ràng bằng fluid `clamp()`, chỉ dùng icon SVG nét viền sắc nét đồng bộ (`stroke-width: 1.9`), TUYỆT ĐỐI KHÔNG dùng emoji làm icon giao diện.',
+      'Độ tương phản văn bản đạt WCAG AA/AAA (>= 7:1 ở nội dung chính), viền hairline tinh tế, bóng đổ mềm tự nhiên và micro-interaction mượt mà.'
+    ],
+    bugTraps: [
+      'LỖI CÚ PHÁP TEMPLATE LITERAL: Lồng dấu backtick chưa escape bên trong chuỗi JS gây `SyntaxError` hoặc `TypeError` khi chạy.',
+      'LỖI TRÀN BỐ CỤC / STICKY CHỒNG CHÉO: Khóa sticky quá nhiều thanh gây che màn hình hoặc để phần tử flex/grid không có `min-width: 0` gây tràn ngang.',
+      'LỖI HIỆU NĂNG: Render hàng nghìn DOM node cùng lúc không phân trang/ảo hóa hoặc gọi API tuần tự waterfall.'
+    ]
+  }
+};
+
+function getDomainSpec(domainId, dom) {
+  if (DOMAIN_EXECUTION_SPECS[domainId]) return DOMAIN_EXECUTION_SPECS[domainId];
+  return {
+    deliverableContract: [
+      `Xuất thành phẩm hoàn chỉnh 100% chạy được ngay cho chuyên ngành ${dom.nameEn} theo đúng toolchain (${dom.toolchains[0]}), tuyệt đối không rút gọn logic hay để placeholder \`// TODO\`.`,
+      `Trình bày theo 3 khối mạch lạc: (1) Bản vẽ kiến trúc & thông số định lượng cụ thể, (2) Toàn bộ mã nguồn / cấu hình / kịch bản đầy đủ copy-paste chạy ngay, và (3) Quy trình chạy thử & kiểm chứng đầu ra thực tế.`
+    ],
+    visualMastery: [
+      `Tuân thủ toàn bộ chuẩn mực chất lượng thương mại của ${dom.nameEn}: bố cục sạch, phân cấp rõ ràng, số liệu và đơn vị chính xác tuyệt đối, tiếng Việt chuyên nghiệp kết hợp thuật ngữ chuẩn xác.`,
+      `Mọi chi tiết thẩm mỹ, trải nghiệm người dùng và hiệu năng phải đạt mức hoàn thiện cấp studio (>= 9.5/10), không dùng trang trí thừa hay icon emoji thiếu chuyên nghiệp.`
+    ],
+    bugTraps: dom.antiPatterns.map((a) => `LỖI NGHIÊM TRỌNG CẦN CHẶN: ${a}`)
+  };
+}
+
+/* ==================== COMPANION 3-PROMPT BUNDLE FOR SKILLS (V6 STUDIO GRADE) ==================== */
 function getCompanionPrompts(skill) {
   const dom = DOMAINS.find((d) => d.id === skill.domain) || DOMAINS[0];
-  const primaryCmd = (skill.commands && skill.commands[0]) ? skill.commands[0].cmd : '/execute';
-  const auditCmd = (skill.commands && skill.commands[2]) ? skill.commands[2].cmd : '/audit';
+  const spec = getDomainSpec(skill.domain, dom);
+  const cmds = skill.commands || dom.commands;
+  const primaryCmd = cmds[0] ? cmds[0].cmd : '/execute';
+  const auditCmd = cmds[2] ? cmds[2].cmd : '/audit';
+  const snippetFn = dom.codeSnippets[(skill.codeIndex || 0) % dom.codeSnippets.length] || dom.codeSnippets[0];
+
   return [
     {
-      badge: 'PROMPT 01 • KÍCH HOẠT & KHỞI TẠO',
-      title: `Kích Hoạt Skill ${skill.slug} & Lập Bản Vẽ Thực Thi`,
-      body: `Hãy đọc và kích hoạt nghiêm ngặt bộ skill "${skill.slug}" (${skill.id}).
-Sử dụng siêu lệnh ${primaryCmd} cho dự án của tôi với yêu cầu sau:
-- Chủ đề / Mục tiêu: [ĐIỀN MỤC TIÊU CỦA BẠN VÀO ĐÂY]
-- Phong cách & tiêu chuẩn: ${dom.nameEn} cấp độ thương mại cao nhất
-- Yêu cầu bắt buộc: Tuân thủ 100% Hằng Số Kỹ Thuật Vàng của skill, xuất trước Bản Vẽ Kiến Trúc / Storyboard chi tiết trước khi triển khai toàn bộ.`
+      badge: 'PROMPT 01 • KIẾN TRÚC & KÍCH HOẠT SKILL',
+      title: `Kích Hoạt ${skill.slug} — Lập Bản Vẽ Chi Tiết Không Lỗi`,
+      body: `Hãy đọc và kích hoạt ở chế độ STRICT MODE bộ skill "${skill.slug}" (${skill.id} • ${dom.nameEn}).
+Tôi muốn thực thi siêu lệnh ${primaryCmd} cho dự án sau:
+- Chủ đề / Sản phẩm cần tạo: [THAY BẰNG TÊN DỰ ÁN CỦA BẠN]
+- Hệ công cụ bắt buộc: ${skill.toolchain}
+
+YÊU CẦU ĐẦU RA GIAI ĐOẠN 1 (CHƯA VIẾT ẨU):
+1. Xác nhận tên skill, 4 siêu lệnh (${cmds.map((c) => c.cmd).join(', ')}) và liệt kê toàn bộ thông số kỹ thuật vàng bạn sẽ khóa cứng:
+${dom.constants.map((c) => `   - ${c}`).join('\n')}
+2. Xuất Bản Vẽ Kiến Trúc / Storyboard chi tiết từng thành phần (tên file, kích thước/tỷ lệ, luồng dữ liệu, bố cục thẩm mỹ, màu sắc & typography).
+3. Chỉ rõ 3 rủi ro kỹ thuật dễ gây lỗi nhất và cách bạn sẽ chặn ngay từ đầu trước khi tôi cho lệnh triển khai mã nguồn đầy đủ.`
     },
     {
-      badge: 'PROMPT 02 • THỰC THI ĐẦY ĐỦ ZERO-PLACEHOLDER',
-      title: `Xuất Thành Phẩm Hoàn Chỉnh Theo Chuẩn ${skill.title}`,
-      body: `Tiếp tục vận hành ở chế độ Strict Mode của skill "${skill.slug}".
-Hãy viết trọn bộ mã nguồn / kịch bản / cấu hình hoàn chỉnh 100% chạy được ngay (tuyệt đối KHÔNG dùng // TODO hay cắt bớt đoạn code).
-Áp dụng đầy đủ toolchain: ${skill.toolchain}.
-Cuối câu trả lời, cung cấp lệnh chạy thử từng bước để tôi kiểm chứng kết quả thực tế ngay lập tức.`
+      badge: 'PROMPT 02 • SẢN XUẤT ĐẦY ĐỦ CHẠY NGAY (ZERO-ERROR)',
+      title: `Xuất Toàn Bộ Thành Phẩm Chạy Thật Theo ${skill.title}`,
+      body: `Bây giờ hãy triển khai HOÀN CHỈNH 100% dự án dựa trên bản vẽ vừa thống nhất bằng skill "${skill.slug}".
+
+CAM KẾT KỸ THUẬT BẮT BUỘC:
+${spec.deliverableContract.map((x, i) => `${i + 1}. ${x}`).join('\n')}
+
+TIÊU CHUẨN THẨM MỸ & HOÀN THIỆN:
+${spec.visualMastery.map((x) => `- ${x}`).join('\n')}
+
+MẪU CHUẨN THAM CHIẾU BẮT BUỘC BÁM SÁT (${dom.codeLang.toUpperCase()}):
+\`\`\`${dom.codeLang}
+${snippetFn(skill)}
+\`\`\`
+
+CẤM TUYỆT ĐỐI:
+- Không cắt bớt code bằng "// phần còn lại tương tự" hay placeholder.
+- Không vi phạm các bẫy lỗi sau:
+${spec.bugTraps.map((b) => `  * ${b}`).join('\n')}
+
+Cuối câu trả lời, ghi rõ lệnh chạy từng bước để tôi mở và kiểm chứng sản phẩm thật ngay lập tức.`
     },
     {
-      badge: 'PROMPT 03 • KIỂM ĐỊNH & NÂNG CẤP 10X',
-      title: `Chạy Siêu Lệnh ${auditCmd} — Bắt Lỗi & Nâng Cấp Toàn Diện`,
-      body: `Thực thi siêu lệnh ${auditCmd} của skill "${skill.slug}" lên sản phẩm vừa tạo.
-1. Đối chiếu từng dòng với Danh Sách Anti-Patterns (Hàng rào chống lỗi) và Checklist Nghiệm Thu của skill.
-2. Chỉ rõ mọi điểm dưới 9.5/10 về kỹ thuật, hiệu năng hoặc thẩm mỹ.
-3. Tự động sửa triệt để và xuất phiên bản hoàn thiện cuối cùng không còn bất kỳ lỗi nào.`
+      badge: 'PROMPT 03 • KIỂM ĐỊNH NGHIÊM NGẶT & NÂNG CẤP 10X',
+      title: `Chạy ${auditCmd} — Soi Lỗi Runtime & Đánh Bóng Thẩm Mỹ`,
+      body: `Thực thi siêu lệnh ${auditCmd} của skill "${skill.slug}" để kiểm toán toàn diện sản phẩm vừa tạo với tư cách Principal Reviewer khó tính nhất:
+
+1. KIỂM TRA LỖI CHẠY THẬT (BUG & SYNTAX AUDIT):
+   - Rà soát từng dòng code/XML/cấu hình xem có lỗi cú pháp, thiếu import, sai thứ tự schema, rò rỉ bộ nhớ, hoặc lỗi font tiếng Việt không.
+2. KIỂM TRA THẨM MỸ & TRẢI NGHIỆM (AESTHETIC AUDIT):
+   - Chấm điểm trên thang 10 cho: Độ sắc nét bố cục, Tương phản màu sắc, Nhịp điệu chuyển động/hiệu ứng, và Tính chuyên nghiệp tổng thể.
+3. SỬA TRIỆT ĐỂ & XUẤT BẢN HOÀN HẢO:
+   - Nếu bất kỳ hạng mục nào có lỗi hoặc dưới 9.5/10, hãy sửa trực tiếp toàn bộ và xuất lại phiên bản hoàn chỉnh cuối cùng sạch 100% lỗi.`
     }
   ];
 }
 
-/* ==================== FULL EXECUTABLE SKILL.MD SYNTHESIZER ==================== */
+/* ==================== FULL EXECUTABLE SKILL.MD SYNTHESIZER (V6) ==================== */
 function renderFullSkillMarkdown(skill) {
   const dom = DOMAINS.find((d) => d.id === skill.domain) || DOMAINS[0];
+  const spec = getDomainSpec(skill.domain, dom);
   const compPrompts = skill.hasPromptPack ? getCompanionPrompts(skill) : [];
   const promptSection = compPrompts.length
-    ? `\n---\n\n## 8. BỘ 3 SIÊU PROMPT ĐI KÈM (COMPANION EXECUTION PROMPTS)\n` +
+    ? `\n---\n\n## 8. BỘ 3 SIÊU PROMPT THỰC THI ĐI KÈM (COPY DÙNG NGAY)\n` +
       compPrompts.map((p, idx) => `### ${idx + 1}. ${p.title}\n\`\`\`text\n${p.body}\n\`\`\``).join('\n\n')
     : '';
 
@@ -3562,7 +3815,7 @@ function renderFullSkillMarkdown(skill) {
 
   return `---
 name: ${skill.slug}
-description: Dùng khi người dùng cần thực thi chuyên sâu về ${skill.focus} (${dom.nameEn}) theo chuẩn ${skill.variant}. Bao gồm 4 siêu lệnh (${cmds.map((c) => c.cmd).join(', ')}), quy trình 6 pha, mã nguồn tham chiếu chạy thật và checklist kiểm định tự động.
+description: Dùng khi người dùng cần thực thi chuyên sâu về ${skill.focus} (${dom.nameEn}) theo chuẩn ${skill.variant}. Bao gồm 4 siêu lệnh (${cmds.map((c) => c.cmd).join(', ')}), tiêu chuẩn thẩm mỹ chi tiết, mã nguồn tham chiếu chạy thật và hàng rào chặn lỗi tự động.
 version: ${skill.version}.0
 id: ${skill.id}
 domain: ${dom.nameEn}
@@ -3574,37 +3827,29 @@ strict_mode: true
 
 # ${skill.title.toUpperCase()}
 
-> **APEXFORGE V5 PRODUCTION-VERIFIED SKILL (${skill.id} • ${skill.tier} TIER)**
+> **APEXFORGE V6 PRODUCTION-VERIFIED SKILL (${skill.id} • ${skill.tier} TIER)**
 > Lĩnh vực: **${dom.nameVi}** | Độ sâu: **~${skill.words.toLocaleString()} từ** | Nền tảng: **${skill.compat.join(', ')}**
 
 ---
 
-## 1. ĐIỀU KIỆN KÍCH HOẠT & SIÊU LỆNH THỰC THI (SUPER-COMMANDS)
-Khi người dùng nhắc tới **${skill.focus}** hoặc gõ bất kỳ siêu lệnh nào bên dưới, AI BẮT BUỘC nhập vai **Principal ${dom.nameEn} Engineer** và tuân thủ tuyệt đối tài liệu này:
+## 1. ĐIỀU KIỆN KÍCH HOẠT & 4 SIÊU LỆNH THỰC THI
+Khi người dùng yêu cầu về **${skill.focus}** hoặc gõ các siêu lệnh dưới đây, AI BẮT BUỘC vận hành ở chế độ **Principal ${dom.nameEn} Engineer** và tuân thủ nghiêm ngặt toàn bộ tài liệu:
 
 ${cmds.map((c) => `- \`${c.cmd}\` — ${c.desc}`).join('\n')}
 
 ---
 
-## 2. HỆ CÔNG CỤ & MÔI TRƯỜNG BẮT BUỘC (TOOLCHAIN)
-- **Primary Stack**: \`${skill.toolchain}\`
+## 2. HỢP ĐỒNG ĐẦU RA & HỆ CÔNG CỤ BẮT BUỘC
+- **Toolchain chuẩn**: \`${skill.toolchain}\`
 - **Chuyên môn lõi**: \`${skill.focus}\`
 - **Hồ sơ chất lượng**: \`${skill.variant}\`
 
-### Giao thức kiểm tra đầu vào:
-1. Kiểm tra đủ công cụ, phiên bản runtime và biến môi trường trước khi tạo sản phẩm.
-2. Mọi tệp xuất ra sử dụng chuẩn UTF-8 sạch, hiển thị hoàn hảo tiếng Việt.
-3. Không bao giờ cắt bớt logic bằng \`// TODO\`, \`...\` hay ví dụ sơ sài.
+${spec.deliverableContract.map((d, i) => `${i + 1}. ${d}`).join('\n')}
 
 ---
 
-## 3. QUY TRÌNH THỰC THI 6 PHA NGHIÊM NGẶT (6-PHASE PROTOCOL)
-1. **Pha 1 — Khóa Mục Tiêu & Tham Số (Spec Lock)**: Xác định rõ đầu ra, tỷ lệ/định dạng, nền tảng chạy đích và tiêu chí nghiệm thu cụ thể.
-2. **Pha 2 — Bản Vẽ Kiến Trúc / Storyboard**: Phác thảo cấu trúc mô-đun, luồng dữ liệu, bố cục thị giác và phân bổ tài nguyên trước khi viết mã.
-3. **Pha 3 — Dựng Mẫu Thử Lõi (Pilot Vertical Slice)**: Tạo lát cắt đầu tiên kiểm chứng tỷ lệ, hiệu năng và tương thích thực tế.
-4. **Pha 4 — Triển Khai Sản Xuất Hoàn Chỉnh**: Viết trọn vẹn mã nguồn/kịch bản/cấu hình có xử lý lỗi ở mọi ranh giới đầu vào/đầu ra.
-5. **Pha 5 — Đánh Bóng Thẩm Mỹ & Hiệu Năng**: Rà soát tương phản, tốc độ khung hình, âm thanh/ánh sáng và loại bỏ điểm nghẽn.
-6. **Pha 6 — Kiểm Định Tự Động & Bàn Giao**: Chạy kiểm tra cú pháp/hiển thị thực tế, đối chiếu Checklist Mục 6 và gửi kèm hướng dẫn chạy nhanh.
+## 3. TIÊU CHUẨN THẨM MỸ & CHẾ TÁC CẤP STUDIO
+${spec.visualMastery.map((v, i) => `${i + 1}. ${v}`).join('\n')}
 
 ---
 
@@ -3620,53 +3865,100 @@ ${codeBlock}
 
 ---
 
-## 6. HÀNG RÀO CHỐNG LỖI (ANTI-PATTERNS — CẤM VI PHẠM)
+## 6. HÀNG RÀO CHẶN LỖI NGHIÊM TRỌNG (ANTI-PATTERNS — CẤM VI PHẠM)
+${spec.bugTraps.map((b) => `- **[CẤM]** ${b}`).join('\n')}
 ${dom.antiPatterns.map((a) => `- **[CẤM]** ${a}`).join('\n')}
-- **[CẤM]** Trả về lý thuyết chung chung khi người dùng yêu cầu tệp hoặc mã thực thi cụ thể.
 
 ---
 
-## 7. CHECKLIST NGHIỆM THU BẮT BUỘC TRƯỚC KHI TRẢ LỜI
-- [ ] Đã thực thi trọn vẹn yêu cầu với 0 placeholder và 0 lỗi cú pháp.
-- [ ] Đã áp dụng đầy đủ các Hằng Số Kỹ Thuật Vàng ở Mục 4.
-- [ ] Không vi phạm bất kỳ Anti-Pattern nào ở Mục 6.
-- [ ] Đã kiểm chứng đầu ra chạy thực tế hoặc hướng dẫn lệnh kiểm chứng rõ ràng.${promptSection}
+## 7. CỔNG KIỂM ĐỊNH BẮT BUỘC TRƯỚC KHI TRẢ LỜI
+- [ ] **Zero-Error Syntax**: Đã tự rà soát 100% cú pháp, đường dẫn, import, thứ tự XML/JSON và thoát ký tự đặc biệt.
+- [ ] **Zero-Placeholder**: Không còn \`// TODO\`, không cắt bớt logic, sản phẩm chạy thật ngay lần đầu.
+- [ ] **Studio Aesthetics**: Đạt chuẩn độ tương phản, typography tiếng Việt sắc nét, bố cục cân đối, không dùng emoji thiếu chuyên nghiệp.
+- [ ] **Actionable Delivery**: Cung cấp chính xác lệnh chạy và cách kiểm chứng kết quả ngay cho người dùng.${promptSection}
 `;
 }
 
-/* ==================== FULL MEGA-PROMPT SYNTHESIZER ==================== */
+/* ==================== V6 GOD-TIER MEGA-PROMPT SYNTHESIZER ==================== */
 function renderFullPrompt(prompt, customVars = {}) {
   const dom = DOMAINS.find((d) => d.id === prompt.domain) || DOMAINS[0];
+  const spec = getDomainSpec(prompt.domain, dom);
   const vals = {};
   prompt.variables.forEach((v) => {
     vals[v.key] = (customVars[v.key] && customVars[v.key].trim()) ? customVars[v.key].trim() : v.defaultVal;
   });
+  const snippetFn = dom.codeSnippets[0];
+  const refCode = snippetFn({ title: prompt.focus, id: prompt.id });
+
+  const modeDirectives = {
+    Architect: 'Tập trung tối đa vào thiết kế kiến trúc hệ thống hoàn chỉnh, sơ đồ mô-đun, bảng thông số định lượng chính xác và khung mã nguồn lõi chạy thật không lỗi.',
+    Generator: 'Tập trung xuất thành phẩm hoàn chỉnh 100% ở mức thương mại ngay trong câu trả lời này (đầy đủ file, mã nguồn, kịch bản, thông số) để chạy được ngay không cần hỏi lại.',
+    Director: 'Tập trung đạo diễn chi tiết từng khung hình/cảnh quay/slide theo dòng thời gian chính xác từng giây, góc máy, tiêu cự, ánh sáng, chuyển cảnh và âm thanh.',
+    Auditor: 'Tập trung soi lỗi cực kỳ khắt khe theo từng tiêu chí kỹ thuật & thẩm mỹ, chỉ rõ nguyên nhân gốc rễ mọi lỗi và viết lại hoàn chỉnh phiên bản nâng cấp đạt >= 9.5/10.',
+    Automator: 'Tập trung xây dựng quy trình tự động hóa đầu-cuối (end-to-end) bằng script chạy thật, có xử lý lỗi tường minh, log tiến độ rõ ràng và kiểm tra đầu ra tự động.',
+    Optimizer: 'Tập trung tối ưu hóa vượt trội hiệu năng (60fps/tốc độ tải/dung lượng), độ sắc nét thị giác, tỷ lệ giữ chân người xem và trải nghiệm người dùng cuối.',
+    Mentor: 'Tập trung hướng dẫn thực chiến từng bước có mã mẫu chạy thật, giải thích lý do kỹ thuật sau mỗi quyết định và cung cấp bài test tự kiểm chứng kết quả.'
+  };
 
   return `# [${prompt.id}] ${prompt.title}
-# Domain: ${dom.nameEn} | Mode: ${prompt.mode} | Tier: ${prompt.tier}
+# Domain: ${dom.nameEn} | Execution Mode: ${prompt.mode} | Quality Tier: ${prompt.tier}
 
-<role>
-Bạn là **Principal ${dom.nameEn} ${prompt.mode}** với 15+ năm kinh nghiệm thực chiến chuyên sâu về **${prompt.focus}**. Mọi đầu ra của bạn phải đạt chất lượng thương mại cao nhất, đầy đủ 100% không rút gọn.
-</role>
+## 1. VAI TRÒ & MỆNH LỆNH CHẤT LƯỢNG (NON-NEGOTIABLE ROLE)
+Bạn là **Principal ${dom.nameEn} ${prompt.mode}** đẳng cấp studio quốc tế với 15+ năm kinh nghiệm thực chiến về **${prompt.focus}**.
+Nhiệm vụ trọng tâm của chế độ **${prompt.mode}**: ${modeDirectives[prompt.mode] || modeDirectives.Generator}
+Tuyệt đối KHÔNG trả lời chung chung, KHÔNG tạo thành phẩm sơ sài, KHÔNG để lỗi cú pháp hay cắt bớt nội dung bằng \`// TODO\`.
 
-<mission_parameters>
-- **Mục tiêu dự án (PROJECT_GOAL)**: ${vals.PROJECT_GOAL}
-- **Đối tượng mục tiêu (TARGET_AUDIENCE)**: ${vals.TARGET_AUDIENCE}
-- **Phong cách & hệ màu (VISUAL_STYLE)**: ${vals.VISUAL_STYLE}
-- **Định dạng bàn giao (OUTPUT_FORMAT)**: ${vals.OUTPUT_FORMAT}
-- **Hệ công cụ chuẩn (TOOLCHAIN)**: ${prompt.toolchain}
-</mission_parameters>
+---
 
-<strict_execution_protocol>
-Thực thi chặt chẽ theo 5 giai đoạn sau:
-1. **PHÂN TÍCH & KIẾN TRÚC**: Xác định 3 đòn bẩy quan trọng nhất giúp **${vals.PROJECT_GOAL}** đạt chuẩn xuất sắc và lập sơ đồ cấu trúc từng phần.
-2. **ÁP DỤNG THÔNG SỐ KỸ THUẬT VÀNG**:
-${dom.constants.map((c) => `   - ${c}`).join('\n')}
-3. **SẢN XUẤT ĐẦU RA HOÀN CHỈNH (ZERO PLACEHOLDERS)**: Xuất toàn bộ nội dung theo đúng **${vals.OUTPUT_FORMAT}** sẵn sàng chạy/dùng ngay.
-4. **CHẶN LỖI KINH ĐIỂN**:
-${dom.antiPatterns.map((a) => `   - TUYỆT ĐỐI TRÁNH: ${a}`).join('\n')}
-5. **TỰ PHẢN BIỆN & NÂNG CẤP 10X**: Tự chấm điểm trên thang 10 theo 4 tiêu chí (Độ chính xác, Thẩm mỹ, Khả năng chạy ngay, Bám sát yêu cầu). Mọi mục dưới 9.5/10 phải được sửa nâng cấp trực tiếp trước khi kết thúc.
-</strict_execution_protocol>`;
+## 2. THÔNG SỐ ĐẦU VÀO ĐÃ KHÓA CỨNG (LOCKED MISSION PARAMETERS)
+- **Mục tiêu & sản phẩm cần tạo**: ${vals.PROJECT_GOAL}
+- **Đối tượng người xem / người dùng**: ${vals.TARGET_AUDIENCE}
+- **Phong cách thẩm mỹ & hệ màu**: ${vals.VISUAL_STYLE}
+- **Định dạng bàn giao bắt buộc**: ${vals.OUTPUT_FORMAT}
+- **Hệ công cụ & công nghệ chuẩn**: ${prompt.toolchain}
+
+---
+
+## 3. HỢP ĐỒNG ĐẦU RA CHI TIẾT (DELIVERABLE ARCHITECTURE)
+${spec.deliverableContract.map((d, i) => `${i + 1}. ${d}`).join('\n')}
+
+---
+
+## 4. TIÊU CHUẨN THẨM MỸ & THÔNG SỐ KỸ THUẬT VÀNG (STUDIO STANDARDS)
+### Chuẩn thẩm mỹ & chế tác:
+${spec.visualMastery.map((v) => `- ${v}`).join('\n')}
+
+### Hằng số kỹ thuật bắt buộc tuân thủ:
+${dom.constants.map((c, idx) => `${idx + 1}. ${c}`).join('\n')}
+
+---
+
+## 5. MẪU KỸ THUẬT THAM CHIẾU CHUẨN (${dom.codeLang.toUpperCase()})
+Bám sát kiến trúc, API và quy ước sạch sau để tránh sinh mã cũ hoặc sai schema:
+\`\`\`${dom.codeLang}
+${refCode}
+\`\`\`
+
+---
+
+## 6. HÀNG RÀO CHẶN LỖI TUYỆT ĐỐI (ZERO-ERROR GUARDRAILS)
+${spec.bugTraps.map((b) => `- **[CHẶN LỖI]** ${b}`).join('\n')}
+${dom.antiPatterns.map((a) => `- **[CẤM]** ${a}`).join('\n')}
+
+---
+
+## 7. CẤU TRÚC TRẢ LỜI & CỔNG TỰ KIỂM ĐỊNH TRƯỚC KHI XUẤT (MANDATORY AUDIT GATE)
+Hãy trình bày câu trả lời theo đúng 4 phần mạch lạc sau:
+1. **PHẦN A — Bản Thiết Kế & Thông Số Khóa Cứng**: Bảng cấu trúc/storyboard/kiến trúc file ngắn gọn, rõ ràng.
+2. **PHẦN B — Thành Phẩm Hoàn Chỉnh 100% (Chạy Ngay)**: Toàn bộ mã nguồn, kịch bản, cấu hình hoặc nội dung đầy đủ trong các khối markdown đúng ngôn ngữ, sẵn sàng copy-paste chạy ngay.
+3. **PHẦN C — Hướng Dẫn Chạy & Tùy Biến Trong 3 Bước**: Câu lệnh chạy chính xác và các thông số người dùng có thể đổi nhanh.
+4. **PHẦN D — Tự Kiểm Định 5 Điểm (Bắt Buộc Chạy Thầm Trước Khi Xuất)**:
+   - [1] Cú pháp & API hợp lệ 100%, không lỗi runtime/Repair/console?
+   - [2] Đầy đủ 100% logic, không còn bất kỳ placeholder hay đoạn rút gọn nào?
+   - [3] Bố cục, màu sắc, typography tiếng Việt, ánh sáng/chuyển động đạt chuẩn thẩm mỹ cao cấp >= 9.5/10?
+   - [4] Đã chặn sạch mọi Anti-Pattern ở Mục 6?
+   - [5] Người dùng có thể dùng ngay mà không phải sửa lỗi vặt?
+Nếu bất kỳ tiêu chí nào chưa đạt, tự sửa hoàn chỉnh ngay trước khi xuất kết quả cuối cùng.`;
 }
 
 /* ==================== AUTO-INSTALL DISPATCH PAYLOADS ==================== */
@@ -3846,8 +4138,8 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
 
 
 /* =========================================================================
-   APEXFORGE V5 — FULL-PAGE ROUTER, AUTO-INSTALL DISPATCHER,
-   PRO DOWNLOAD HUD & CINEMATIC ENTRANCE CHOREOGRAPHY
+   APEXFORGE V6 — LIGHT-FIRST EDITORIAL ENGINE, OUTLINED SVG ICONS ONLY,
+   DEDICATED SKILL PAGES WITH INTEGRATED AI INSTALL GUIDE & PRO HUD
    ========================================================================= */
 
 (function () {
@@ -3860,6 +4152,31 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
   const PROMPT_MAP = new Map(ALL_PROMPTS.map((p) => [p.id, p]));
   const KIT_MAP = new Map(INSTALLER_KITS.map((k) => [k.id, k]));
 
+  /* ==================== 100% OUTLINED SVG ICON SYSTEM (ZERO EMOJIS) ==================== */
+  const ICON_PATHS = {
+    bolt: '<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>',
+    arrowRight: '<line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>',
+    arrowLeft: '<line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>',
+    download: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>',
+    copy: '<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>',
+    bookmark: '<path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>',
+    star: '<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>',
+    check: '<polyline points="20 6 9 17 4 12"/>',
+    terminal: '<polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/>',
+    layers: '<polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/>',
+    book: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>',
+    plus: '<line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>',
+    file: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>',
+    shield: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
+    sliders: '<line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/>',
+    external: '<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>',
+    close: '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>'
+  };
+
+  function iconSvg(name, cls = 'ui-icon') {
+    return `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICON_PATHS[name] || ICON_PATHS.check}</svg>`;
+  }
+
   const I18N = {
     vi: {
       brandSub: 'AI Skill & Prompt Foundry',
@@ -3869,20 +4186,20 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
       tabGuide: 'Hướng Dẫn Cài',
       tabSaved: 'Đã Lưu',
       stackBtn: 'Bộ Cài Của Tôi',
-      heroBadge: 'APEXFORGE V5.0 • PRODUCTION-VERIFIED AI FOUNDRY',
-      heroDesc: 'Mỗi bộ skill là một bản kỹ thuật <strong>SKILL.md thực thi thật</strong> gồm <strong>4 Siêu Lệnh (/command)</strong>, code chạy thật, hằng số chuẩn, bộ Prompt đi kèm và nút <strong>Tự Động Cài cho Antigravity &amp; Gemini</strong> — phủ trọn 24 lĩnh vực từ PowerPoint, Animation, AI Video, Roblox Video/VFX đến Full-Stack, 3D, Bảo Mật và Robotics.',
+      heroBadge: 'APEXFORGE V6.0 • STUDIO-VERIFIED AI FOUNDRY',
+      heroDesc: 'Mỗi bộ skill và prompt được chế tác ở tiêu chuẩn <strong>sản xuất thực chiến không lỗi</strong>: khóa cứng thông số kỹ thuật, mã nguồn chạy thật, hàng rào chống lỗi, <strong>4 Siêu Lệnh (/command)</strong> và hướng dẫn tự động cài cho <strong>Antigravity, Google Gemini, Claude Code &amp; Cursor</strong> trên toàn bộ 24 lĩnh vực.',
       ctaSkills: `Khám Phá ${ALL_SKILLS.length.toLocaleString()} Skills`,
       ctaPrompts: `Mở ${ALL_PROMPTS.length.toLocaleString()} Prompts`,
       ctaGuide: 'Hướng Dẫn Cài & Test AI',
       compatLabel: 'Cài tự động & dùng ngay trên:',
-      mSkillsLbl: 'Bộ Skill Thực Chiến',
+      mSkillsLbl: 'Bộ Skill Tách Rời',
       mSkillsSub: 'Kèm Siêu Lệnh + Code + Prompt',
-      mPromptsLbl: 'Siêu Mega-Prompts',
-      mPromptsSub: 'Tùy biến tham số trực tiếp',
+      mPromptsLbl: 'Studio Mega-Prompts',
+      mPromptsSub: 'Chuẩn sản xuất không lỗi',
       mCoreLbl: `24 Lĩnh Vực Toàn Diện • ${INSTALLER_KITS.length} Bộ Cài 1-Click`,
       pillarHeading: 'Chọn Nhanh 4 Hệ Skill Trọng Tâm Siêu Chuyên Sâu',
       showAllDomains: `Xem Tất Cả 24 Lĩnh Vực (${ALL_SKILLS.length.toLocaleString()} Skills)`,
-      footerCopy: `${ALL_SKILLS.length.toLocaleString()}+ Executable AI Skills • ${ALL_PROMPTS.length.toLocaleString()}+ Super Mega-Prompts • ${INSTALLER_KITS.length} 1-Click Installers • Auto-Install for Antigravity & Gemini.`
+      footerCopy: `${ALL_SKILLS.length.toLocaleString()}+ Executable AI Skills • ${ALL_PROMPTS.length.toLocaleString()}+ Studio Mega-Prompts • ${INSTALLER_KITS.length} 1-Click Installers • Auto-Install for Antigravity & Gemini.`
     },
     en: {
       brandSub: 'AI Skill & Prompt Foundry',
@@ -3892,20 +4209,20 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
       tabGuide: 'Install Guide',
       tabSaved: 'Saved',
       stackBtn: 'My Stack',
-      heroBadge: 'APEXFORGE V5.0 • PRODUCTION-VERIFIED AI FOUNDRY',
-      heroDesc: 'Every skill is a <strong>production-executable SKILL.md blueprint</strong> packed with <strong>4 Super-Commands (/cmd)</strong>, real runnable code, golden technical standards, companion prompt packs, and <strong>1-Click Auto-Install for Antigravity &amp; Gemini</strong> across 24 domains.',
+      heroBadge: 'APEXFORGE V6.0 • STUDIO-VERIFIED AI FOUNDRY',
+      heroDesc: 'Every skill and prompt is engineered to <strong>zero-error studio production standards</strong>: locked technical specifications, runnable code anchors, bug-prevention guardrails, <strong>4 Super-Commands (/cmd)</strong>, and integrated AI installation guides across 24 domains.',
       ctaSkills: `Explore ${ALL_SKILLS.length.toLocaleString()} Skills`,
       ctaPrompts: `Browse ${ALL_PROMPTS.length.toLocaleString()} Prompts`,
       ctaGuide: 'Install & AI Verification Guide',
       compatLabel: 'Auto-install & ready for:',
-      mSkillsLbl: 'Executable AI Skills',
+      mSkillsLbl: 'Standalone AI Skills',
       mSkillsSub: 'Super-Commands + Code + Prompts',
-      mPromptsLbl: 'Super Mega-Prompts',
-      mPromptsSub: 'Live variable customizer',
+      mPromptsLbl: 'Studio Mega-Prompts',
+      mPromptsSub: 'Production-grade & error-free',
       mCoreLbl: `24 Complete Domains • ${INSTALLER_KITS.length} 1-Click Installer Kits`,
       pillarHeading: 'Jump Into Our 4 Flagship Mastery Pillars',
       showAllDomains: `View All 24 Domains (${ALL_SKILLS.length.toLocaleString()} Skills)`,
-      footerCopy: `${ALL_SKILLS.length.toLocaleString()}+ Executable AI Skills • ${ALL_PROMPTS.length.toLocaleString()}+ Super Mega-Prompts • ${INSTALLER_KITS.length} 1-Click Installers • Auto-Install for Antigravity & Gemini.`
+      footerCopy: `${ALL_SKILLS.length.toLocaleString()}+ Executable AI Skills • ${ALL_PROMPTS.length.toLocaleString()}+ Studio Mega-Prompts • ${INSTALLER_KITS.length} 1-Click Installers • Auto-Install for Antigravity & Gemini.`
     }
   };
 
@@ -3929,8 +4246,8 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
   }
 
   const state = {
-    view: 'skills', // skills | prompts | installers | guide | saved
-    route: { type: 'catalog', id: null, tab: 'formatted' }, // catalog | skill | prompt | kit | guide
+    view: 'skills',
+    route: { type: 'catalog', id: null, tab: 'formatted' },
     domain: 'all',
     tier: 'all',
     compat: 'all',
@@ -3939,10 +4256,11 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
     page: 1,
     perPage: 24,
     lang: 'vi',
-    theme: 'dark',
+    theme: 'light', // Default Light Theme per user requirement
     stackPlatform: 'antigravity',
-    savedIds: safeLoadSet('apexforge_saved_v5', ['SKL-0001', 'SKL-0003', 'SKL-0005', 'PRM-0001']),
-    stackIds: safeLoadSet('apexforge_stack_v5', ['SKL-0001', 'SKL-0002', 'SKL-0003', 'SKL-0004', 'SKL-0005', 'SKL-0006']),
+    installPageTarget: 'antigravity',
+    savedIds: safeLoadSet('apexforge_saved_v6', ['SKL-0001', 'SKL-0003', 'SKL-0005', 'PRM-0001']),
+    stackIds: safeLoadSet('apexforge_stack_v6', ['SKL-0001', 'SKL-0002', 'SKL-0003', 'SKL-0004', 'SKL-0005', 'SKL-0006']),
     currentPageItems: [],
     promptVars: {}
   };
@@ -3972,25 +4290,20 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
     const stack = $('notifStack');
     const card = document.createElement('div');
     card.className = 'pro-notif';
-    const svg = icon === 'download'
-      ? '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>'
-      : icon === 'bolt'
-        ? '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>'
-        : '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>';
 
     card.innerHTML = `
       <div class="pro-notif-head">
-        <div class="pro-notif-icon">${svg}</div>
+        <div class="pro-notif-icon">${iconSvg(icon)}</div>
         <div style="min-width:0; flex:1;">
           <div class="pro-notif-kicker">${escapeHtml(kicker)}</div>
           <div class="pro-notif-title">${escapeHtml(title)}</div>
           ${meta ? `<div class="pro-notif-meta">${escapeHtml(meta)}</div>` : ''}
         </div>
-        <button class="pro-notif-close" aria-label="Close">×</button>
+        <button class="pro-notif-close" aria-label="Close">${iconSvg('close', 'ui-icon ui-icon-sm')}</button>
       </div>
       ${showGuideBtn ? `
         <div class="pro-notif-actions">
-          <button class="pro-notif-link" data-notif-guide>Mở Hướng Dẫn Cài →</button>
+          <button class="pro-notif-link" data-notif-guide>Mở Hướng Dẫn Cài</button>
         </div>
       ` : ''}
       <div class="pro-notif-progress"><div class="pro-notif-progress-bar"></div></div>
@@ -4058,7 +4371,7 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
   function runCountUps() {
     document.querySelectorAll('.count-up').forEach((el) => {
       const target = Number(el.dataset.target || 0);
-      const duration = 950;
+      const duration = 900;
       const start = performance.now();
       function frame(now) {
         const t = Math.min(1, (now - start) / duration);
@@ -4079,20 +4392,19 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
       runCountUps();
       return;
     }
-
     let pct = 0;
     const step = () => {
-      pct = Math.min(100, pct + 18);
+      pct = Math.min(100, pct + 20);
       fill.style.width = pct + '%';
       meta.textContent = `INITIALIZING ${ALL_SKILLS.length.toLocaleString()} SKILLS • ${ALL_PROMPTS.length.toLocaleString()} PROMPTS • ${pct}%`;
       if (pct < 100) {
-        setTimeout(step, 75);
+        setTimeout(step, 68);
       } else {
         setTimeout(() => {
           pre.classList.add('done');
           document.body.classList.add('page-ready');
           runCountUps();
-        }, 160);
+        }, 140);
       }
     };
     step();
@@ -4103,7 +4415,6 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
     });
   }
 
-  // Hero mouse spotlight + navbar subtle shadow on scroll
   const heroEl = $('heroSection');
   if (heroEl) {
     heroEl.addEventListener('pointermove', (e) => {
@@ -4132,9 +4443,9 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
           revealObserver.unobserve(en.target);
         }
       });
-    }, { threshold: 0.06 });
+    }, { threshold: 0.05 });
     document.querySelectorAll('.scroll-reveal').forEach((n, idx) => {
-      n.style.transitionDelay = `${Math.min(idx % 6, 5) * 45}ms`;
+      n.style.transitionDelay = `${Math.min(idx % 6, 5) * 40}ms`;
       revealObserver.observe(n);
     });
   }
@@ -4171,7 +4482,7 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
   function applyTheme() {
     document.documentElement.setAttribute('data-theme', state.theme);
     $('themeIcon').innerHTML = state.theme === 'dark'
-      ? '<circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>'
+      ? '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>'
       : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
   }
 
@@ -4281,7 +4592,7 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
         <button class="pillar-card scroll-reveal ${isActive ? 'active' : ''}" data-pillar="${p.id}">
           <div class="pillar-top">
             <div class="pillar-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">${p.iconSvg}</svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${p.iconSvg}</svg>
             </div>
             <span class="pillar-stat">${p.skillCount} Skills • ${p.promptCount} Prompts</span>
           </div>
@@ -4392,7 +4703,7 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
     state.currentPageItems = slice;
 
     const viewLabel = state.view === 'skills' ? 'AI Skills'
-      : state.view === 'prompts' ? 'Super Mega-Prompts'
+      : state.view === 'prompts' ? 'Studio Mega-Prompts'
       : state.view === 'installers' ? 'Bộ Cài Skill 1-Click'
       : 'Mục Đã Lưu';
 
@@ -4424,9 +4735,10 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
     observeScrollReveals();
   }
 
+  /* ==================== REFINED PROFESSIONAL PRODUCT CARD (NO +/CHECK NEXT TO INSTALL AI!) ==================== */
   function renderItemCard({ type, item }) {
     const isSaved = state.savedIds.has(item.id);
-    const inStack = type === 'skill' && state.stackIds.has(item.id);
+    const dom = DOMAINS.find((d) => d.id === item.domain) || DOMAINS[0];
     const domLabel = state.lang === 'vi' ? item.domainNameVi : item.domainNameEn;
     const cmds = (item.commands || []).slice(0, 3);
 
@@ -4435,15 +4747,19 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
         <div class="card-top-row">
           <div class="card-badges">
             <span class="id-badge">${item.id}</span>
-            <span class="tier-badge tier-${item.tier}">${item.isFlagship ? '★ ' : ''}${item.tier}</span>
+            <span class="tier-badge tier-${item.tier}">${item.isFlagship ? 'FLAGSHIP ' : ''}${item.tier}</span>
             ${type === 'skill' && item.hasPromptPack ? `<span class="prompt-pack-pill">+3 Prompts</span>` : ''}
           </div>
-          <button class="bookmark-btn ${isSaved ? 'saved' : ''}" data-action="save" data-id="${item.id}" title="Lưu">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2.2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <button class="bookmark-btn ${isSaved ? 'saved' : ''}" data-action="save" data-id="${item.id}" title="Lưu vào kho cá nhân">
+            ${iconSvg('bookmark', 'ui-icon')}
           </button>
         </div>
 
-        <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--gold); font-weight:700;">${escapeHtml(domLabel)}</div>
+        <div class="card-domain-row">
+          <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24">${dom.iconSvg}</svg>
+          <span>${escapeHtml(domLabel)}</span>
+        </div>
+
         <h3 class="card-title" data-action="open-page" data-type="${type}" data-id="${item.id}">${escapeHtml(item.title)}</h3>
         <p class="card-summary">${escapeHtml(item.summary)}</p>
 
@@ -4453,21 +4769,26 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
           </div>
         ` : ''}
 
-        <div class="card-meta-line">
-          <span>~${item.words.toLocaleString()} words • ${item.version}</span>
-          <span>★ ${item.rating} • ${formatCompact(item.installs)} uses</span>
+        <div class="card-spec-strip">
+          <span class="card-spec-item">${iconSvg('file', 'ui-icon ui-icon-sm')}<span>${item.words.toLocaleString()} từ • ${item.version}</span></span>
+          <span class="card-spec-item">${iconSvg('star', 'ui-icon ui-icon-sm')}<span>${item.rating} • ${formatCompact(item.installs)} lượt</span></span>
         </div>
 
         <div class="card-actions">
           <button class="btn-inspect" data-action="open-page" data-type="${type}" data-id="${item.id}">
-            <span>${type === 'skill' ? 'Mở Trang Full Skill →' : 'Mở Trang Prompt →'}</span>
+            <span>${type === 'skill' ? 'Xem Full Skill' : 'Mở Studio Prompt'}</span>
+            ${iconSvg('arrowRight', 'ui-icon ui-icon-sm')}
           </button>
           ${type === 'skill' ? `
-            <button class="btn-card-sub" data-action="auto-install" data-id="${item.id}" title="Tự Động Cài cho Antigravity / Gemini" style="color:var(--gold); border-color:var(--gold-border);">⚡ Cài AI</button>
-            <button class="btn-card-sub ${inStack ? 'in-stack' : ''}" data-action="stack" data-id="${item.id}" title="Thêm vào bộ cài">${inStack ? '✓' : '+'}</button>
+            <button class="btn-card-sub" data-action="open-install-tab" data-id="${item.id}" title="Mở trang Skill Full kèm hướng dẫn cài AI">
+              ${iconSvg('terminal', 'ui-icon ui-icon-sm')}
+              <span>Cài AI</span>
+            </button>
           ` : `
-            <button class="btn-card-sub" data-action="copy" data-type="prompt" data-id="${item.id}" title="Copy Prompt">Copy</button>
-            <button class="btn-card-sub" data-action="download" data-type="prompt" data-id="${item.id}" title="Tải .md">↓</button>
+            <button class="btn-card-sub" data-action="copy" data-type="prompt" data-id="${item.id}" title="Copy Studio Mega-Prompt">
+              ${iconSvg('copy', 'ui-icon ui-icon-sm')}
+              <span>Copy</span>
+            </button>
           `}
         </div>
       </article>
@@ -4495,10 +4816,10 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
         <p style="font-size:0.86rem; color:var(--text-secondary); line-height:1.55;">${escapeHtml(kit.desc)}</p>
         <div class="kit-cli-preview">$ ${escapeHtml(cliCmd)}</div>
         <div class="kit-actions">
-          <button class="btn-sm-gold" data-action="kit-auto" data-id="${kit.id}">⚡ Tự Động Cài AI</button>
-          <button class="btn-sm-outline" data-action="kit-ps1" data-id="${kit.id}">↓ Windows (.ps1)</button>
-          <button class="btn-sm-outline" data-action="kit-sh" data-id="${kit.id}">↓ Mac/Linux (.sh)</button>
-          <button class="btn-sm-outline" data-action="open-page" data-type="kit" data-id="${kit.id}">Mở Trang Bộ Cài →</button>
+          <button class="btn-sm-gold" data-action="kit-auto" data-id="${kit.id}">${iconSvg('bolt', 'ui-icon ui-icon-sm')}<span>Tự Động Cài AI</span></button>
+          <button class="btn-sm-outline" data-action="kit-ps1" data-id="${kit.id}">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Windows (.ps1)</span></button>
+          <button class="btn-sm-outline" data-action="kit-sh" data-id="${kit.id}">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Mac/Linux (.sh)</span></button>
+          <button class="btn-sm-outline" data-action="open-page" data-type="kit" data-id="${kit.id}"><span>Mở Trang Bộ Cài</span>${iconSvg('arrowRight', 'ui-icon ui-icon-sm')}</button>
         </div>
       </article>
     `;
@@ -4511,14 +4832,14 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
     const pages = new Set([1, totalPages, cur - 2, cur - 1, cur, cur + 1, cur + 2]);
     const valid = Array.from(pages).filter((p) => p >= 1 && p <= totalPages).sort((a, b) => a - b);
 
-    let html = `<button class="page-btn" data-page="${cur - 1}" ${cur === 1 ? 'disabled' : ''}>← Trước</button>`;
+    let html = `<button class="page-btn" data-page="${cur - 1}" ${cur === 1 ? 'disabled' : ''}>Trước</button>`;
     let prev = 0;
     valid.forEach((p) => {
-      if (prev && p - prev > 1) html += `<span style="color:var(--text-muted); padding:0 4px;">…</span>`;
+      if (prev && p - prev > 1) html += `<span style="color:var(--text-muted); padding:0 4px;">...</span>`;
       html += `<button class="page-btn ${p === cur ? 'active' : ''}" data-page="${p}">${p}</button>`;
       prev = p;
     });
-    html += `<button class="page-btn" data-page="${cur + 1}" ${cur === totalPages ? 'disabled' : ''}>Sau →</button>`;
+    html += `<button class="page-btn" data-page="${cur + 1}" ${cur === totalPages ? 'disabled' : ''}>Sau</button>`;
     bar.innerHTML = html;
   }
 
@@ -4531,6 +4852,7 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
       const sk = SKILL_MAP.get(id);
       if (!sk) return navigateToCatalog('skills');
       const dom = DOMAINS.find((d) => d.id === sk.domain) || DOMAINS[0];
+      const spec = getDomainSpec(sk.domain, dom);
       const fullMd = renderFullSkillMarkdown(sk);
       const cmds = sk.commands || dom.commands;
       const compPrompts = sk.hasPromptPack ? getCompanionPrompts(sk) : [];
@@ -4545,7 +4867,7 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
           <div class="rich-doc">
             <div class="rich-block">
               <h4>1. 4 Siêu Lệnh Thực Thi Trực Tiếp (Super-Commands)</h4>
-              <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:10px;">Sau khi cài skill này vào Antigravity / Gemini / Claude / Cursor, bạn chỉ cần gõ bất kỳ lệnh nào bên dưới để AI chạy trọn pipeline chuyên sâu:</p>
+              <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:10px;">Sau khi cài skill này vào Antigravity / Gemini / Claude / Cursor, bạn chỉ cần gọi bất kỳ siêu lệnh nào bên dưới để AI chạy trọn quy trình kỹ thuật:</p>
               <div class="super-cmd-grid">
                 ${cmds.map((c) => `
                   <div class="super-cmd-card">
@@ -4557,26 +4879,28 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
             </div>
 
             <div class="rich-block">
-              <h4>2. Hằng Số Kỹ Thuật Vàng — Bắt Buộc AI Tuân Thủ (${escapeHtml(dom.nameEn)})</h4>
+              <h4>2. Hợp Đồng Đầu Ra &amp; Tiêu Chuẩn Thẩm Mỹ Studio (${escapeHtml(dom.nameEn)})</h4>
+              <ul>
+                ${spec.deliverableContract.map((d) => `<li>${escapeHtml(d)}</li>`).join('')}
+                ${spec.visualMastery.map((v) => `<li>${escapeHtml(v)}</li>`).join('')}
+              </ul>
+            </div>
+
+            <div class="rich-block">
+              <h4>3. Hằng Số Kỹ Thuật Vàng — Khóa Cứng Chất Lượng</h4>
               <ul>${dom.constants.map((c) => `<li>${escapeHtml(c)}</li>`).join('')}</ul>
             </div>
 
             <div class="rich-block">
-              <h4>3. Mã Nguồn / Cấu Hình Thực Chiến Chạy Thật (${dom.codeLang.toUpperCase()}) <button class="mini-btn" id="copyCodeSnippetBtn">Copy Code</button></h4>
+              <h4>4. Mã Nguồn / Cấu Hình Thực Chiến Chạy Thật (${dom.codeLang.toUpperCase()}) <button class="mini-btn" id="copyCodeSnippetBtn">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Code</span></button></h4>
               <pre id="codeSnippetPre">${escapeHtml(snippetFn(sk))}</pre>
             </div>
 
             <div class="rich-block">
-              <h4>4. Hàng Rào Chống Lỗi &amp; Anti-Patterns (Cấm Vi Phạm)</h4>
-              <ul>${dom.antiPatterns.map((a) => `<li><strong>[CẤM]</strong> ${escapeHtml(a)}</li>`).join('')}</ul>
-            </div>
-
-            <div class="rich-block">
-              <h4>5. Checklist Kiểm Định Tự Động Trước Khi Bàn Giao</h4>
+              <h4>5. Hàng Rào Chặn Lỗi &amp; Anti-Patterns (Cấm Vi Phạm)</h4>
               <ul>
-                <li><strong>Zero-Placeholder:</strong> 100% logic, code, thông số chạy thật — không cắt bớt bằng <code>// TODO</code>.</li>
-                <li><strong>YAML Frontmatter chuẩn:</strong> Khai báo rõ <code>name</code>, <code>description</code>, <code>commands</code> để Antigravity &amp; Claude tự động nhận diện.</li>
-                <li><strong>Self-Verification:</strong> AI tự kiểm chứng cú pháp, hiển thị tiếng Việt và tỷ lệ khung hình trước khi kết thúc.</li>
+                ${spec.bugTraps.map((b) => `<li><strong>[CHẶN LỖI]</strong> ${escapeHtml(b)}</li>`).join('')}
+                ${dom.antiPatterns.map((a) => `<li><strong>[CẤM]</strong> ${escapeHtml(a)}</li>`).join('')}
               </ul>
             </div>
           </div>
@@ -4585,7 +4909,7 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
         mainTabHtml = `
           <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">
             <span style="font-family:var(--font-mono); font-size:0.78rem; color:var(--text-muted);">~/.gemini/config/skills/${escapeHtml(sk.slug)}/SKILL.md • ${fullMd.length.toLocaleString()} ký tự</span>
-            <button class="btn-sm-gold" id="copyRawMdBtn">Copy Toàn Bộ SKILL.md</button>
+            <button class="btn-sm-gold" id="copyRawMdBtn">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Toàn Bộ SKILL.md</span></button>
           </div>
           <pre class="spec-viewer">${escapeHtml(fullMd)}</pre>
         `;
@@ -4594,24 +4918,49 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
           <div class="rich-doc">
             ${compPrompts.map((p, idx) => `
               <div class="rich-block">
-                <h4><span>${escapeHtml(p.badge)} — ${escapeHtml(p.title)}</span> <button class="mini-btn" data-copy-comp="${idx}">Copy Prompt</button></h4>
+                <h4><span>${escapeHtml(p.badge)} — ${escapeHtml(p.title)}</span> <button class="mini-btn" data-copy-comp="${idx}">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Prompt</span></button></h4>
                 <pre>${escapeHtml(p.body)}</pre>
               </div>
             `).join('')}
           </div>
-        ` : `<p style="color:var(--text-secondary);">Skill cấp ${sk.tier} này tập trung thuần kỹ thuật SKILL.md. Bạn có thể xem thêm 2,010+ Siêu Prompts ở tab Siêu Prompts!</p>`;
+        ` : `<p style="color:var(--text-secondary);">Skill cấp ${sk.tier} này tập trung thuần kỹ thuật SKILL.md. Bạn có thể mở tab Siêu Prompts để dùng thêm 2,010 Studio Mega-Prompts!</p>`;
       } else {
-        const verifyPrompt = `Kiểm tra ngay xem bạn đã cài thành công skill "${sk.slug}" (${sk.id}) chưa:\n1. Liệt kê đúng 4 Siêu Lệnh (/command) trong skill này.\n2. Nêu 2 Hằng Số Kỹ Thuật Vàng và 2 Anti-Patterns bị cấm.\n3. Chạy thử siêu lệnh ${cmds[0].cmd} cho một ví dụ ngắn chạy thật 100%.`;
+        // Integrated Full AI Installation & Verification Guide right inside the Dedicated Skill Page!
+        const target = state.installPageTarget || 'antigravity';
+        const autoPayload = buildAutoInstallPrompt([sk], target);
+        const verifyPrompt = `Kiểm tra ngay xem bạn đã cài thành công skill "${sk.slug}" (${sk.id}) chưa:\n1. Liệt kê chính xác 4 Siêu Lệnh (${cmds.map((c) => c.cmd).join(', ')}) của skill.\n2. Trích dẫn 2 Hằng Số Kỹ Thuật Vàng và 2 lỗi bị cấm.\n3. Chạy thử siêu lệnh ${cmds[0].cmd} trên một ví dụ thật, xuất đầy đủ code chạy được 100% không placeholder.`;
+        const targetSteps = {
+          antigravity: `Đường dẫn cài tự động trên Antigravity: <code>C:\\Users\\&lt;Tên&gt;\\.gemini\\config\\skills\\${escapeHtml(sk.slug)}\\SKILL.md</code>. Copy lệnh bên dưới và dán thẳng vào khung chat Antigravity để AI tự tạo thư mục và ghi file, hoặc tải tệp <code>.ps1</code> chạy bằng PowerShell.`,
+          gemini: `Dùng cho <strong>Google Gemini / Gemini Gems</strong>: Bấm nút <strong>Copy &amp; Mở Google Gemini</strong> bên dưới rồi nhấn <code>Ctrl + V → Enter</code> để Gemini nạp ngay bộ kỹ năng vào phiên chat (hoặc dán vào mục <em>Instructions</em> khi tạo Gem mới để dùng vĩnh viễn).`,
+          claude: `Đường dẫn chuẩn cho <strong>Claude Code</strong>: <code>~/.claude/skills/${escapeHtml(sk.slug)}/SKILL.md</code>. Dán lệnh tự động bên dưới vào Claude Code hoặc tải tệp <code>.ps1</code> / <code>.sh</code> để cài 1-Click.`,
+          cursor: `Đường dẫn chuẩn cho <strong>Cursor IDE</strong>: <code>.cursor/rules/${escapeHtml(sk.slug)}.mdc</code> (hoặc <code>.cursor/skills/${escapeHtml(sk.slug)}/SKILL.md</code>). Dán lệnh bên dưới vào Cursor Agent để ghi tệp trực tiếp vào dự án.`
+        };
         mainTabHtml = `
           <div class="rich-doc">
             <div class="rich-block">
-              <h4>Prompt Test Kiểm Chứng AI Đã Học Skill Thật Chưa <button class="mini-btn" id="copyVerifyPromptBtn">Copy Test Prompt</button></h4>
-              <p style="font-size:0.85rem; color:var(--text-secondary); margin-bottom:8px;">Dán câu lệnh này sau khi cài vào Antigravity / Gemini / Claude — nếu AI trả lời khớp 100% 4 siêu lệnh và thông số vàng, nghĩa là skill đang chạy thật!</p>
-              <pre>${escapeHtml(verifyPrompt)}</pre>
+              <h4>1. Chọn Nền Tảng AI Để Tự Động Cài Skill Này</h4>
+              <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
+                ${['antigravity', 'gemini', 'claude', 'cursor'].map((t) => `
+                  <button class="detail-tab-btn ${target === t ? 'active' : ''}" data-inst-target="${t}">${t.toUpperCase()}</button>
+                `).join('')}
+              </div>
+              <p style="font-size:0.86rem; color:var(--text-secondary); margin-bottom:14px;">${targetSteps[target]}</p>
+              <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
+                ${target === 'gemini' ? `
+                  <button class="btn-sm-gold" id="inlineSendGeminiBtn">${iconSvg('external', 'ui-icon ui-icon-sm')}<span>Copy Lệnh Nạp &amp; Mở Google Gemini</span></button>
+                ` : `
+                  <button class="btn-sm-gold" id="inlineCopyAutoBtn">${iconSvg('bolt', 'ui-icon ui-icon-sm')}<span>Copy Lệnh Tự Động Cài (${target.toUpperCase()})</span></button>
+                `}
+                <button class="btn-sm-outline" id="inlineDlPs1Btn">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Tải Auto-Installer Windows (.ps1)</span></button>
+                <button class="btn-sm-outline" id="inlineDlShBtn">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Tải Mac/Linux (.sh)</span></button>
+              </div>
+              <pre style="max-height:300px;">${escapeHtml(autoPayload)}</pre>
             </div>
+
             <div class="rich-block">
-              <h4>Lệnh Cài Nhanh Windows PowerShell (.ps1)</h4>
-              <pre>${escapeHtml(buildInstallerScript([sk], state.stackPlatform, 'ps1'))}</pre>
+              <h4>2. Prompt Test Kiểm Chứng AI Đã Học Skill Thật Chưa <button class="mini-btn" id="copyVerifyPromptBtn">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Test Prompt</span></button></h4>
+              <p style="font-size:0.85rem; color:var(--text-secondary); margin-bottom:8px;">Sau khi cài xong, dán câu lệnh dưới đây vào AI — nếu AI trả đúng 4 siêu lệnh và xuất code thực thi hoàn chỉnh thì skill đã hoạt động 100%:</p>
+              <pre id="verifyPromptPre">${escapeHtml(verifyPrompt)}</pre>
             </div>
           </div>
         `;
@@ -4621,29 +4970,29 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
         <div class="container page-enter">
           <div class="breadcrumb-bar">
             <div class="breadcrumb-trail">
-              <span class="breadcrumb-link" id="backToCatalogLink">← Quay lại Thư Viện (${ALL_SKILLS.length.toLocaleString()} Skills)</span>
+              <span class="breadcrumb-link" id="backToCatalogLink" style="display:inline-flex; align-items:center; gap:6px;">${iconSvg('arrowLeft', 'ui-icon ui-icon-sm')}<span>Thư Viện (${ALL_SKILLS.length.toLocaleString()} Skills)</span></span>
               <span>/</span>
               <span class="breadcrumb-link" data-jump-domain="${dom.id}">${escapeHtml(dom.nameVi)}</span>
               <span>/</span>
               <span style="color:var(--gold); font-weight:700;">${sk.id}</span>
             </div>
-            <button class="mini-btn" id="backBtnTop">← Trở Về Danh Sách</button>
+            <button class="mini-btn" id="backBtnTop">${iconSvg('arrowLeft', 'ui-icon ui-icon-sm')}<span>Trở Về Danh Sách</span></button>
           </div>
 
           <div class="detail-hero-card">
             <div class="card-badges">
               <span class="id-badge">${sk.id}</span>
-              <span class="tier-badge tier-${sk.tier}">${sk.isFlagship ? '★ FLAGSHIP ' : ''}${sk.tier}</span>
+              <span class="tier-badge tier-${sk.tier}">${sk.isFlagship ? 'FLAGSHIP ' : ''}${sk.tier}</span>
               <span class="id-badge" style="color:var(--gold);">${escapeHtml(dom.nameVi)}</span>
               ${sk.hasPromptPack ? `<span class="prompt-pack-pill">Kèm Bộ 3 Siêu Prompt</span>` : ''}
-              <span class="id-badge">${sk.version} • ~${sk.words.toLocaleString()} từ</span>
+              <span class="id-badge">${sk.version} • ${sk.words.toLocaleString()} từ</span>
             </div>
             <h1 class="detail-title">${escapeHtml(sk.title)}</h1>
             <p class="detail-summary">${escapeHtml(sk.summary)}</p>
             <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
               <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--text-muted);">TOOLCHAIN:</span>
               <span class="compat-pill">${escapeHtml(sk.toolchain)}</span>
-              <span class="compat-pill">★ ${sk.rating} (${formatCompact(sk.installs)} lượt cài)</span>
+              <span class="compat-pill" style="display:inline-flex; align-items:center; gap:5px;">${iconSvg('star', 'ui-icon ui-icon-sm')}<span>${sk.rating} (${formatCompact(sk.installs)} lượt cài)</span></span>
             </div>
           </div>
 
@@ -4651,41 +5000,41 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
             <div class="detail-main-card">
               <div class="detail-tabs-bar">
                 <button class="detail-tab-btn ${tab === 'formatted' ? 'active' : ''}" data-dtab="formatted">Bản Kỹ Thuật &amp; Siêu Lệnh</button>
+                <button class="detail-tab-btn ${tab === 'install' ? 'active' : ''}" data-dtab="install">Cài Đặt AI &amp; Hướng Dẫn</button>
                 <button class="detail-tab-btn ${tab === 'raw' ? 'active' : ''}" data-dtab="raw">Full SKILL.md (Raw)</button>
                 ${sk.hasPromptPack ? `<button class="detail-tab-btn ${tab === 'prompts' ? 'active' : ''}" data-dtab="prompts">Bộ 3 Prompt Đi Kèm</button>` : ''}
-                <button class="detail-tab-btn ${tab === 'install' ? 'active' : ''}" data-dtab="install">Cài Đặt &amp; Prompt Test AI</button>
               </div>
               <div class="detail-content-pad">${mainTabHtml}</div>
             </div>
 
             <aside class="detail-sidebar">
               <div class="sidebar-panel gold-outline">
-                <h4>⚡ Tự Động Cài Cho AI</h4>
-                <p style="font-size:0.81rem; color:var(--text-secondary);">Gửi trọn bộ <code>SKILL.md</code> kèm lệnh tự ghi tệp trực tiếp cho <strong>Antigravity</strong> hoặc kích hoạt ngay trên <strong>Google Gemini</strong>.</p>
-                <button class="btn-primary btn-full" id="sideAutoInstallBtn" style="height:44px; font-size:0.84rem;">⚡ Tự Động Cài Antigravity / Gemini</button>
-                <button class="btn-contrast btn-full" id="sideCopyMdBtn" style="height:42px; font-size:0.83rem;">Copy Full SKILL.md</button>
+                <h4>${iconSvg('bolt', 'ui-icon')}<span>Tự Động Cài Cho AI</span></h4>
+                <p style="font-size:0.81rem; color:var(--text-secondary);">Mở hướng dẫn cài nhanh hoặc xuất lệnh tự động ghi <code>SKILL.md</code> cho <strong>Antigravity, Gemini, Claude &amp; Cursor</strong>.</p>
+                <button class="btn-primary btn-full" id="sideAutoInstallBtn" style="height:44px; font-size:0.84rem;">${iconSvg('terminal', 'ui-icon ui-icon-sm')}<span>Tự Động Cài Antigravity / Gemini</span></button>
+                <button class="btn-contrast btn-full" id="sideCopyMdBtn" style="height:42px; font-size:0.83rem;">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Full SKILL.md</span></button>
               </div>
 
               <div class="sidebar-panel">
-                <h4>↓ Tải Bộ Cài Đặt Tệp</h4>
-                <button class="btn-sm-gold btn-full" id="sideDlMd">↓ Tải File SKILL.md</button>
-                <button class="btn-sm-outline btn-full" id="sideDlPs1">↓ Tải Installer Windows (.ps1)</button>
-                <button class="btn-sm-outline btn-full" id="sideDlSh">↓ Tải Installer Mac/Linux (.sh)</button>
+                <h4>${iconSvg('download', 'ui-icon')}<span>Tải Tệp Trực Tiếp</span></h4>
+                <button class="btn-sm-gold btn-full" id="sideDlMd">${iconSvg('file', 'ui-icon ui-icon-sm')}<span>Tải File SKILL.md</span></button>
+                <button class="btn-sm-outline btn-full" id="sideDlPs1">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Installer Windows (.ps1)</span></button>
+                <button class="btn-sm-outline btn-full" id="sideDlSh">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Installer Mac/Linux (.sh)</span></button>
                 <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:4px;">
-                  <button class="btn-sm-outline" id="sideStackBtn" style="justify-content:center;">${inStack ? '✓ Đã Vào Bộ Cài' : '+ Bộ Cài'}</button>
-                  <button class="btn-sm-outline" id="sideSaveBtn" style="justify-content:center;">${isSaved ? '★ Đã Lưu' : '☆ Lưu Lại'}</button>
+                  <button class="btn-sm-outline" id="sideStackBtn" style="justify-content:center;">${iconSvg(inStack ? 'check' : 'plus', 'ui-icon ui-icon-sm')}<span>${inStack ? 'Trong Stack' : 'Gom Stack'}</span></button>
+                  <button class="btn-sm-outline" id="sideSaveBtn" style="justify-content:center;">${iconSvg('bookmark', 'ui-icon ui-icon-sm')}<span>${isSaved ? 'Đã Lưu' : 'Lưu Lại'}</span></button>
                 </div>
               </div>
 
               <div class="sidebar-panel">
-                <h4>Chưa Biết Cách Cài?</h4>
-                <p style="font-size:0.8rem; color:var(--text-muted);">Xem hướng dẫn từng bước và mẫu prompt ra lệnh cho Antigravity, Gemini, Claude, Cursor tự cài đặt.</p>
-                <button class="mini-btn btn-full" id="sideOpenGuideBtn" style="justify-content:center; padding:10px;">Mở Trang Hướng Dẫn Cài →</button>
+                <h4>${iconSvg('book', 'ui-icon')}<span>Cẩm Nang Cài Đặt Toàn Diện</span></h4>
+                <p style="font-size:0.8rem; color:var(--text-muted);">Xem hướng dẫn chi tiết cho từng nền tảng AI và mẫu Prompt Test chứng minh skill chạy thật.</p>
+                <button class="mini-btn btn-full" id="sideOpenGuideBtn" style="justify-content:center; padding:10px;"><span>Mở Trang Hướng Dẫn Cài</span>${iconSvg('arrowRight', 'ui-icon ui-icon-sm')}</button>
               </div>
             </aside>
           </div>
 
-          <div style="margin-top:40px;">
+          <div style="margin-top:42px;">
             <div class="section-kicker">RELATED SKILLS IN ${escapeHtml(dom.nameEn.toUpperCase())}</div>
             <h3 class="section-title" style="margin-bottom:16px;">Các Skill Chuyên Sâu Liên Quan</h3>
             <div class="cards-grid">${related.map((r) => renderItemCard({ type: 'skill', item: r })).join('')}</div>
@@ -4693,7 +5042,6 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
         </div>
       `;
 
-      // Bind skill detail events
       $('backToCatalogLink').onclick = () => navigateToCatalog('skills');
       $('backBtnTop').onclick = () => navigateToCatalog('skills');
       shell.querySelector('[data-jump-domain]').onclick = () => {
@@ -4703,6 +5051,10 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
       shell.querySelectorAll('[data-dtab]').forEach((b) => {
         b.onclick = () => { state.route.tab = b.dataset.dtab; renderDedicatedPage(); };
       });
+      shell.querySelectorAll('[data-inst-target]').forEach((b) => {
+        b.onclick = () => { state.installPageTarget = b.dataset.instTarget; renderDedicatedPage(); };
+      });
+
       $('sideAutoInstallBtn').onclick = () => openAutoInstallModal([sk]);
       $('sideCopyMdBtn').onclick = () => copyText(fullMd, `Đã copy full SKILL.md (${sk.id})`, `Đường dẫn cài: ~/.gemini/config/skills/${sk.slug}/SKILL.md`);
       $('sideDlMd').onclick = () => downloadFile(`${sk.slug}-SKILL.md`, fullMd, 'text/markdown;charset=utf-8', `Lưu vào ~/.gemini/config/skills/${sk.slug}/SKILL.md`);
@@ -4712,14 +5064,26 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
       $('sideSaveBtn').onclick = () => { toggleSave(sk.id); renderDedicatedPage(); };
       $('sideOpenGuideBtn').onclick = navigateToGuide;
 
+      const inlineCopyAuto = $('inlineCopyAutoBtn');
+      if (inlineCopyAuto) inlineCopyAuto.onclick = () => copyText(buildAutoInstallPrompt([sk], state.installPageTarget), `Đã copy Lệnh Tự Động Cài (${state.installPageTarget.toUpperCase()})`);
+      const inlineSendGem = $('inlineSendGeminiBtn');
+      if (inlineSendGem) inlineSendGem.onclick = async () => {
+        await copyText(buildAutoInstallPrompt([sk], 'gemini'), 'Đã copy lệnh nạp Skill & mở Google Gemini!', 'Nhấn Ctrl + V → Enter trong cửa sổ Gemini');
+        window.open('https://gemini.google.com/app', '_blank', 'noopener');
+      };
+      const inlinePs1 = $('inlineDlPs1Btn');
+      if (inlinePs1) inlinePs1.onclick = () => downloadFile(`install-${sk.slug}.ps1`, buildInstallerScript([sk], state.installPageTarget === 'gemini' ? 'antigravity' : state.installPageTarget, 'ps1'));
+      const inlineSh = $('inlineDlShBtn');
+      if (inlineSh) inlineSh.onclick = () => downloadFile(`install-${sk.slug}.sh`, buildInstallerScript([sk], state.installPageTarget === 'gemini' ? 'antigravity' : state.installPageTarget, 'sh'));
+
       const copyCodeBtn = $('copyCodeSnippetBtn');
-      if (copyCodeBtn) copyCodeBtn.onclick = () => copyText($('codeSnippetPre').textContent, 'Đã copy đoạn mã tham chiếu!');
+      if (copyCodeBtn) copyCodeBtn.onclick = () => copyText($('codeSnippetPre').textContent, 'Đã copy đoạn mã thực chiến!');
       const copyRawBtn = $('copyRawMdBtn');
       if (copyRawBtn) copyRawBtn.onclick = () => copyText(fullMd, `Đã copy full SKILL.md (${sk.id})`);
       const copyVerifyBtn = $('copyVerifyPromptBtn');
-      if (copyVerifyBtn) copyVerifyBtn.onclick = () => copyText(shell.querySelector('.rich-block pre').textContent, 'Đã copy Prompt Test Kiểm Chứng AI!');
+      if (copyVerifyBtn) copyVerifyBtn.onclick = () => copyText($('verifyPromptPre').textContent, 'Đã copy Prompt Test Kiểm Chứng AI!');
       shell.querySelectorAll('[data-copy-comp]').forEach((b) => {
-        b.onclick = () => copyText(compPrompts[Number(b.dataset.copyComp)].body, 'Đã copy Prompt đi kèm!');
+        b.onclick = () => copyText(compPrompts[Number(b.dataset.copyComp)].body, 'Đã copy Studio Prompt đi kèm!');
       });
       observeScrollReveals();
       return;
@@ -4735,19 +5099,20 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
         <div class="container page-enter">
           <div class="breadcrumb-bar">
             <div class="breadcrumb-trail">
-              <span class="breadcrumb-link" id="backPromptLink">← Quay lại ${ALL_PROMPTS.length.toLocaleString()} Siêu Prompts</span>
+              <span class="breadcrumb-link" id="backPromptLink" style="display:inline-flex; align-items:center; gap:6px;">${iconSvg('arrowLeft', 'ui-icon ui-icon-sm')}<span>${ALL_PROMPTS.length.toLocaleString()} Siêu Prompts</span></span>
               <span>/</span>
               <span style="color:var(--gold); font-weight:700;">${pr.id}</span>
             </div>
-            <button class="mini-btn" id="backPromptBtn">← Trở Về Danh Sách</button>
+            <button class="mini-btn" id="backPromptBtn">${iconSvg('arrowLeft', 'ui-icon ui-icon-sm')}<span>Trở Về Danh Sách</span></button>
           </div>
 
           <div class="detail-hero-card">
             <div class="card-badges">
               <span class="id-badge">${pr.id}</span>
-              <span class="tier-badge tier-${pr.tier}">${pr.tier} MEGA-PROMPT</span>
+              <span class="tier-badge tier-${pr.tier}">${pr.tier} STUDIO PROMPT</span>
               <span class="id-badge" style="color:var(--gold);">${escapeHtml(pr.domainNameVi)}</span>
               <span class="id-badge">Mode: ${escapeHtml(pr.mode)}</span>
+              <span class="id-badge">Zero-Error Spec</span>
             </div>
             <h1 class="detail-title">${escapeHtml(pr.title)}</h1>
             <p class="detail-summary">${escapeHtml(pr.summary)}</p>
@@ -4757,7 +5122,7 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
             <div class="detail-main-card">
               <div class="detail-content-pad">
                 <div class="var-box">
-                  <div class="var-box-title">⚡ Tùy Biến Tham Số Trực Tiếp (Live Variable Injector)</div>
+                  <div class="var-box-title" style="display:flex; align-items:center; gap:7px;">${iconSvg('sliders', 'ui-icon ui-icon-sm')}<span>Tùy Biến Tham Số Trực Tiếp (Live Variable Injector)</span></div>
                   <div class="var-grid">
                     ${pr.variables.map((v) => `
                       <div class="var-field">
@@ -4773,16 +5138,17 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
 
             <aside class="detail-sidebar">
               <div class="sidebar-panel gold-outline">
-                <h4>⚡ Gửi Nhanh Sang AI</h4>
-                <button class="btn-primary btn-full" id="prCopyBtn" style="height:44px;">Copy Mega-Prompt Đã Tùy Biến</button>
-                <button class="btn-contrast btn-full" id="prSendGeminiBtn" style="height:42px;">⚡ Copy &amp; Mở Google Gemini</button>
-                <button class="btn-sm-outline btn-full" id="prDownloadBtn">↓ Tải Prompt (.md)</button>
+                <h4>${iconSvg('bolt', 'ui-icon')}<span>Dùng Ngay Trên AI</span></h4>
+                <p style="font-size:0.8rem; color:var(--text-secondary);">Prompt đã tích hợp sẵn Hợp đồng đầu ra, tiêu chuẩn thẩm mỹ, mã tham chiếu và cổng chặn lỗi 5 điểm.</p>
+                <button class="btn-primary btn-full" id="prCopyBtn" style="height:44px;">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Studio Mega-Prompt</span></button>
+                <button class="btn-contrast btn-full" id="prSendGeminiBtn" style="height:42px;">${iconSvg('external', 'ui-icon ui-icon-sm')}<span>Copy &amp; Mở Google Gemini</span></button>
+                <button class="btn-sm-outline btn-full" id="prDownloadBtn">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Tải File Prompt (.md)</span></button>
               </div>
             </aside>
           </div>
 
-          <div style="margin-top:40px;">
-            <h3 class="section-title" style="margin-bottom:16px;">Siêu Prompts Liên Quan</h3>
+          <div style="margin-top:42px;">
+            <h3 class="section-title" style="margin-bottom:16px;">Studio Prompts Liên Quan</h3>
             <div class="cards-grid">${related.map((r) => renderItemCard({ type: 'prompt', item: r })).join('')}</div>
           </div>
         </div>
@@ -4796,9 +5162,9 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
           $('livePromptViewer').textContent = renderFullPrompt(pr, state.promptVars);
         });
       });
-      $('prCopyBtn').onclick = () => copyText(renderFullPrompt(pr, state.promptVars), `Đã copy Mega-Prompt ${pr.id}!`);
+      $('prCopyBtn').onclick = () => copyText(renderFullPrompt(pr, state.promptVars), `Đã copy Studio Mega-Prompt ${pr.id}!`);
       $('prSendGeminiBtn').onclick = async () => {
-        await copyText(renderFullPrompt(pr, state.promptVars), `Đã copy ${pr.id} & mở Google Gemini!`, 'Dán (Ctrl+V) và nhấn Enter trong cửa sổ Gemini');
+        await copyText(renderFullPrompt(pr, state.promptVars), `Đã copy ${pr.id} & mở Google Gemini!`, 'Dán (Ctrl + V) và nhấn Enter trong cửa sổ Gemini');
         window.open('https://gemini.google.com/app', '_blank', 'noopener');
       };
       $('prDownloadBtn').onclick = () => downloadFile(`${pr.slug}.md`, renderFullPrompt(pr, state.promptVars), 'text/markdown;charset=utf-8');
@@ -4815,11 +5181,11 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
         <div class="container page-enter">
           <div class="breadcrumb-bar">
             <div class="breadcrumb-trail">
-              <span class="breadcrumb-link" id="backKitLink">← Quay lại ${INSTALLER_KITS.length} Bộ Cài Skill</span>
+              <span class="breadcrumb-link" id="backKitLink" style="display:inline-flex; align-items:center; gap:6px;">${iconSvg('arrowLeft', 'ui-icon ui-icon-sm')}<span>${INSTALLER_KITS.length} Bộ Cài Skill</span></span>
               <span>/</span>
               <span style="color:var(--gold); font-weight:700;">${kit.id}</span>
             </div>
-            <button class="mini-btn" id="backKitBtn">← Trở Về</button>
+            <button class="mini-btn" id="backKitBtn">${iconSvg('arrowLeft', 'ui-icon ui-icon-sm')}<span>Trở Về</span></button>
           </div>
           <div class="detail-hero-card">
             <div class="card-badges">
@@ -4830,10 +5196,10 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
             <h1 class="detail-title">${escapeHtml(kit.title)}</h1>
             <p class="detail-summary">${escapeHtml(kit.desc)}</p>
             <div style="display:flex; flex-wrap:wrap; gap:10px;">
-              <button class="btn-primary" id="kitPageAutoBtn">⚡ Tự Động Cài Cho Antigravity / Gemini</button>
-              <button class="btn-contrast" id="kitPagePs1Btn">↓ Tải Bộ Cài Windows (.ps1)</button>
-              <button class="btn-outline" id="kitPageShBtn">↓ Tải Mac/Linux (.sh)</button>
-              <button class="btn-outline" id="kitPageMdBtn">↓ Xuất Gộp .md</button>
+              <button class="btn-primary" id="kitPageAutoBtn">${iconSvg('bolt', 'ui-icon ui-icon-sm')}<span>Tự Động Cài Cho Antigravity / Gemini</span></button>
+              <button class="btn-contrast" id="kitPagePs1Btn">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Tải Bộ Cài Windows (.ps1)</span></button>
+              <button class="btn-outline" id="kitPageShBtn">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Tải Mac/Linux (.sh)</span></button>
+              <button class="btn-outline" id="kitPageMdBtn">${iconSvg('file', 'ui-icon ui-icon-sm')}<span>Xuất Gộp .md</span></button>
             </div>
           </div>
           <h3 class="section-title" style="margin-bottom:16px;">Toàn Bộ ${skills.length} Skills Trong Gói Này</h3>
@@ -4858,8 +5224,8 @@ function buildInstallerScript(skillsList, platform = 'antigravity', os = 'ps1') 
 
 [DÁN NỘI DUNG SKILL.MD TỪ APEXFORGE VÀO ĐÂY]`;
 
-      const geminiGemPrompt = `Bạn là trợ lý chuyên gia được trang bị bộ kỹ năng chuẩn APEXFORGE.
-Mỗi khi tôi gõ các Siêu Lệnh (/command) hoặc yêu cầu đúng chủ đề trong SKILL.md dưới đây, bạn BẮT BUỘC tuân theo đúng Quy Trình 6 Pha, Hằng Số Kỹ Thuật Vàng và KHÔNG ĐƯỢC vi phạm bất kỳ Anti-Pattern nào.
+      const geminiGemPrompt = `Bạn là trợ lý chuyên gia được trang bị bộ kỹ năng chuẩn APEXFORGE V6.
+Mỗi khi tôi gõ các Siêu Lệnh (/command) hoặc yêu cầu đúng chủ đề trong SKILL.md dưới đây, bạn BẮT BUỘC tuân theo đúng Hợp Đồng Đầu Ra, Tiêu Chuẩn Thẩm Mỹ Studio, Hằng Số Kỹ Thuật Vàng và KHÔNG ĐƯỢC vi phạm bất kỳ Anti-Pattern nào.
 Xác nhận đã nạp skill bằng cách liệt kê các Siêu Lệnh bạn vừa học được:
 
 [DÁN NỘI DUNG SKILL.MD TỪ APEXFORGE VÀO ĐÂY]`;
@@ -4871,8 +5237,8 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
 
 [DÁN NỘI DUNG SKILL.MD TỪ APEXFORGE VÀO ĐÂY]`;
 
-      const proofPrompt = `TEST KIỂM CHỨNG SKILL ĐANG CHẠY THẬT (CHỐNG BA LOA):
-1. Hãy đọc lại đúng tệp SKILL.md của skill tôi vừa cài và báo tên chính xác (name + version).
+      const proofPrompt = `TEST KIỂM CHỨNG SKILL ĐANG CHẠY THẬT:
+1. Đọc lại đúng tệp SKILL.md của skill tôi vừa cài và báo tên chính xác (name + version).
 2. Trích dẫn nguyên văn 4 Siêu Lệnh (/command) và 3 Hằng Số Kỹ Thuật Vàng từ tệp đó.
 3. Thực thi ngay siêu lệnh đầu tiên trên một bài toán thật, xuất code/sản phẩm hoàn chỉnh 100% không placeholder để tôi kiểm chứng.`;
 
@@ -4880,11 +5246,11 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
         <div class="container page-enter">
           <div class="breadcrumb-bar">
             <div class="breadcrumb-trail">
-              <span class="breadcrumb-link" id="guideBackLink">← Quay lại Trang Chủ APEXFORGE</span>
+              <span class="breadcrumb-link" id="guideBackLink" style="display:inline-flex; align-items:center; gap:6px;">${iconSvg('arrowLeft', 'ui-icon ui-icon-sm')}<span>Trang Chủ APEXFORGE</span></span>
               <span>/</span>
               <span style="color:var(--gold); font-weight:700;">HƯỚNG DẪN CÀI ĐẶT &amp; KIỂM CHỨNG AI</span>
             </div>
-            <button class="mini-btn" id="guideBackBtn">← Quay Lại Thư Viện</button>
+            <button class="mini-btn" id="guideBackBtn">${iconSvg('arrowLeft', 'ui-icon ui-icon-sm')}<span>Quay Lại Thư Viện</span></button>
           </div>
 
           <div class="detail-hero-card">
@@ -4893,7 +5259,7 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
               <span class="id-badge" style="color:var(--gold);">Antigravity • Gemini • Claude • Cursor • ChatGPT</span>
             </div>
             <h1 class="detail-title">Hướng Dẫn Cài Skill Tự Động &amp; Viết Prompt Cho Từng AI</h1>
-            <p class="detail-summary">Không cần lo lắng skill có dùng được thật hay không — làm đúng 3 bước dưới đây, AI sẽ nạp vĩnh viễn tệp <code>SKILL.md</code> vào hệ thống, tự kích hoạt khi bạn ra lệnh và bạn có thể chạy ngay <strong>Prompt Test Kiểm Chứng</strong> để xác thực 100%.</p>
+            <p class="detail-summary">Làm đúng hướng dẫn dưới đây để AI nạp vĩnh viễn tệp <code>SKILL.md</code> vào hệ thống, tự kích hoạt khi bạn ra lệnh và kiểm chứng 100% chất lượng thực thi bằng <strong>Prompt Test</strong>.</p>
           </div>
 
           <div class="guide-grid">
@@ -4902,13 +5268,13 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
                 <span class="step-num-badge">01</span>
                 <span class="tier-badge tier-APEX">ANTIGRAVITY (KHUYÊN DÙNG)</span>
               </div>
-              <h3 style="font-family:var(--font-display); font-size:1.22rem;">Cài Tự Động Vào Antigravity (2 Cách Siêu Nhanh)</h3>
-              <p style="font-size:0.86rem; color:var(--text-secondary);"><strong>Cách A — Nút "⚡ Tự Động Cài AI":</strong> Bấm nút vàng <strong>⚡ Tự Động Cài</strong> trên bất kỳ Skill nào → Copy lệnh tự động → Dán vào khung chat Antigravity. Antigravity sẽ tự tạo thư mục <code>C:\\Users\\&lt;Tên&gt;\\.gemini\\config\\skills\\&lt;slug&gt;\\SKILL.md</code> cho bạn!</p>
-              <p style="font-size:0.86rem; color:var(--text-secondary);"><strong>Cách B — Chạy file <code>.ps1</code> 1-Click trên Windows:</strong> Tải file <code>.ps1</code> về rồi mở PowerShell chạy đúng 1 dòng:</p>
+              <h3 style="font-family:var(--font-display); font-size:1.22rem;">Cài Tự Động Vào Antigravity</h3>
+              <p style="font-size:0.86rem; color:var(--text-secondary);"><strong>Cách A — Ngay trong trang Skill:</strong> Bấm nút <strong>Cài AI</strong> trên thẻ Skill → chuyển thẳng tới tab <em>Cài Đặt AI &amp; Hướng Dẫn</em> → Copy lệnh tự động → Dán vào Antigravity để AI tự ghi <code>C:\\Users\\&lt;Tên&gt;\\.gemini\\config\\skills\\&lt;slug&gt;\\SKILL.md</code>.</p>
+              <p style="font-size:0.86rem; color:var(--text-secondary);"><strong>Cách B — Chạy <code>.ps1</code> 1-Click trên Windows:</strong></p>
               <pre class="spec-viewer" style="padding:12px 14px;">powershell -ExecutionPolicy Bypass -File .\\install-skill.ps1</pre>
               <div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">
                 <strong style="font-size:0.82rem; color:var(--gold);">Prompt mẫu ra lệnh cho Antigravity tự cài:</strong>
-                <button class="mini-btn" id="copyGuideAgy">Copy Prompt</button>
+                <button class="mini-btn" id="copyGuideAgy">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Prompt</span></button>
               </div>
               <pre class="spec-viewer" style="padding:12px 14px; font-size:0.76rem;">${escapeHtml(antigravityCmdPrompt)}</pre>
             </div>
@@ -4918,12 +5284,12 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
                 <span class="step-num-badge">02</span>
                 <span class="tier-badge tier-MASTER">GOOGLE GEMINI / GEMS</span>
               </div>
-              <h3 style="font-family:var(--font-display); font-size:1.22rem;">Cài Vào Google Gemini (Web App &amp; Gemini Gems)</h3>
-              <p style="font-size:0.86rem; color:var(--text-secondary);"><strong>Cách chuẩn nhất (Dùng vĩnh viễn):</strong> Mở <a href="https://gemini.google.com/gems/create" target="_blank" rel="noopener" style="color:var(--gold); text-decoration:underline;">Gemini Gem Manager</a> → Tạo Gem mới → Dán toàn bộ nội dung <code>SKILL.md</code> vào ô <strong>Instructions (Hướng dẫn)</strong> → Lưu lại. Từ đó mọi cuộc chat trong Gem đó đều có sẵn skill!</p>
-              <p style="font-size:0.86rem; color:var(--text-secondary);"><strong>Cách nhanh 1 giây:</strong> Bấm nút <strong>⚡ Tự Động Cài → Tab Google Gemini</strong>, web sẽ tự copy sẵn lệnh kích hoạt và mở Gemini để bạn chỉ cần nhấn <code>Ctrl+V → Enter</code>.</p>
+              <h3 style="font-family:var(--font-display); font-size:1.22rem;">Cài Vào Google Gemini (Web &amp; Gems)</h3>
+              <p style="font-size:0.86rem; color:var(--text-secondary);"><strong>Dùng vĩnh viễn:</strong> Mở <a href="https://gemini.google.com/gems/create" target="_blank" rel="noopener" style="color:var(--gold); text-decoration:underline;">Gemini Gem Manager</a> → Tạo Gem mới → Dán toàn bộ nội dung <code>SKILL.md</code> vào ô <strong>Instructions</strong> → Lưu lại.</p>
+              <p style="font-size:0.86rem; color:var(--text-secondary);"><strong>Nạp tức thì 1 giây:</strong> Chọn tab <em>GEMINI</em> trong trang Skill → bấm <strong>Copy Lệnh Nạp &amp; Mở Google Gemini</strong> rồi nhấn <code>Ctrl + V → Enter</code>.</p>
               <div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">
                 <strong style="font-size:0.82rem; color:var(--gold);">Prompt mẫu nạp Skill vào Gemini:</strong>
-                <button class="mini-btn" id="copyGuideGemini">Copy Prompt</button>
+                <button class="mini-btn" id="copyGuideGemini">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Prompt</span></button>
               </div>
               <pre class="spec-viewer" style="padding:12px 14px; font-size:0.76rem;">${escapeHtml(geminiGemPrompt)}</pre>
             </div>
@@ -4935,13 +5301,13 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
               </div>
               <h3 style="font-family:var(--font-display); font-size:1.18rem;">Cài Cho Claude Code, Cursor IDE &amp; ChatGPT</h3>
               <ul style="padding-left:18px; font-size:0.86rem; color:var(--text-secondary); display:flex; flex-direction:column; gap:6px;">
-                <li><strong>Claude Code:</strong> Đặt vào <code>~/.claude/skills/&lt;slug&gt;/SKILL.md</code> (hoặc chọn target <em>Claude Code</em> trong Bộ Cài Của Tôi để xuất <code>.ps1</code> / <code>.sh</code> đúng đường dẫn).</li>
+                <li><strong>Claude Code:</strong> Đặt vào <code>~/.claude/skills/&lt;slug&gt;/SKILL.md</code> (hoặc chọn target <em>Claude Code</em> để xuất <code>.ps1</code> / <code>.sh</code> đúng đường dẫn).</li>
                 <li><strong>Cursor IDE:</strong> Đặt vào <code>.cursor/rules/&lt;slug&gt;.mdc</code> trong thư mục dự án của bạn.</li>
-                <li><strong>ChatGPT (Projects / Custom GPT):</strong> Tải file <code>SKILL.md</code> rồi upload vào mục <em>Project Files / Knowledge</em> và dán Prompt kích hoạt vào <em>Custom Instructions</em>.</li>
+                <li><strong>ChatGPT (Projects / Custom GPT):</strong> Tải file <code>SKILL.md</code> rồi upload vào <em>Project Files / Knowledge</em>.</li>
               </ul>
               <div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">
                 <strong style="font-size:0.82rem; color:var(--gold);">Prompt ra lệnh Claude / Cursor tự ghi file:</strong>
-                <button class="mini-btn" id="copyGuideClaude">Copy Prompt</button>
+                <button class="mini-btn" id="copyGuideClaude">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Prompt</span></button>
               </div>
               <pre class="spec-viewer" style="padding:12px 14px; font-size:0.76rem;">${escapeHtml(claudeCursorPrompt)}</pre>
             </div>
@@ -4952,10 +5318,10 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
                 <span class="tier-badge tier-APEX">XÁC THỰC 100% CHẠY THẬT</span>
               </div>
               <h3 style="font-family:var(--font-display); font-size:1.18rem;">Cách Test Chứng Minh AI Đã Học Skill Thật</h3>
-              <p style="font-size:0.86rem; color:var(--text-secondary);">Sau khi cài xong, đừng chỉ hỏi "bạn biết skill chưa?". Hãy dán chính xác <strong>Prompt Kiểm Chứng</strong> bên dưới — AI phải trích đúng tên, phiên bản, 4 Siêu Lệnh và chạy ra code thật thì mới đạt chuẩn:</p>
+              <p style="font-size:0.86rem; color:var(--text-secondary);">Sau khi cài xong, dán chính xác <strong>Prompt Kiểm Chứng</strong> bên dưới — AI phải trích đúng tên, phiên bản, 4 Siêu Lệnh và chạy ra code thật không placeholder:</p>
               <div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">
                 <strong style="font-size:0.82rem; color:var(--gold);">Prompt Kiểm Chứng Skill (Verification Test):</strong>
-                <button class="mini-btn" id="copyGuideProof">Copy Test Prompt</button>
+                <button class="mini-btn" id="copyGuideProof">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Test Prompt</span></button>
               </div>
               <pre class="spec-viewer" style="padding:12px 14px; font-size:0.76rem;">${escapeHtml(proofPrompt)}</pre>
             </div>
@@ -4993,8 +5359,8 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
     const count = autoInstallSkills.length;
     const single = count === 1 ? autoInstallSkills[0] : null;
     $('autoInstallTitle').textContent = single
-      ? `⚡ Tự Động Cài: ${single.title}`
-      : `⚡ Tự Động Cài Gói ${count} Skills Cho AI`;
+      ? `Tự Động Cài: ${single.title}`
+      : `Tự Động Cài Gói ${count} Skills Cho AI`;
 
     const payload = buildAutoInstallPrompt(autoInstallSkills, autoInstallTarget);
     const labelMap = {
@@ -5013,17 +5379,17 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
       <p style="font-size:0.86rem; color:var(--text-secondary); margin-bottom:14px;">
         Chế độ đang chọn: <strong style="color:var(--gold);">${labelMap[autoInstallTarget]}</strong>.
         ${autoInstallTarget === 'gemini'
-          ? 'Bấm nút vàng bên dưới: hệ thống sẽ <strong>tự động copy trọn gói lệnh nạp Skill</strong> và <strong>mở thẳng Google Gemini</strong> — bạn chỉ cần bấm <code>Ctrl + V → Enter</code> để Gemini học và kích hoạt ngay!'
-          : 'Bấm nút vàng bên dưới để copy <strong>Siêu Lệnh Tự Động Cài</strong> rồi dán vào khung chat <strong>' + autoInstallTarget.toUpperCase() + '</strong> — AI sẽ tự tạo thư mục và ghi file <code>SKILL.md</code> chuẩn xác 100%, hoặc bấm tải file <code>.ps1</code> chạy 1-Click trên Windows!'}
+          ? 'Bấm nút bên dưới để copy trọn gói lệnh nạp Skill và mở thẳng Google Gemini — nhấn <code>Ctrl + V → Enter</code> để kích hoạt ngay.'
+          : 'Bấm nút bên dưới để copy Siêu Lệnh Tự Động Cài rồi dán vào khung chat <strong>' + autoInstallTarget.toUpperCase() + '</strong>, hoặc tải tệp <code>.ps1</code> chạy 1-Click trên Windows.'}
       </p>
       <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
         ${autoInstallTarget === 'gemini' ? `
-          <button class="btn-primary" id="aiDispatchGeminiBtn">⚡ Tự Động Copy &amp; Gửi Sang Google Gemini Ngay →</button>
+          <button class="btn-primary" id="aiDispatchGeminiBtn">${iconSvg('external', 'ui-icon ui-icon-sm')}<span>Copy &amp; Gửi Sang Google Gemini</span></button>
         ` : `
-          <button class="btn-primary" id="aiCopyDispatchBtn">⚡ Copy Lệnh Tự Động Cài Cho ${autoInstallTarget.toUpperCase()}</button>
+          <button class="btn-primary" id="aiCopyDispatchBtn">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Lệnh Tự Động Cài (${autoInstallTarget.toUpperCase()})</span></button>
         `}
-        <button class="btn-contrast" id="aiDlPs1DispatchBtn">↓ Hoặc Tải File Cài Tự Động Windows (.ps1)</button>
-        <button class="btn-outline" id="aiDlShDispatchBtn">↓ Mac/Linux (.sh)</button>
+        <button class="btn-contrast" id="aiDlPs1DispatchBtn">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Tải Auto-Installer Windows (.ps1)</span></button>
+        <button class="btn-outline" id="aiDlShDispatchBtn">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Mac/Linux (.sh)</span></button>
       </div>
       <pre class="spec-viewer" style="max-height:340px;">${escapeHtml(payload)}</pre>
     `;
@@ -5035,7 +5401,7 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
     const gemBtn = $('aiDispatchGeminiBtn');
     if (gemBtn) {
       gemBtn.onclick = async () => {
-        await copyText(payload, 'Đã nạp lệnh Auto-Install vào Clipboard & mở Google Gemini!', 'Nhấn Ctrl + V → Enter trong Gemini để AI kích hoạt skill ngay');
+        await copyText(payload, 'Đã nạp lệnh Auto-Install vào Clipboard & mở Google Gemini!', 'Nhấn Ctrl + V → Enter trong Gemini để kích hoạt ngay');
         window.open('https://gemini.google.com/app', '_blank', 'noopener');
       };
     }
@@ -5062,9 +5428,9 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
       showProNotification({ kicker: 'INSTALLER STACK', title: `Đã bỏ ${skillId} khỏi Bộ Cài`, icon: 'check' });
     } else {
       state.stackIds.add(skillId);
-      showProNotification({ kicker: 'INSTALLER STACK UPDATED', title: `+ Đã thêm ${skillId} vào Bộ Cài Của Tôi`, meta: `Tổng cộng ${state.stackIds.size} skills sẵn sàng xuất`, icon: 'bolt' });
+      showProNotification({ kicker: 'INSTALLER STACK UPDATED', title: `Đã thêm ${skillId} vào Bộ Cài Của Tôi`, meta: `Tổng cộng ${state.stackIds.size} skills sẵn sàng xuất`, icon: 'bolt' });
     }
-    safeSaveSet('apexforge_stack_v5', state.stackIds);
+    safeSaveSet('apexforge_stack_v6', state.stackIds);
     updateCounters();
     if (state.route.type === 'catalog') renderCatalog();
     renderDrawer();
@@ -5076,9 +5442,9 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
       showProNotification({ kicker: 'VAULT', title: `Đã bỏ lưu ${id}`, icon: 'check' });
     } else {
       state.savedIds.add(id);
-      showProNotification({ kicker: 'SAVED TO VAULT', title: `★ Đã lưu ${id} vào kho cá nhân`, icon: 'check' });
+      showProNotification({ kicker: 'SAVED TO VAULT', title: `Đã lưu ${id} vào kho cá nhân`, icon: 'bookmark' });
     }
-    safeSaveSet('apexforge_saved_v5', state.savedIds);
+    safeSaveSet('apexforge_saved_v6', state.savedIds);
     updateCounters();
     if (state.route.type === 'catalog') renderCatalog();
   }
@@ -5090,7 +5456,7 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
       $('drawerBody').innerHTML = `
         <div class="empty-state" style="padding:36px 18px;">
           <h3>Bộ Cài Đang Trống</h3>
-          <p>Nhấn nút <strong>+</strong> trên bất kỳ Skill nào để gom thành 1 gói cài đặt tự động.</p>
+          <p>Mở bất kỳ trang Skill nào và nhấn <strong>Gom Stack</strong> (hoặc bấm Thêm Trang Này) để gộp thành 1 tệp cài đặt.</p>
         </div>`;
       return;
     }
@@ -5100,7 +5466,7 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
           <strong>${escapeHtml(sk.title)}</strong>
           <span>${sk.id} • ${escapeHtml(sk.domainNameVi)}</span>
         </div>
-        <button class="mini-btn" data-remove-stack="${sk.id}" style="color:#F87171;">Xóa</button>
+        <button class="mini-btn" data-remove-stack="${sk.id}" style="color:#DC2626;">Xóa</button>
       </div>
     `).join('');
   }
@@ -5174,7 +5540,6 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
   $('compatFilter').addEventListener('change', (e) => { state.compat = e.target.value; state.page = 1; renderCatalog(); });
   $('sortFilter').addEventListener('change', (e) => { state.sort = e.target.value; state.page = 1; renderCatalog(); });
 
-  // Unified click handler for catalog AND related cards inside dedicated pages
   function handleCardDelegation(e) {
     const el = e.target.closest('[data-action]');
     if (!el) return;
@@ -5183,24 +5548,19 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
     const type = el.dataset.type;
 
     if (action === 'open-page') {
-      if (type === 'skill') navigateToSkillPage(id);
+      if (type === 'skill') navigateToSkillPage(id, 'formatted');
       else if (type === 'prompt') navigateToPromptPage(id);
       else if (type === 'kit') navigateToKitPage(id);
-    } else if (action === 'auto-install') {
-      const sk = SKILL_MAP.get(id);
-      if (sk) openAutoInstallModal([sk]);
+    } else if (action === 'open-install-tab') {
+      // Opens dedicated Full Skill Page directly to the integrated AI Installation & Guide tab!
+      navigateToSkillPage(id, 'install');
     } else if (action === 'save') {
       toggleSave(id);
-    } else if (action === 'stack') {
-      toggleStack(id);
     } else if (action === 'copy') {
       if (type === 'prompt') {
         const pr = PROMPT_MAP.get(id);
-        if (pr) copyText(renderFullPrompt(pr), `Đã copy Mega-Prompt ${pr.id}!`);
+        if (pr) copyText(renderFullPrompt(pr), `Đã copy Studio Mega-Prompt ${pr.id}!`);
       }
-    } else if (action === 'download' && type === 'prompt') {
-      const pr = PROMPT_MAP.get(id);
-      if (pr) downloadFile(`${pr.slug}.md`, renderFullPrompt(pr), 'text/markdown;charset=utf-8');
     } else if (action.startsWith('kit-')) {
       const kit = KIT_MAP.get(id);
       if (!kit) return;
@@ -5222,7 +5582,6 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
     $('catalogControls').scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 
-  /* Modals & Drawer */
   $('closeAutoModalBtn').addEventListener('click', closeAutoInstallModal);
   $('autoInstallModal').addEventListener('click', (e) => { if (e.target === $('autoInstallModal')) closeAutoInstallModal(); });
 
@@ -5263,7 +5622,7 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
   });
   $('clearStackBtn').addEventListener('click', () => {
     state.stackIds.clear();
-    safeSaveSet('apexforge_stack_v5', state.stackIds);
+    safeSaveSet('apexforge_stack_v6', state.stackIds);
     updateCounters();
     renderDrawer();
     if (state.route.type === 'catalog') renderCatalog();
@@ -5276,27 +5635,27 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
       if (type === 'skill') { state.stackIds.add(item.id); added++; }
     });
     if (!added) return showProNotification({ kicker: 'NOTICE', title: 'Chuyển sang tab Thư Viện Skills để thêm hàng loạt!', icon: 'bolt' });
-    safeSaveSet('apexforge_stack_v5', state.stackIds);
+    safeSaveSet('apexforge_stack_v6', state.stackIds);
     updateCounters();
     renderCatalog();
-    showProNotification({ kicker: 'BATCH ADDED', title: `+ Đã thêm ${added} skills trên trang này vào Bộ Cài`, meta: `Tổng cộng ${state.stackIds.size} skills`, icon: 'bolt' });
+    showProNotification({ kicker: 'BATCH ADDED', title: `Đã thêm ${added} skills trên trang này vào Bộ Cài`, meta: `Tổng cộng ${state.stackIds.size} skills`, icon: 'bolt' });
   });
 
   $('exportCatalogJsonBtn').addEventListener('click', () => {
     const payload = {
-      brand: 'APEXFORGE V5',
+      brand: 'APEXFORGE V6',
       exportedAt: new Date().toISOString(),
       totals: { skills: ALL_SKILLS.length, prompts: ALL_PROMPTS.length, installerKits: INSTALLER_KITS.length, domains: DOMAINS.length },
       skills: ALL_SKILLS.map(({ id, slug, domain, tier, title, version, words, hasPromptPack }) => ({ id, slug, domain, tier, title, version, words, hasPromptPack })),
       prompts: ALL_PROMPTS.map(({ id, slug, domain, tier, mode, title, words }) => ({ id, slug, domain, tier, mode, title, words }))
     };
-    downloadFile('apexforge-v5-full-index.json', JSON.stringify(payload, null, 2), 'application/json;charset=utf-8', 'Toàn bộ mục lục 3,220 Skills & 2,010 Prompts');
+    downloadFile('apexforge-v6-full-index.json', JSON.stringify(payload, null, 2), 'application/json;charset=utf-8', 'Toàn bộ mục lục 3,220 Skills & 2,010 Prompts');
   });
 
   $('footerGuideBtn').addEventListener('click', navigateToGuide);
   $('footerDownloadStarterBtn').addEventListener('click', () => {
     const starter = ALL_SKILLS.filter((s) => s.tier === 'APEX').slice(0, 30);
-    downloadFile('apexforge-v5-starter-30-apex-skills.ps1', buildInstallerScript(starter, state.stackPlatform, 'ps1'), 'text/plain;charset=utf-8', '30 APEX Skills tinh hoa kèm Siêu Lệnh');
+    downloadFile('apexforge-v6-starter-30-apex-skills.ps1', buildInstallerScript(starter, state.stackPlatform, 'ps1'), 'text/plain;charset=utf-8', '30 APEX Skills tinh hoa kèm Siêu Lệnh');
   });
   $('footerBackTopBtn').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
@@ -5309,7 +5668,7 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
   $('themeToggleBtn').addEventListener('click', () => {
     state.theme = state.theme === 'dark' ? 'light' : 'dark';
     applyTheme();
-    showProNotification({ kicker: 'THEME ENGINE', title: state.theme === 'dark' ? 'Obsidian Gold Mode (Đen × Vàng)' : 'Ivory Obsidian Mode (Trắng × Vàng)', icon: 'check' });
+    showProNotification({ kicker: 'THEME ENGINE', title: state.theme === 'light' ? 'Ivory Gold Mode (Giao Diện Sáng)' : 'Obsidian Gold Mode (Giao Diện Tối)', icon: 'check' });
   });
 
   document.addEventListener('keydown', (e) => {

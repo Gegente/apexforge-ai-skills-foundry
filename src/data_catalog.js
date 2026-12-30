@@ -1318,46 +1318,192 @@ function buildAllPrompts() {
   return prompts;
 }
 
-/* ==================== COMPANION 3-PROMPT BUNDLE FOR SKILLS ==================== */
+/* ==================== V6 DEEP DOMAIN EXECUTION SPECS (ANTI-BUG & STUDIO CRAFT) ==================== */
+const DOMAIN_EXECUTION_SPECS = {
+  powerpoint: {
+    deliverableContract: [
+      'Xuất đầy đủ 1 script Python tự chạy (`build_deck.py`) dùng `python-pptx` + `lxml` + `Pillow` (kèm lệnh `pip install python-pptx lxml Pillow`) sinh ra tệp `.pptx` 16:9 (`13.333" x 7.5"`) mở sạch 100% trên Microsoft PowerPoint không bao giờ hiện hộp thoại Repair.',
+      'Lập bảng Storyboard đầy đủ trước khi viết code: số thứ tự slide, Chế độ thẩm mỹ (A: Ảnh Điện Ảnh Full-Bleed hoặc B: Đồ Họa Bento 12 cột), tiêu đề <= 8 từ, dữ liệu chính, và danh sách vật thể Morph `!!object_id` đi từ slide trước sang slide sau (>= 50% tổng lượt chuyển slide).',
+      'Tích hợp sẵn hàm `add_true_morph()` chèn `<mc:AlternateContent><mc:Choice Requires="p159">...` ĐÚNG vị trí schema (sau `clrMapOvr`, TRƯỚC `p:timing`) và hàm `auto_fit_vietnamese()` tự đo chiều rộng/cao khung chữ chống tràn dấu tiếng Việt.'
+    ],
+    visualMastery: [
+      'Bảng màu tương phản cao chuẩn tạp chí (tối đa 3 màu: Nền sạch `#FFFFFF` hoặc `#0A0A0E`, Khối cấu trúc tương phản, Điểm nhấn Gold `#D49C00` / `#F5C518` <= 12% diện tích slide).',
+      'Typography 2 font duy nhất hỗ trợ 100% tiếng Việt (`Be Vietnam Pro` / `Montserrat` cho chữ, `Space Grotesk` cho số KPI). Tiêu đề 36–48pt Bold, phụ đề 16–18pt, nội dung 14–16pt, `line_spacing = 1.28`, khoảng trắng âm (negative space) >= 35% slide.',
+      'Chế độ A (Ảnh): ảnh tỉ lệ gốc không kéo méo, lớp phủ scrim đen mờ gradient 65% -> 0% vùng đặt chữ, CẤM dán box viền thô hay sticker đè chủ thể. Chế độ B (Bento): lề an toàn `0.65"` ngang, `0.55"` dọc, khe cách thẻ đúng `0.22"`, thanh nhấn mỏng `2pt`.'
+    ],
+    bugTraps: [
+      'LỖI REPAIR 100%: Chèn `p:transition` sau `p:timing` hoặc dùng sai namespace `p159`. Bắt buộc kiểm tra thứ tự phần tử XML trước khi lưu `.pptx`.',
+      'LỖI TRÀN CHỮ & CẮT DẤU TIẾNG VIỆT: Quên bật `word_wrap = True`, quên đặt `margin_left/right/top/bottom`, hoặc nhồi > 55 từ vào 1 slide.',
+      'LỖI MORPH GIẢ: Không đặt tiền tố `!!` trùng nhau trên vật thể lớn (>= 12% khung hình) giữa 2 slide liên tiếp.'
+    ]
+  },
+  animation: {
+    deliverableContract: [
+      'Xuất đầy đủ mã nguồn HTML/CSS/JS hoặc Python Manim / After Effects `.jsx` / Blender `bpy` chạy được ngay không thiếu import, không cắt đoạn `// ...`.',
+      'Định nghĩa rõ Bảng Choreography Timeline theo từng mốc mili-giây (`0ms`, `120ms`, `240ms`, `420ms`, `680ms`), đường cong gia tốc cụ thể (`cubic-bezier(0.16, 1, 0.3, 1)` / `power4.out` / Spring `stiffness: 320, damping: 26`), và cơ chế dọn dẹp listener tránh memory leak.',
+      'Hỗ trợ đầy đủ `@media (prefers-reduced-motion: reduce)` và fallback an toàn để không bao giờ kẹt phần tử ở `opacity: 0`.'
+    ],
+    visualMastery: [
+      'Chỉ animate các thuộc tính chạy thuần GPU Compositor (`transform: translate3d/scale/rotate`, `opacity`, `clip-path`, WebGL uniforms) giữ cứng 60fps (`<= 16.67ms/frame`).',
+      'Tạo nhịp điệu có phân cấp thị giác rõ ràng: phần tử chủ đạo xuất hiện trước (Masked SplitText trượt lên từ `translateY(110%)`), thành phần phụ stagger `60–90ms`, tuyệt đối không để mọi thứ bay vào hỗn loạn cùng lúc.',
+      'Ánh sáng/đổ bóng tinh tế, độ tương phản cao, kết thúc dứt khoát có độ nặng vật lý tự nhiên (Anticipation -> Burst -> Smooth Settle).'
+    ],
+    bugTraps: [
+      'LỖI GIẬT KHUNG HÌNH: Animate `top`, `left`, `width`, `height`, `margin`, `padding` gây Layout Reflow liên tục.',
+      'LỖI TREO HIỂN THỊ: Gắn `opacity: 0` ban đầu mà thiếu fallback khi `IntersectionObserver` hoặc thư viện ngoài chưa tải kịp.',
+      'LỖI ĐƯỜNG CONG CỨNG: Dùng `linear` hoặc `ease` mặc định cho các thành phần UI cao cấp.'
+    ]
+  },
+  video: {
+    deliverableContract: [
+      'Xuất trọn bộ hồ sơ sản xuất phim gồm: (1) Immutable Character & Lighting Bible khóa ngoại hình/trang phục/ánh sáng bất biến, (2) Shot-List đầy đủ từng cảnh 4–6 giây theo công thức quang học 6 tầng sẵn sàng copy dán vào Veo / Gemini Omni / Kling / Sora / Runway, và (3) Lệnh FFmpeg hoàn chỉnh ghép cảnh + màu + âm thanh + phụ đề.',
+      'Mỗi shot bắt buộc ghi rõ: Tiêu cự ống kính (`24mm / 35mm / 85mm`), 1 chuyển động camera duy nhất, hành động vật lý rõ ràng theo nhịp giây, lớp tiền cảnh/hậu cảnh, nhiệt độ màu Kelvin và Negative Prompt khóa biến dạng.',
+      'Tích hợp kịch bản âm thanh 4 lớp (Voiceover, BGM Ducking -18dB, Foley Impacts, Ambience) và vùng an toàn chữ Safe Zone (`Y: 22% - 74%`) cho khung dọc 9:16.'
+    ],
+    visualMastery: [
+      'Mô tả ánh sáng bằng vật lý điện ảnh thực tế (`3200K warm tungsten key light`, `rim backlight separating silhouette`, `subtle volumetric haze`, `Kodak 500T natural grain`), CẤM dùng các tính từ rỗng như "8k masterpiece ultra realistic".',
+      'Giữ nhịp cắt cảnh chặt chẽ: Hook 0.0s–2.5s vào thẳng khung hình cao trào nhất kèm dòng chữ tương phản cực cao; chuyển cảnh bằng xfade `0.30–0.40s` hoặc match-cut theo chuyển động.',
+      'Chuẩn phát sóng: Rec.709 `yuv420p`, `crf 16–17`, âm thanh chuẩn hóa `loudnorm=I=-14:TP=-1.5:LRA=11`.'
+    ],
+    bugTraps: [
+      'LỖI ĐỔI MẶT / BIẾN DẠNG TAY: Nhồi 3 hành động khác nhau vào cùng 1 clip 5 giây hoặc quên lặp lại mô tả trang phục/ánh sáng cố định.',
+      'LỖI VỠ TIẾNG / NHẠC ÁT THOẠI: Không áp dụng sidechain ducking hoặc để đỉnh sóng chạm `0 dBFS`.',
+      'LỖI PHỤ ĐỀ BỊ CHE: Đặt chữ sát đáy màn hình 9:16 bị nút Like/Caption của TikTok & Shorts đè lên.'
+    ]
+  },
+  roblox: {
+    deliverableContract: [
+      'Xuất đầy đủ các ModuleScript / LocalScript chuẩn `--!strict` Luau có thể dán trực tiếp vào Roblox Studio (`ReplicatedStorage`, `StarterPlayerScripts`, `Lighting`) và chạy ngay không lỗi syntax hay thiếu service.',
+      'Kèm đầy đủ: (1) CameraDirector nội suy Catmull-Rom/Bezier + Rack Focus `DepthOfFieldEffect` + Perlin Trauma Shake, (2) Preset ánh sáng `LightingTechnology.Future` + `Atmosphere` + `Bloom` cân chỉnh chi tiết, và (3) Script kích hoạt VFX `EmitCount`/`EmitDelay` + Hitstop + Impact Frame 2 khung hình.',
+      'Cung cấp bảng thông số quay OBS 60fps Lossless (Graphics Level 21, ẩn CoreGui + chuột) và quy trình xuất R15/R6 sang Blender 4.2 Cycles AgX làm Thumbnail CTR > 12%.'
+    ],
+    visualMastery: [
+      'Sử dụng tiêu cự điện ảnh thực thụ: `FOV 34–42` cho cận cảnh chân dung R15 xóa phông mịn, `FOV 70 -> 96` (Quart Out `0.11s`) cho cú lao/đòn đánh tốc độ cao, kèm thanh Letterbox 2.39:1 trượt mượt.',
+      'VFX phân tầng sáng tối rõ ràng: `LightEmission = 0.8–1.0` cho năng lượng/sét/aura, `LightEmission = 0` cho khói bụi/đá vỡ, giữ `Bloom.Intensity <= 0.55` để không cháy trắng chi tiết nhân vật.',
+      'Chiến đấu chuẩn Anime 60fps: Anticipation (8–14f) -> Overshoot Burst (2–4f) -> Hitstop (45–85ms) + Impact Frame âm bản 2 khung hình -> Follow-through trễ pha 3f.'
+    ],
+    bugTraps: [
+      'LỖI GIẬT KHUNG HÌNH / MEMORY LEAK: Dùng `wait()` cũ thay vì `task.wait()`, hoặc quên `conn:Disconnect()` trên `RunService.RenderStepped`.',
+      'LỖI KẸT MÀN HÌNH TRẮNG ĐEN: Tạo `ColorCorrectionEffect` cho Impact Frame nhưng không hủy `cc:Destroy()` sau khi Tween kết thúc.',
+      'LỖI QUAY THÔ XẤU: Quên tắt `StarterGui:SetCoreGuiEnabled(All, false)`, để quên chuột hoặc đặt quá 650 active particles gây rớt FPS.'
+    ]
+  },
+  roblox_dev: {
+    deliverableContract: [
+      'Xuất kiến trúc Luau `--!strict` tách bạch rạch ròi Server (`ServerScriptService`), Shared (`ReplicatedStorage`), và Client (`StarterPlayerScripts`) kèm rõ tên từng Script & RemoteEvent.',
+      'Mọi cơ chế sát thương, tiền tệ, giao dịch, kỹ năng đều kiểm chứng 100% phía Server (Server-Authoritative), có Rate-Limiting chống spam Remote và Trove/Maid dọn sạch connection khi nhân vật respawn/rời phòng.'
+    ],
+    visualMastery: [
+      'Phản hồi chiến đấu và UI mượt mà: Client chạy dự đoán hiệu ứng âm thanh/hình ảnh tức thì (0ms latency feel), Server xác thực hitbox/cooldown và đồng bộ trạng thái chuẩn.',
+      'UI Roblox thiết kế responsive bằng `UDim2.fromScale` + `UIAspectRatioConstraint`, chuyển động bằng `TweenService` đường cong `Quint/Expo Out`.'
+    ],
+    bugTraps: [
+      'LỖI EXPLOIT / HACK: Tin tưởng giá trị sát thương, vị trí hoặc số tiền gửi từ LocalScript lên Server.',
+      'LỖI MẤT DỮ LIỆU / DUPING: Gọi `DataStore:SetAsync()` trực tiếp không có Session Locking hoặc `pcall` retry.',
+      'LỖI MEMORY LEAK: Tạo kết nối sự kiện trong vòng lặp hoặc sự kiện `CharacterAdded` mà không hủy.'
+    ]
+  },
+  webdev: {
+    deliverableContract: [
+      'Xuất trọn bộ mã nguồn sạch, chạy ngay không lỗi console, không thiếu import hay file phụ thuộc. Tách rõ cấu trúc HTML ngữ nghĩa, CSS Design Tokens (hỗ trợ Light & Dark theme), và JavaScript/TypeScript mô-đun có xử lý lỗi ở mọi biên I/O.',
+      'Đảm bảo tương thích Responsive mượt từ `360px` (mobile) đến `1920px+` (desktop), hỗ trợ phím tắt bàn phím, trạng thái Loading/Empty/Error rõ ràng và Core Web Vitals tối ưu (CLS = 0, LCP < 1.5s).'
+    ],
+    visualMastery: [
+      'Thẩm mỹ hiện đại tối giản cao cấp: khoảng trắng thoáng, phân cấp chữ rõ ràng bằng fluid `clamp()`, chỉ dùng icon SVG nét viền sắc nét đồng bộ (`stroke-width: 1.9`), TUYỆT ĐỐI KHÔNG dùng emoji làm icon giao diện.',
+      'Độ tương phản văn bản đạt WCAG AA/AAA (>= 7:1 ở nội dung chính), viền hairline tinh tế, bóng đổ mềm tự nhiên và micro-interaction mượt mà.'
+    ],
+    bugTraps: [
+      'LỖI CÚ PHÁP TEMPLATE LITERAL: Lồng dấu backtick chưa escape bên trong chuỗi JS gây `SyntaxError` hoặc `TypeError` khi chạy.',
+      'LỖI TRÀN BỐ CỤC / STICKY CHỒNG CHÉO: Khóa sticky quá nhiều thanh gây che màn hình hoặc để phần tử flex/grid không có `min-width: 0` gây tràn ngang.',
+      'LỖI HIỆU NĂNG: Render hàng nghìn DOM node cùng lúc không phân trang/ảo hóa hoặc gọi API tuần tự waterfall.'
+    ]
+  }
+};
+
+function getDomainSpec(domainId, dom) {
+  if (DOMAIN_EXECUTION_SPECS[domainId]) return DOMAIN_EXECUTION_SPECS[domainId];
+  return {
+    deliverableContract: [
+      `Xuất thành phẩm hoàn chỉnh 100% chạy được ngay cho chuyên ngành ${dom.nameEn} theo đúng toolchain (${dom.toolchains[0]}), tuyệt đối không rút gọn logic hay để placeholder \`// TODO\`.`,
+      `Trình bày theo 3 khối mạch lạc: (1) Bản vẽ kiến trúc & thông số định lượng cụ thể, (2) Toàn bộ mã nguồn / cấu hình / kịch bản đầy đủ copy-paste chạy ngay, và (3) Quy trình chạy thử & kiểm chứng đầu ra thực tế.`
+    ],
+    visualMastery: [
+      `Tuân thủ toàn bộ chuẩn mực chất lượng thương mại của ${dom.nameEn}: bố cục sạch, phân cấp rõ ràng, số liệu và đơn vị chính xác tuyệt đối, tiếng Việt chuyên nghiệp kết hợp thuật ngữ chuẩn xác.`,
+      `Mọi chi tiết thẩm mỹ, trải nghiệm người dùng và hiệu năng phải đạt mức hoàn thiện cấp studio (>= 9.5/10), không dùng trang trí thừa hay icon emoji thiếu chuyên nghiệp.`
+    ],
+    bugTraps: dom.antiPatterns.map((a) => `LỖI NGHIÊM TRỌNG CẦN CHẶN: ${a}`)
+  };
+}
+
+/* ==================== COMPANION 3-PROMPT BUNDLE FOR SKILLS (V6 STUDIO GRADE) ==================== */
 function getCompanionPrompts(skill) {
   const dom = DOMAINS.find((d) => d.id === skill.domain) || DOMAINS[0];
-  const primaryCmd = (skill.commands && skill.commands[0]) ? skill.commands[0].cmd : '/execute';
-  const auditCmd = (skill.commands && skill.commands[2]) ? skill.commands[2].cmd : '/audit';
+  const spec = getDomainSpec(skill.domain, dom);
+  const cmds = skill.commands || dom.commands;
+  const primaryCmd = cmds[0] ? cmds[0].cmd : '/execute';
+  const auditCmd = cmds[2] ? cmds[2].cmd : '/audit';
+  const snippetFn = dom.codeSnippets[(skill.codeIndex || 0) % dom.codeSnippets.length] || dom.codeSnippets[0];
+
   return [
     {
-      badge: 'PROMPT 01 • KÍCH HOẠT & KHỞI TẠO',
-      title: `Kích Hoạt Skill ${skill.slug} & Lập Bản Vẽ Thực Thi`,
-      body: `Hãy đọc và kích hoạt nghiêm ngặt bộ skill "${skill.slug}" (${skill.id}).
-Sử dụng siêu lệnh ${primaryCmd} cho dự án của tôi với yêu cầu sau:
-- Chủ đề / Mục tiêu: [ĐIỀN MỤC TIÊU CỦA BẠN VÀO ĐÂY]
-- Phong cách & tiêu chuẩn: ${dom.nameEn} cấp độ thương mại cao nhất
-- Yêu cầu bắt buộc: Tuân thủ 100% Hằng Số Kỹ Thuật Vàng của skill, xuất trước Bản Vẽ Kiến Trúc / Storyboard chi tiết trước khi triển khai toàn bộ.`
+      badge: 'PROMPT 01 • KIẾN TRÚC & KÍCH HOẠT SKILL',
+      title: `Kích Hoạt ${skill.slug} — Lập Bản Vẽ Chi Tiết Không Lỗi`,
+      body: `Hãy đọc và kích hoạt ở chế độ STRICT MODE bộ skill "${skill.slug}" (${skill.id} • ${dom.nameEn}).
+Tôi muốn thực thi siêu lệnh ${primaryCmd} cho dự án sau:
+- Chủ đề / Sản phẩm cần tạo: [THAY BẰNG TÊN DỰ ÁN CỦA BẠN]
+- Hệ công cụ bắt buộc: ${skill.toolchain}
+
+YÊU CẦU ĐẦU RA GIAI ĐOẠN 1 (CHƯA VIẾT ẨU):
+1. Xác nhận tên skill, 4 siêu lệnh (${cmds.map((c) => c.cmd).join(', ')}) và liệt kê toàn bộ thông số kỹ thuật vàng bạn sẽ khóa cứng:
+${dom.constants.map((c) => `   - ${c}`).join('\n')}
+2. Xuất Bản Vẽ Kiến Trúc / Storyboard chi tiết từng thành phần (tên file, kích thước/tỷ lệ, luồng dữ liệu, bố cục thẩm mỹ, màu sắc & typography).
+3. Chỉ rõ 3 rủi ro kỹ thuật dễ gây lỗi nhất và cách bạn sẽ chặn ngay từ đầu trước khi tôi cho lệnh triển khai mã nguồn đầy đủ.`
     },
     {
-      badge: 'PROMPT 02 • THỰC THI ĐẦY ĐỦ ZERO-PLACEHOLDER',
-      title: `Xuất Thành Phẩm Hoàn Chỉnh Theo Chuẩn ${skill.title}`,
-      body: `Tiếp tục vận hành ở chế độ Strict Mode của skill "${skill.slug}".
-Hãy viết trọn bộ mã nguồn / kịch bản / cấu hình hoàn chỉnh 100% chạy được ngay (tuyệt đối KHÔNG dùng // TODO hay cắt bớt đoạn code).
-Áp dụng đầy đủ toolchain: ${skill.toolchain}.
-Cuối câu trả lời, cung cấp lệnh chạy thử từng bước để tôi kiểm chứng kết quả thực tế ngay lập tức.`
+      badge: 'PROMPT 02 • SẢN XUẤT ĐẦY ĐỦ CHẠY NGAY (ZERO-ERROR)',
+      title: `Xuất Toàn Bộ Thành Phẩm Chạy Thật Theo ${skill.title}`,
+      body: `Bây giờ hãy triển khai HOÀN CHỈNH 100% dự án dựa trên bản vẽ vừa thống nhất bằng skill "${skill.slug}".
+
+CAM KẾT KỸ THUẬT BẮT BUỘC:
+${spec.deliverableContract.map((x, i) => `${i + 1}. ${x}`).join('\n')}
+
+TIÊU CHUẨN THẨM MỸ & HOÀN THIỆN:
+${spec.visualMastery.map((x) => `- ${x}`).join('\n')}
+
+MẪU CHUẨN THAM CHIẾU BẮT BUỘC BÁM SÁT (${dom.codeLang.toUpperCase()}):
+\`\`\`${dom.codeLang}
+${snippetFn(skill)}
+\`\`\`
+
+CẤM TUYỆT ĐỐI:
+- Không cắt bớt code bằng "// phần còn lại tương tự" hay placeholder.
+- Không vi phạm các bẫy lỗi sau:
+${spec.bugTraps.map((b) => `  * ${b}`).join('\n')}
+
+Cuối câu trả lời, ghi rõ lệnh chạy từng bước để tôi mở và kiểm chứng sản phẩm thật ngay lập tức.`
     },
     {
-      badge: 'PROMPT 03 • KIỂM ĐỊNH & NÂNG CẤP 10X',
-      title: `Chạy Siêu Lệnh ${auditCmd} — Bắt Lỗi & Nâng Cấp Toàn Diện`,
-      body: `Thực thi siêu lệnh ${auditCmd} của skill "${skill.slug}" lên sản phẩm vừa tạo.
-1. Đối chiếu từng dòng với Danh Sách Anti-Patterns (Hàng rào chống lỗi) và Checklist Nghiệm Thu của skill.
-2. Chỉ rõ mọi điểm dưới 9.5/10 về kỹ thuật, hiệu năng hoặc thẩm mỹ.
-3. Tự động sửa triệt để và xuất phiên bản hoàn thiện cuối cùng không còn bất kỳ lỗi nào.`
+      badge: 'PROMPT 03 • KIỂM ĐỊNH NGHIÊM NGẶT & NÂNG CẤP 10X',
+      title: `Chạy ${auditCmd} — Soi Lỗi Runtime & Đánh Bóng Thẩm Mỹ`,
+      body: `Thực thi siêu lệnh ${auditCmd} của skill "${skill.slug}" để kiểm toán toàn diện sản phẩm vừa tạo với tư cách Principal Reviewer khó tính nhất:
+
+1. KIỂM TRA LỖI CHẠY THẬT (BUG & SYNTAX AUDIT):
+   - Rà soát từng dòng code/XML/cấu hình xem có lỗi cú pháp, thiếu import, sai thứ tự schema, rò rỉ bộ nhớ, hoặc lỗi font tiếng Việt không.
+2. KIỂM TRA THẨM MỸ & TRẢI NGHIỆM (AESTHETIC AUDIT):
+   - Chấm điểm trên thang 10 cho: Độ sắc nét bố cục, Tương phản màu sắc, Nhịp điệu chuyển động/hiệu ứng, và Tính chuyên nghiệp tổng thể.
+3. SỬA TRIỆT ĐỂ & XUẤT BẢN HOÀN HẢO:
+   - Nếu bất kỳ hạng mục nào có lỗi hoặc dưới 9.5/10, hãy sửa trực tiếp toàn bộ và xuất lại phiên bản hoàn chỉnh cuối cùng sạch 100% lỗi.`
     }
   ];
 }
 
-/* ==================== FULL EXECUTABLE SKILL.MD SYNTHESIZER ==================== */
+/* ==================== FULL EXECUTABLE SKILL.MD SYNTHESIZER (V6) ==================== */
 function renderFullSkillMarkdown(skill) {
   const dom = DOMAINS.find((d) => d.id === skill.domain) || DOMAINS[0];
+  const spec = getDomainSpec(skill.domain, dom);
   const compPrompts = skill.hasPromptPack ? getCompanionPrompts(skill) : [];
   const promptSection = compPrompts.length
-    ? `\n---\n\n## 8. BỘ 3 SIÊU PROMPT ĐI KÈM (COMPANION EXECUTION PROMPTS)\n` +
+    ? `\n---\n\n## 8. BỘ 3 SIÊU PROMPT THỰC THI ĐI KÈM (COPY DÙNG NGAY)\n` +
       compPrompts.map((p, idx) => `### ${idx + 1}. ${p.title}\n\`\`\`text\n${p.body}\n\`\`\``).join('\n\n')
     : '';
 
@@ -1371,7 +1517,7 @@ function renderFullSkillMarkdown(skill) {
 
   return `---
 name: ${skill.slug}
-description: Dùng khi người dùng cần thực thi chuyên sâu về ${skill.focus} (${dom.nameEn}) theo chuẩn ${skill.variant}. Bao gồm 4 siêu lệnh (${cmds.map((c) => c.cmd).join(', ')}), quy trình 6 pha, mã nguồn tham chiếu chạy thật và checklist kiểm định tự động.
+description: Dùng khi người dùng cần thực thi chuyên sâu về ${skill.focus} (${dom.nameEn}) theo chuẩn ${skill.variant}. Bao gồm 4 siêu lệnh (${cmds.map((c) => c.cmd).join(', ')}), tiêu chuẩn thẩm mỹ chi tiết, mã nguồn tham chiếu chạy thật và hàng rào chặn lỗi tự động.
 version: ${skill.version}.0
 id: ${skill.id}
 domain: ${dom.nameEn}
@@ -1383,37 +1529,29 @@ strict_mode: true
 
 # ${skill.title.toUpperCase()}
 
-> **APEXFORGE V5 PRODUCTION-VERIFIED SKILL (${skill.id} • ${skill.tier} TIER)**
+> **APEXFORGE V6 PRODUCTION-VERIFIED SKILL (${skill.id} • ${skill.tier} TIER)**
 > Lĩnh vực: **${dom.nameVi}** | Độ sâu: **~${skill.words.toLocaleString()} từ** | Nền tảng: **${skill.compat.join(', ')}**
 
 ---
 
-## 1. ĐIỀU KIỆN KÍCH HOẠT & SIÊU LỆNH THỰC THI (SUPER-COMMANDS)
-Khi người dùng nhắc tới **${skill.focus}** hoặc gõ bất kỳ siêu lệnh nào bên dưới, AI BẮT BUỘC nhập vai **Principal ${dom.nameEn} Engineer** và tuân thủ tuyệt đối tài liệu này:
+## 1. ĐIỀU KIỆN KÍCH HOẠT & 4 SIÊU LỆNH THỰC THI
+Khi người dùng yêu cầu về **${skill.focus}** hoặc gõ các siêu lệnh dưới đây, AI BẮT BUỘC vận hành ở chế độ **Principal ${dom.nameEn} Engineer** và tuân thủ nghiêm ngặt toàn bộ tài liệu:
 
 ${cmds.map((c) => `- \`${c.cmd}\` — ${c.desc}`).join('\n')}
 
 ---
 
-## 2. HỆ CÔNG CỤ & MÔI TRƯỜNG BẮT BUỘC (TOOLCHAIN)
-- **Primary Stack**: \`${skill.toolchain}\`
+## 2. HỢP ĐỒNG ĐẦU RA & HỆ CÔNG CỤ BẮT BUỘC
+- **Toolchain chuẩn**: \`${skill.toolchain}\`
 - **Chuyên môn lõi**: \`${skill.focus}\`
 - **Hồ sơ chất lượng**: \`${skill.variant}\`
 
-### Giao thức kiểm tra đầu vào:
-1. Kiểm tra đủ công cụ, phiên bản runtime và biến môi trường trước khi tạo sản phẩm.
-2. Mọi tệp xuất ra sử dụng chuẩn UTF-8 sạch, hiển thị hoàn hảo tiếng Việt.
-3. Không bao giờ cắt bớt logic bằng \`// TODO\`, \`...\` hay ví dụ sơ sài.
+${spec.deliverableContract.map((d, i) => `${i + 1}. ${d}`).join('\n')}
 
 ---
 
-## 3. QUY TRÌNH THỰC THI 6 PHA NGHIÊM NGẶT (6-PHASE PROTOCOL)
-1. **Pha 1 — Khóa Mục Tiêu & Tham Số (Spec Lock)**: Xác định rõ đầu ra, tỷ lệ/định dạng, nền tảng chạy đích và tiêu chí nghiệm thu cụ thể.
-2. **Pha 2 — Bản Vẽ Kiến Trúc / Storyboard**: Phác thảo cấu trúc mô-đun, luồng dữ liệu, bố cục thị giác và phân bổ tài nguyên trước khi viết mã.
-3. **Pha 3 — Dựng Mẫu Thử Lõi (Pilot Vertical Slice)**: Tạo lát cắt đầu tiên kiểm chứng tỷ lệ, hiệu năng và tương thích thực tế.
-4. **Pha 4 — Triển Khai Sản Xuất Hoàn Chỉnh**: Viết trọn vẹn mã nguồn/kịch bản/cấu hình có xử lý lỗi ở mọi ranh giới đầu vào/đầu ra.
-5. **Pha 5 — Đánh Bóng Thẩm Mỹ & Hiệu Năng**: Rà soát tương phản, tốc độ khung hình, âm thanh/ánh sáng và loại bỏ điểm nghẽn.
-6. **Pha 6 — Kiểm Định Tự Động & Bàn Giao**: Chạy kiểm tra cú pháp/hiển thị thực tế, đối chiếu Checklist Mục 6 và gửi kèm hướng dẫn chạy nhanh.
+## 3. TIÊU CHUẨN THẨM MỸ & CHẾ TÁC CẤP STUDIO
+${spec.visualMastery.map((v, i) => `${i + 1}. ${v}`).join('\n')}
 
 ---
 
@@ -1429,53 +1567,100 @@ ${codeBlock}
 
 ---
 
-## 6. HÀNG RÀO CHỐNG LỖI (ANTI-PATTERNS — CẤM VI PHẠM)
+## 6. HÀNG RÀO CHẶN LỖI NGHIÊM TRỌNG (ANTI-PATTERNS — CẤM VI PHẠM)
+${spec.bugTraps.map((b) => `- **[CẤM]** ${b}`).join('\n')}
 ${dom.antiPatterns.map((a) => `- **[CẤM]** ${a}`).join('\n')}
-- **[CẤM]** Trả về lý thuyết chung chung khi người dùng yêu cầu tệp hoặc mã thực thi cụ thể.
 
 ---
 
-## 7. CHECKLIST NGHIỆM THU BẮT BUỘC TRƯỚC KHI TRẢ LỜI
-- [ ] Đã thực thi trọn vẹn yêu cầu với 0 placeholder và 0 lỗi cú pháp.
-- [ ] Đã áp dụng đầy đủ các Hằng Số Kỹ Thuật Vàng ở Mục 4.
-- [ ] Không vi phạm bất kỳ Anti-Pattern nào ở Mục 6.
-- [ ] Đã kiểm chứng đầu ra chạy thực tế hoặc hướng dẫn lệnh kiểm chứng rõ ràng.${promptSection}
+## 7. CỔNG KIỂM ĐỊNH BẮT BUỘC TRƯỚC KHI TRẢ LỜI
+- [ ] **Zero-Error Syntax**: Đã tự rà soát 100% cú pháp, đường dẫn, import, thứ tự XML/JSON và thoát ký tự đặc biệt.
+- [ ] **Zero-Placeholder**: Không còn \`// TODO\`, không cắt bớt logic, sản phẩm chạy thật ngay lần đầu.
+- [ ] **Studio Aesthetics**: Đạt chuẩn độ tương phản, typography tiếng Việt sắc nét, bố cục cân đối, không dùng emoji thiếu chuyên nghiệp.
+- [ ] **Actionable Delivery**: Cung cấp chính xác lệnh chạy và cách kiểm chứng kết quả ngay cho người dùng.${promptSection}
 `;
 }
 
-/* ==================== FULL MEGA-PROMPT SYNTHESIZER ==================== */
+/* ==================== V6 GOD-TIER MEGA-PROMPT SYNTHESIZER ==================== */
 function renderFullPrompt(prompt, customVars = {}) {
   const dom = DOMAINS.find((d) => d.id === prompt.domain) || DOMAINS[0];
+  const spec = getDomainSpec(prompt.domain, dom);
   const vals = {};
   prompt.variables.forEach((v) => {
     vals[v.key] = (customVars[v.key] && customVars[v.key].trim()) ? customVars[v.key].trim() : v.defaultVal;
   });
+  const snippetFn = dom.codeSnippets[0];
+  const refCode = snippetFn({ title: prompt.focus, id: prompt.id });
+
+  const modeDirectives = {
+    Architect: 'Tập trung tối đa vào thiết kế kiến trúc hệ thống hoàn chỉnh, sơ đồ mô-đun, bảng thông số định lượng chính xác và khung mã nguồn lõi chạy thật không lỗi.',
+    Generator: 'Tập trung xuất thành phẩm hoàn chỉnh 100% ở mức thương mại ngay trong câu trả lời này (đầy đủ file, mã nguồn, kịch bản, thông số) để chạy được ngay không cần hỏi lại.',
+    Director: 'Tập trung đạo diễn chi tiết từng khung hình/cảnh quay/slide theo dòng thời gian chính xác từng giây, góc máy, tiêu cự, ánh sáng, chuyển cảnh và âm thanh.',
+    Auditor: 'Tập trung soi lỗi cực kỳ khắt khe theo từng tiêu chí kỹ thuật & thẩm mỹ, chỉ rõ nguyên nhân gốc rễ mọi lỗi và viết lại hoàn chỉnh phiên bản nâng cấp đạt >= 9.5/10.',
+    Automator: 'Tập trung xây dựng quy trình tự động hóa đầu-cuối (end-to-end) bằng script chạy thật, có xử lý lỗi tường minh, log tiến độ rõ ràng và kiểm tra đầu ra tự động.',
+    Optimizer: 'Tập trung tối ưu hóa vượt trội hiệu năng (60fps/tốc độ tải/dung lượng), độ sắc nét thị giác, tỷ lệ giữ chân người xem và trải nghiệm người dùng cuối.',
+    Mentor: 'Tập trung hướng dẫn thực chiến từng bước có mã mẫu chạy thật, giải thích lý do kỹ thuật sau mỗi quyết định và cung cấp bài test tự kiểm chứng kết quả.'
+  };
 
   return `# [${prompt.id}] ${prompt.title}
-# Domain: ${dom.nameEn} | Mode: ${prompt.mode} | Tier: ${prompt.tier}
+# Domain: ${dom.nameEn} | Execution Mode: ${prompt.mode} | Quality Tier: ${prompt.tier}
 
-<role>
-Bạn là **Principal ${dom.nameEn} ${prompt.mode}** với 15+ năm kinh nghiệm thực chiến chuyên sâu về **${prompt.focus}**. Mọi đầu ra của bạn phải đạt chất lượng thương mại cao nhất, đầy đủ 100% không rút gọn.
-</role>
+## 1. VAI TRÒ & MỆNH LỆNH CHẤT LƯỢNG (NON-NEGOTIABLE ROLE)
+Bạn là **Principal ${dom.nameEn} ${prompt.mode}** đẳng cấp studio quốc tế với 15+ năm kinh nghiệm thực chiến về **${prompt.focus}**.
+Nhiệm vụ trọng tâm của chế độ **${prompt.mode}**: ${modeDirectives[prompt.mode] || modeDirectives.Generator}
+Tuyệt đối KHÔNG trả lời chung chung, KHÔNG tạo thành phẩm sơ sài, KHÔNG để lỗi cú pháp hay cắt bớt nội dung bằng \`// TODO\`.
 
-<mission_parameters>
-- **Mục tiêu dự án (PROJECT_GOAL)**: ${vals.PROJECT_GOAL}
-- **Đối tượng mục tiêu (TARGET_AUDIENCE)**: ${vals.TARGET_AUDIENCE}
-- **Phong cách & hệ màu (VISUAL_STYLE)**: ${vals.VISUAL_STYLE}
-- **Định dạng bàn giao (OUTPUT_FORMAT)**: ${vals.OUTPUT_FORMAT}
-- **Hệ công cụ chuẩn (TOOLCHAIN)**: ${prompt.toolchain}
-</mission_parameters>
+---
 
-<strict_execution_protocol>
-Thực thi chặt chẽ theo 5 giai đoạn sau:
-1. **PHÂN TÍCH & KIẾN TRÚC**: Xác định 3 đòn bẩy quan trọng nhất giúp **${vals.PROJECT_GOAL}** đạt chuẩn xuất sắc và lập sơ đồ cấu trúc từng phần.
-2. **ÁP DỤNG THÔNG SỐ KỸ THUẬT VÀNG**:
-${dom.constants.map((c) => `   - ${c}`).join('\n')}
-3. **SẢN XUẤT ĐẦU RA HOÀN CHỈNH (ZERO PLACEHOLDERS)**: Xuất toàn bộ nội dung theo đúng **${vals.OUTPUT_FORMAT}** sẵn sàng chạy/dùng ngay.
-4. **CHẶN LỖI KINH ĐIỂN**:
-${dom.antiPatterns.map((a) => `   - TUYỆT ĐỐI TRÁNH: ${a}`).join('\n')}
-5. **TỰ PHẢN BIỆN & NÂNG CẤP 10X**: Tự chấm điểm trên thang 10 theo 4 tiêu chí (Độ chính xác, Thẩm mỹ, Khả năng chạy ngay, Bám sát yêu cầu). Mọi mục dưới 9.5/10 phải được sửa nâng cấp trực tiếp trước khi kết thúc.
-</strict_execution_protocol>`;
+## 2. THÔNG SỐ ĐẦU VÀO ĐÃ KHÓA CỨNG (LOCKED MISSION PARAMETERS)
+- **Mục tiêu & sản phẩm cần tạo**: ${vals.PROJECT_GOAL}
+- **Đối tượng người xem / người dùng**: ${vals.TARGET_AUDIENCE}
+- **Phong cách thẩm mỹ & hệ màu**: ${vals.VISUAL_STYLE}
+- **Định dạng bàn giao bắt buộc**: ${vals.OUTPUT_FORMAT}
+- **Hệ công cụ & công nghệ chuẩn**: ${prompt.toolchain}
+
+---
+
+## 3. HỢP ĐỒNG ĐẦU RA CHI TIẾT (DELIVERABLE ARCHITECTURE)
+${spec.deliverableContract.map((d, i) => `${i + 1}. ${d}`).join('\n')}
+
+---
+
+## 4. TIÊU CHUẨN THẨM MỸ & THÔNG SỐ KỸ THUẬT VÀNG (STUDIO STANDARDS)
+### Chuẩn thẩm mỹ & chế tác:
+${spec.visualMastery.map((v) => `- ${v}`).join('\n')}
+
+### Hằng số kỹ thuật bắt buộc tuân thủ:
+${dom.constants.map((c, idx) => `${idx + 1}. ${c}`).join('\n')}
+
+---
+
+## 5. MẪU KỸ THUẬT THAM CHIẾU CHUẨN (${dom.codeLang.toUpperCase()})
+Bám sát kiến trúc, API và quy ước sạch sau để tránh sinh mã cũ hoặc sai schema:
+\`\`\`${dom.codeLang}
+${refCode}
+\`\`\`
+
+---
+
+## 6. HÀNG RÀO CHẶN LỖI TUYỆT ĐỐI (ZERO-ERROR GUARDRAILS)
+${spec.bugTraps.map((b) => `- **[CHẶN LỖI]** ${b}`).join('\n')}
+${dom.antiPatterns.map((a) => `- **[CẤM]** ${a}`).join('\n')}
+
+---
+
+## 7. CẤU TRÚC TRẢ LỜI & CỔNG TỰ KIỂM ĐỊNH TRƯỚC KHI XUẤT (MANDATORY AUDIT GATE)
+Hãy trình bày câu trả lời theo đúng 4 phần mạch lạc sau:
+1. **PHẦN A — Bản Thiết Kế & Thông Số Khóa Cứng**: Bảng cấu trúc/storyboard/kiến trúc file ngắn gọn, rõ ràng.
+2. **PHẦN B — Thành Phẩm Hoàn Chỉnh 100% (Chạy Ngay)**: Toàn bộ mã nguồn, kịch bản, cấu hình hoặc nội dung đầy đủ trong các khối markdown đúng ngôn ngữ, sẵn sàng copy-paste chạy ngay.
+3. **PHẦN C — Hướng Dẫn Chạy & Tùy Biến Trong 3 Bước**: Câu lệnh chạy chính xác và các thông số người dùng có thể đổi nhanh.
+4. **PHẦN D — Tự Kiểm Định 5 Điểm (Bắt Buộc Chạy Thầm Trước Khi Xuất)**:
+   - [1] Cú pháp & API hợp lệ 100%, không lỗi runtime/Repair/console?
+   - [2] Đầy đủ 100% logic, không còn bất kỳ placeholder hay đoạn rút gọn nào?
+   - [3] Bố cục, màu sắc, typography tiếng Việt, ánh sáng/chuyển động đạt chuẩn thẩm mỹ cao cấp >= 9.5/10?
+   - [4] Đã chặn sạch mọi Anti-Pattern ở Mục 6?
+   - [5] Người dùng có thể dùng ngay mà không phải sửa lỗi vặt?
+Nếu bất kỳ tiêu chí nào chưa đạt, tự sửa hoàn chỉnh ngay trước khi xuất kết quả cuối cùng.`;
 }
 
 /* ==================== AUTO-INSTALL DISPATCH PAYLOADS ==================== */
