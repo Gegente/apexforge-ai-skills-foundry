@@ -1,17 +1,17 @@
 ---
 name: animation-2d-bone-rigging-secondary-cloth-physics-zero-bug-master
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về 2D Bone Rigging & Secondary Cloth Physics (Animation & Motion) theo chuẩn Zero-Bug Master. Tích hợp 4 siêu lệnh (/choreo-entrance, /gsap-scroll, /shader-pass, /render-manim), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0473
+id: SKL-1033
 domain: Animation & Motion
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/choreo-entrance, /gsap-scroll, /shader-pass, /render-manim]
 strict_mode: true
 ---
 
 # 2D BONE RIGGING & SECONDARY CLOTH PHYSICS — ZERO-BUG MASTER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0473 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-1033 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Animation & Motion** | Stack thực thi: `GSAP 3.12 + ScrollTrigger + Three.js GLSL + Python Manim + After Effects JSX`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

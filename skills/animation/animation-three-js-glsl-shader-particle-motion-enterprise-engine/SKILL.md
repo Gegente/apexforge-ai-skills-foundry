@@ -1,17 +1,17 @@
 ---
 name: animation-three-js-glsl-shader-particle-motion-enterprise-engine
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Three.js & GLSL Shader Particle Motion (Animation & Motion) theo chuẩn Enterprise Engine. Tích hợp 4 siêu lệnh (/choreo-entrance, /gsap-scroll, /shader-pass, /render-manim), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0337
+id: SKL-0897
 domain: Animation & Motion
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/choreo-entrance, /gsap-scroll, /shader-pass, /render-manim]
 strict_mode: true
 ---
 
 # THREE.JS & GLSL SHADER PARTICLE MOTION — ENTERPRISE ENGINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0337 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-0897 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Animation & Motion** | Stack thực thi: `GSAP 3.12 + ScrollTrigger + Three.js GLSL + Python Manim + After Effects JSX`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

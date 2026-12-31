@@ -1,17 +1,17 @@
 ---
 name: roblox_dev-client-side-prediction-lag-compensated-hitboxes-auto-scaling-core
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Client-Side Prediction & Lag-Compensated Hitboxes (Roblox Luau Systems) theo chuẩn Auto-Scaling Core. Tích hợp 4 siêu lệnh (/luau-combat, /profile-store, /ui-tween, /anti-exploit), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1173
+id: SKL-2113
 domain: Roblox Luau Systems
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/luau-combat, /profile-store, /ui-tween, /anti-exploit]
 strict_mode: true
 ---
 
 # CLIENT-SIDE PREDICTION & LAG-COMPENSATED HITBOXES — AUTO-SCALING CORE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1173 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2113 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Roblox Luau Systems** | Stack thực thi: `Roblox Studio + Luau Strict + Rojo + Wally + ProfileService`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

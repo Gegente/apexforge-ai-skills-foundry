@@ -1,17 +1,17 @@
 ---
 name: agents-mcp-server-tool-design-json-rpc-security-strict-qa-pipeline-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về MCP Server Tool Design & JSON-RPC Security (AI Agents & MCP) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/forge-skill, /build-mcp, /eval-agent, /rag-pipeline), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1828
+id: SKL-3078
 domain: AI Agents & MCP
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/forge-skill, /build-mcp, /eval-agent, /rag-pipeline]
 strict_mode: true
 ---
 
 # MCP SERVER TOOL DESIGN & JSON-RPC SECURITY — STRICT QA PIPELINE MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1828 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3078 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **AI Agents & MCP** | Stack thực thi: `Python FastMCP / TypeScript MCP SDK + google-genai + Vector RAG`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

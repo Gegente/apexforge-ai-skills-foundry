@@ -1,17 +1,17 @@
 ---
 name: marketing-email-launch-sequence-retention-automation-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Email Launch Sequence & Retention Automation (Viral & Marketing) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/viral-hook, /yt-package, /sales-copy, /seo-cluster), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2680
+id: SKL-4470
 domain: Viral & Marketing
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/viral-hook, /yt-package, /sales-copy, /seo-cluster]
 strict_mode: true
 ---
 
 # EMAIL LAUNCH SEQUENCE & RETENTION AUTOMATION — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2680 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4470 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Viral & Marketing** | Stack thực thi: `Retention Curve Matrix + PAS/StoryBrand + Semantic SEO`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

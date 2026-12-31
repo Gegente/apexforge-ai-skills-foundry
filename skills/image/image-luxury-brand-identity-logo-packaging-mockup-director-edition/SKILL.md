@@ -1,17 +1,17 @@
 ---
 name: image-luxury-brand-identity-logo-packaging-mockup-director-edition
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Luxury Brand Identity, Logo & Packaging Mockup (AI Image & Branding) theo chuẩn Director Edition. Tích hợp 4 siêu lệnh (/concept-sheet, /thumb-ctr, /studio-shot, /brand-pack), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2313
+id: SKL-3873
 domain: AI Image & Branding
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/concept-sheet, /thumb-ctr, /studio-shot, /brand-pack]
 strict_mode: true
 ---
 
 # LUXURY BRAND IDENTITY, LOGO & PACKAGING MOCKUP — DIRECTOR EDITION
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2313 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3873 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **AI Image & Branding** | Stack thực thi: `Nano Banana / Imagen 4 / Flux Pro / Midjourney`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

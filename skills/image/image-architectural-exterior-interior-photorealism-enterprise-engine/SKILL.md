@@ -1,17 +1,17 @@
 ---
 name: image-architectural-exterior-interior-photorealism-enterprise-engine
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Architectural Exterior/Interior Photorealism (AI Image & Branding) theo chuẩn Enterprise Engine. Tích hợp 4 siêu lệnh (/concept-sheet, /thumb-ctr, /studio-shot, /brand-pack), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2237
+id: SKL-3797
 domain: AI Image & Branding
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/concept-sheet, /thumb-ctr, /studio-shot, /brand-pack]
 strict_mode: true
 ---
 
 # ARCHITECTURAL EXTERIOR/INTERIOR PHOTOREALISM — ENTERPRISE ENGINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2237 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3797 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **AI Image & Branding** | Stack thực thi: `Nano Banana / Imagen 4 / Flux Pro / Midjourney`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

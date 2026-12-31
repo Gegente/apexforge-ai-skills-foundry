@@ -1,17 +1,17 @@
 ---
 name: mobile-react-native-reanimated-gesture-handler-pro-rapid-studio-workflow
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về React Native Reanimated & Gesture Handler Pro (Mobile Engineering) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/flutter-120, /native-ux, /offline-sync, /store-release), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2966
+id: SKL-4946
 domain: Mobile Engineering
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/flutter-120, /native-ux, /offline-sync, /store-release]
 strict_mode: true
 ---
 
 # REACT NATIVE REANIMATED & GESTURE HANDLER PRO — RAPID STUDIO WORKFLOW
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2966 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4946 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Mobile Engineering** | Stack thực thi: `Flutter 3 + React Native Reanimated + SwiftUI + Compose`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

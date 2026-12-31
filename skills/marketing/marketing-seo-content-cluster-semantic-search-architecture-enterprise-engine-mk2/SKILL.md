@@ -1,17 +1,17 @@
 ---
 name: marketing-seo-content-cluster-semantic-search-architecture-enterprise-engine-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về SEO Content Cluster & Semantic Search Architecture (Viral & Marketing) theo chuẩn Enterprise Engine. Tích hợp 4 siêu lệnh (/viral-hook, /yt-package, /sales-copy, /seo-cluster), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2734
+id: SKL-4524
 domain: Viral & Marketing
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/viral-hook, /yt-package, /sales-copy, /seo-cluster]
 strict_mode: true
 ---
 
 # SEO CONTENT CLUSTER & SEMANTIC SEARCH ARCHITECTURE — ENTERPRISE ENGINE MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2734 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4524 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Viral & Marketing** | Stack thực thi: `Retention Curve Matrix + PAS/StoryBrand + Semantic SEO`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,17 +1,17 @@
 ---
 name: gamedev-unreal-engine-5-niagara-vfx-lumen-lighting-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Unreal Engine 5 Niagara VFX & Lumen Lighting (Game Dev Engines) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/combat-fsm, /pool-system, /shader-fx, /netcode-sync), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2034
+id: SKL-3504
 domain: Game Dev Engines
 tier: APEX
-version: 6.0.0
+version: 8.0.0
 commands: [/combat-fsm, /pool-system, /shader-fx, /netcode-sync]
 strict_mode: true
 ---
 
 # UNREAL ENGINE 5 NIAGARA VFX & LUMEN LIGHTING — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2034 | APEX TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3504 | APEX TIER | 100% OPEN)**
 > Lĩnh vực: **Game Dev Engines** | Stack thực thi: `Unity 6 C# / Unreal Engine 5.4 / Godot 4.3 + HLSL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

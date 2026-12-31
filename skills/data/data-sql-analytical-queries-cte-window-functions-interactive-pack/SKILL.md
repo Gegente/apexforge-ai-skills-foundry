@@ -1,17 +1,17 @@
 ---
 name: data-sql-analytical-queries-cte-window-functions-interactive-pack
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về SQL Analytical Queries, CTE & Window Functions (Python & Data Ops) theo chuẩn Interactive Pack. Tích hợp 4 siêu lệnh (/etl-fast, /auto-report, /sql-optimize, /extract-clean), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2513
+id: SKL-4223
 domain: Python & Data Ops
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/etl-fast, /auto-report, /sql-optimize, /extract-clean]
 strict_mode: true
 ---
 
 # SQL ANALYTICAL QUERIES, CTE & WINDOW FUNCTIONS — INTERACTIVE PACK
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2513 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4223 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Python & Data Ops** | Stack thực thi: `Python 3.12 + Polars + DuckDB + Pydantic + SQL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

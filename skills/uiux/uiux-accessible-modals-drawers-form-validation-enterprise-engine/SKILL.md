@@ -1,17 +1,17 @@
 ---
 name: uiux-accessible-modals-drawers-form-validation-enterprise-engine
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Accessible Modals, Drawers & Form Validation (UI/UX & Design) theo chuẩn Enterprise Engine. Tích hợp 4 siêu lệnh (/design-tokens, /bento-layout, /ux-audit, /micro-polish), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1540
+id: SKL-2700
 domain: UI/UX & Design
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/design-tokens, /bento-layout, /ux-audit, /micro-polish]
 strict_mode: true
 ---
 
 # ACCESSIBLE MODALS, DRAWERS & FORM VALIDATION — ENTERPRISE ENGINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1540 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2700 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **UI/UX & Design** | Stack thực thi: `CSS Variables + Fluid Clamp + Figma Variables + WCAG AAA`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

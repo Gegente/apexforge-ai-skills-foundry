@@ -1,17 +1,17 @@
 ---
 name: marketing-email-launch-sequence-retention-automation-zero-bug-master
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Email Launch Sequence & Retention Automation (Viral & Marketing) theo chuẩn Zero-Bug Master. Tích hợp 4 siêu lệnh (/viral-hook, /yt-package, /sales-copy, /seo-cluster), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2696
+id: SKL-4486
 domain: Viral & Marketing
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/viral-hook, /yt-package, /sales-copy, /seo-cluster]
 strict_mode: true
 ---
 
 # EMAIL LAUNCH SEQUENCE & RETENTION AUTOMATION — ZERO-BUG MASTER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2696 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4486 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Viral & Marketing** | Stack thực thi: `Retention Curve Matrix + PAS/StoryBrand + Semantic SEO`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

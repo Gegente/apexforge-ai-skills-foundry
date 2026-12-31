@@ -1,17 +1,17 @@
 ---
 name: roblox-pbr-surfaceappearance-cinema-map-set-dressing-strict-qa-pipeline
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về PBR SurfaceAppearance & Cinema Map Set-Dressing (Roblox Video & VFX) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/director-cut, /impact-frame, /vfx-burst, /blender-gfx), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0831
+id: SKL-1631
 domain: Roblox Video & VFX
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/director-cut, /impact-frame, /vfx-burst, /blender-gfx]
 strict_mode: true
 ---
 
 # PBR SURFACEAPPEARANCE & CINEMA MAP SET-DRESSING — STRICT QA PIPELINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0831 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-1631 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Roblox Video & VFX** | Stack thực thi: `Roblox Studio + Luau Strict + Moon Animator 2 + Future Lighting + Blender 4.2 Cycles`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,17 +1,17 @@
 ---
 name: agents-guardrails-sandboxing-injection-defense-multi-layer-spec
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Guardrails, Sandboxing & Injection Defense (AI Agents & MCP) theo chuẩn Multi-Layer Spec. Tích hợp 4 siêu lệnh (/forge-skill, /build-mcp, /eval-agent, /rag-pipeline), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1729
+id: SKL-2979
 domain: AI Agents & MCP
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/forge-skill, /build-mcp, /eval-agent, /rag-pipeline]
 strict_mode: true
 ---
 
 # GUARDRAILS, SANDBOXING & INJECTION DEFENSE — MULTI-LAYER SPEC
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1729 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2979 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **AI Agents & MCP** | Stack thực thi: `Python FastMCP / TypeScript MCP SDK + google-genai + Vector RAG`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

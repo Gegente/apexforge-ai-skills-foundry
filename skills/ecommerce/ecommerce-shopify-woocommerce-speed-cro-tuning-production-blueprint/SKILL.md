@@ -1,17 +1,17 @@
 ---
 name: ecommerce-shopify-woocommerce-speed-cro-tuning-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Shopify / WooCommerce Speed & CRO Tuning (E-Commerce & SaaS) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/cro-audit, /pricing-tier, /checkout-flow, /winback-seq), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3055
+id: SKL-5095
 domain: E-Commerce & SaaS
 tier: APEX
-version: 6.0.0
+version: 8.0.0
 commands: [/cro-audit, /pricing-tier, /checkout-flow, /winback-seq]
 strict_mode: true
 ---
 
 # SHOPIFY / WOOCOMMERCE SPEED & CRO TUNING — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3055 | APEX TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5095 | APEX TIER | 100% OPEN)**
 > Lĩnh vực: **E-Commerce & SaaS** | Stack thực thi: `GA4 Funnels + Stripe/Shopify + A/B Conversion`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

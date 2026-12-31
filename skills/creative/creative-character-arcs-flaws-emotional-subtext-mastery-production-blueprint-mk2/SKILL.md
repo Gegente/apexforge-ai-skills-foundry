@@ -1,17 +1,17 @@
 ---
 name: creative-character-arcs-flaws-emotional-subtext-mastery-production-blueprint-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Character Arcs, Flaws & Emotional Subtext Mastery (Screenwriting & Worlds) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/write-script, /world-bible, /dialogue-punch, /plot-twist), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3596
+id: SKL-5946
 domain: Screenwriting & Worlds
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/write-script, /world-bible, /dialogue-punch, /plot-twist]
 strict_mode: true
 ---
 
 # CHARACTER ARCS, FLAWS & EMOTIONAL SUBTEXT MASTERY — PRODUCTION BLUEPRINT MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3596 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5946 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Screenwriting & Worlds** | Stack thực thi: `3-Act Beats + Fountain Format + Character Voice`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

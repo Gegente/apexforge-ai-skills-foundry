@@ -1,17 +1,17 @@
 ---
 name: data-python-polars-duckdb-high-speed-etl-pipeline-auto-scaling-core
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Python Polars & DuckDB High-Speed ETL Pipeline (Python & Data Ops) theo chuẩn Auto-Scaling Core. Tích hợp 4 siêu lệnh (/etl-fast, /auto-report, /sql-optimize, /extract-clean), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2527
+id: SKL-4237
 domain: Python & Data Ops
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/etl-fast, /auto-report, /sql-optimize, /extract-clean]
 strict_mode: true
 ---
 
 # PYTHON POLARS & DUCKDB HIGH-SPEED ETL PIPELINE — AUTO-SCALING CORE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2527 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4237 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Python & Data Ops** | Stack thực thi: `Python 3.12 + Polars + DuckDB + Pydantic + SQL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

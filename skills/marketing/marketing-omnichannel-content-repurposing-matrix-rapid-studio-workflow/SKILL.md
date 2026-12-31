@@ -1,17 +1,17 @@
 ---
 name: marketing-omnichannel-content-repurposing-matrix-rapid-studio-workflow
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Omnichannel Content Repurposing Matrix (Viral & Marketing) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/viral-hook, /yt-package, /sales-copy, /seo-cluster), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2631
+id: SKL-4421
 domain: Viral & Marketing
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/viral-hook, /yt-package, /sales-copy, /seo-cluster]
 strict_mode: true
 ---
 
 # OMNICHANNEL CONTENT REPURPOSING MATRIX — RAPID STUDIO WORKFLOW
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2631 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4421 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Viral & Marketing** | Stack thực thi: `Retention Curve Matrix + PAS/StoryBrand + Semantic SEO`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

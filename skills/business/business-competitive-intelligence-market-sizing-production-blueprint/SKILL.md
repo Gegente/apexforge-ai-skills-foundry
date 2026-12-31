@@ -1,17 +1,17 @@
 ---
 name: business-competitive-intelligence-market-sizing-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Competitive Intelligence & Market Sizing (Business, PRD & Ops) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/write-prd, /sop-builder, /pitch-narrative, /contract-review), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3373
+id: SKL-5623
 domain: Business, PRD & Ops
 tier: APEX
-version: 6.0.0
+version: 8.0.0
 commands: [/write-prd, /sop-builder, /pitch-narrative, /contract-review]
 strict_mode: true
 ---
 
 # COMPETITIVE INTELLIGENCE & MARKET SIZING — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3373 | APEX TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5623 | APEX TIER | 100% OPEN)**
 > Lĩnh vực: **Business, PRD & Ops** | Stack thực thi: `Pyramid Principle + RICE + OKR Trees + SOP Specs`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

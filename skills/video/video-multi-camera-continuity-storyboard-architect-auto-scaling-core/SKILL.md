@@ -1,17 +1,17 @@
 ---
 name: video-multi-camera-continuity-storyboard-architect-auto-scaling-core
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Multi-Camera Continuity & Storyboard Architect (AI Video & Cinema) theo chuẩn Auto-Scaling Core. Tích hợp 4 siêu lệnh (/shot-bible, /write-shots, /ffmpeg-master, /karaoke-ass), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0681
+id: SKL-1361
 domain: AI Video & Cinema
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/shot-bible, /write-shots, /ffmpeg-master, /karaoke-ass]
 strict_mode: true
 ---
 
 # MULTI-CAMERA CONTINUITY & STORYBOARD ARCHITECT — AUTO-SCALING CORE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0681 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-1361 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **AI Video & Cinema** | Stack thực thi: `Gemini Omni / Veo 3 / Kling / Sora + FFmpeg 7 + Loudnorm -14 LUFS + ASS Subtitles`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,17 +1,17 @@
 ---
 name: agents-codebase-deep-research-refactoring-agents-rapid-studio-workflow-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Codebase Deep-Research & Refactoring Agents (AI Agents & MCP) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/forge-skill, /build-mcp, /eval-agent, /rag-pipeline), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1847
+id: SKL-3097
 domain: AI Agents & MCP
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/forge-skill, /build-mcp, /eval-agent, /rag-pipeline]
 strict_mode: true
 ---
 
 # CODEBASE DEEP-RESEARCH & REFACTORING AGENTS — RAPID STUDIO WORKFLOW MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1847 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3097 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **AI Agents & MCP** | Stack thực thi: `Python FastMCP / TypeScript MCP SDK + google-genai + Vector RAG`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

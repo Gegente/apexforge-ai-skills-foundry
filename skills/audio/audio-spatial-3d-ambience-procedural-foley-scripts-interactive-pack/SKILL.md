@@ -1,17 +1,17 @@
 ---
 name: audio-spatial-3d-ambience-procedural-foley-scripts-interactive-pack
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Spatial 3D Ambience & Procedural Foley Scripts (Audio, Music & TTS) theo chuẩn Interactive Pack. Tích hợp 4 siêu lệnh (/master-vocal, /layer-sfx, /duck-bgm, /score-bpm), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2397
+id: SKL-4027
 domain: Audio, Music & TTS
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/master-vocal, /layer-sfx, /duck-bgm, /score-bpm]
 strict_mode: true
 ---
 
 # SPATIAL 3D AMBIENCE & PROCEDURAL FOLEY SCRIPTS — INTERACTIVE PACK
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2397 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4027 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Audio, Music & TTS** | Stack thực thi: `Gemini TTS / Lyria / ElevenLabs + FFmpeg Loudnorm`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

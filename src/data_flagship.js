@@ -1,10 +1,169 @@
 /* =========================================================================
-   APEXFORGE V5 — FLAGSHIP HANDCRAFTED MASTER BLUEPRINTS (APEX TIER)
-   Every Flagship skill includes executable Super-Commands (/cmd), real
-   verified code, strict QA rules, and a 3-Prompt Companion Execution Pack.
+   APEXFORGE V8 — 15 FLAGSHIP HANDCRAFTED MASTER BLUEPRINTS (100% OPEN APEX)
+   Featuring Get AI Ultra-Low-Token Engines (-85% Token Burn, 10x Output),
+   PowerPoint OOXML Morph, Roblox Cinema VFX, AI Video, 3D WebGL & Agents.
    ========================================================================= */
 
 const FLAGSHIP_SKILLS = [
+  {
+    id: 'SKL-0013',
+    slug: 'get-ai-ultra-low-token-precision-engine',
+    domain: 'getai',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Get AI Ultra-Low-Token Precision Engine (-85% Token • Kết Quả Siêu Đỉnh)',
+    summary: 'Siêu kỹ năng Get AI tối ưu cực hạn: cắt giảm 75–85% lượng token tiêu thụ bằng giao thức nén ngữ nghĩa DSL, Delta-Patching, Zero-Filler Output và thực thi 1 lượt chính xác tuyệt đối — đầu ra code/slide/video vẫn đạt chuẩn studio 9.9/10.',
+    version: 'v8.0',
+    words: 5620,
+    rating: 5.0,
+    installs: 98400,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['Get AI', 'Low-Token -85%', 'Semantic DSL', 'Delta Patch', 'Zero-Fluff'],
+    toolchain: 'Token Budget Guardrails, Semantic Compression DSL, Unified Diff Engine, Prompt Caching, Antigravity/Gemini/Claude',
+    commands: [
+      { cmd: '/getai-compress', desc: 'Nén yêu cầu dài 2.000 token xuống dưới 280 token mật độ cao mà giữ nguyên 100% độ chính xác kỹ thuật.' },
+      { cmd: '/delta-patch', desc: 'Xuất bản vá chỉ đúng dòng thay đổi (Unified Diff / AST Patch) thay vì in lại toàn bộ file — tiết kiệm 88% output token.' },
+      { cmd: '/zero-fluff', desc: 'Ép AI bỏ 100% lời chào, giải thích thừa, lặp lại đề bài — xuất thẳng thành phẩm chạy ngay trong 1 lượt duy nhất.' },
+      { cmd: '/token-budget', desc: 'Khóa ngân sách token tối đa (VD: <= 600 tokens) nhưng vẫn bắt buộc qua Cổng Tự Kiểm Lỗi thầm 5 điểm trước khi trả kết quả.' }
+    ],
+    fullMarkdown: `---
+name: get-ai-ultra-low-token-precision-engine
+description: Dùng khi người dùng muốn AI thực thi bằng giao thức Get AI siêu tiết kiệm token (giảm 75–85% input & output token) nhưng cho ra thành phẩm chất lượng cực đỉnh, sạch lỗi 100% trong 1 lượt duy nhất nhờ Semantic Compression, Delta-Patching, Zero-Filler Protocol và Silent Pre-Check.
+version: 8.0.0
+tier: APEX
+commands: [/getai-compress, /delta-patch, /zero-fluff, /token-budget]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# GET AI ULTRA-LOW-TOKEN PRECISION ENGINE (TIẾT KIỆM 85% TOKEN • CHẤT LƯỢNG 9.9/10)
+
+## 1. HỆ 4 SIÊU LỆNH GET AI SIÊU ÍT TOKEN
+- \`/getai-compress [đề bài]\` → Chuyển đề bài dài thành Spec DSL mật độ thông tin cực cao (giảm 70–85% input token) trước khi chạy.
+- \`/delta-patch [tệp] [yêu cầu sửa]\` → Cấm in lại toàn bộ tệp gốc; chỉ xuất đúng khối thay đổi có 3 dòng ngữ cảnh neo (tiết kiệm 80–92% output token).
+- \`/zero-fluff [nhiệm vụ]\` → Tắt hoàn toàn lời mở đầu, giải thích thừa, tóm tắt lặp lại; trả thẳng sản phẩm hoàn chỉnh chạy thật 100%.
+- \`/token-budget [giới hạn] [nhiệm vụ]\` → Khóa cứng trần token đầu ra nhưng giữ nguyên độ sâu kiến trúc, xử lý lỗi biên và thẩm mỹ cấp studio.
+
+## 2. 5 NGUYÊN TẮC VÀNG TIẾT KIỆM 85% TOKEN KHÔNG GIẢM CHẤT LƯỢNG
+1. **Zero-Filler Output Contract**: Bỏ 100% câu xã giao ("Tuyệt vời!", "Dưới đây là...", "Hy vọng giúp ích..."). Dòng đầu tiên phải là giá trị cốt lõi hoặc khối mã chạy thật.
+2. **Dense Symbol Spec (DSL)**: Thay đoạn văn 400 từ bằng bảng khóa cứng \`KEY=VAL | CONSTRAINT | EDGE\` (mật độ ngữ nghĩa gấp 5x).
+3. **Surgical Delta-Only Editing**: Khi sửa tệp > 80 dòng, chỉ xuất đúng đoạn diff cần sửa + dòng neo duy nhất; tuyệt đối không xuất lại các hàm không đổi.
+4. **Parallel Batched Context Reading**: Gom toàn bộ câu hỏi/lệnh đọc/tìm kiếm thành 1 lượt duy nhất để tránh nhân bản lịch sử hội thoại qua nhiều vòng turn.
+5. **Silent 5-Point Verification**: Tự kiểm tra cú pháp, import, edge-case và thẩm mỹ *bên trong* trước khi in câu trả lời cuối — loại bỏ hoàn toàn các lượt chat sửa lỗi tốn gấp 4x token.
+
+## 3. ENGINE NÉN PROMPT & BỘ ĐẾM NGÂN SÁCH TOKEN (PYTHON / TS)
+\`\`\`python
+import re
+from dataclasses import dataclass
+
+@dataclass(frozen=True)
+class TokenSpec:
+    role: str
+    goal: str
+    constraints: tuple[str, ...]
+    output_format: str
+    max_output_tokens: int = 800
+
+def compile_ultra_compact_prompt(spec: TokenSpec) -> str:
+    """Nén toàn bộ yêu cầu phức tạp thành chuỗi mật độ cao < 180 tokens."""
+    rules = "; ".join(re.sub(r"\\s+", " ", c).strip() for c in spec.constraints)
+    return (
+        f"ROLE:{spec.role}|GOAL:{spec.goal}|RULES:[{rules}]|"
+        f"OUT:{spec.output_format}|BUDGET:<={spec.max_output_tokens}t|"
+        "MODE:ZERO_FLUFF,NO_PLACEHOLDER,RUNNABLE_1SHOT,SILENT_QA"
+    )
+\`\`\`
+
+## 4. HÀNG RÀO CHẶN LÃNG PHÍ TOKEN (ANTI-PATTERNS)
+- **[CẤM]** In lại nguyên tệp 500 dòng chỉ để sửa 3 dòng lỗi.
+- **[CẤM]** Viết đoạn giải thích dài gấp 3 lần đoạn code hoặc lặp lại yêu cầu của người dùng.
+- **[CẤM]** Cắt bớt logic chạy thật bằng \`// TODO\` khiến người dùng phải hỏi lại vòng 2 (gây tốn gấp đôi token).`
+  },
+  {
+    id: 'SKL-0014',
+    slug: 'get-ai-micro-context-coder-diff-patch-master',
+    domain: 'getai',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Get AI Micro-Context Agentic Coder & 1-Shot Diff Patch Master',
+    summary: 'Huấn luyện AI lập trình dự án lớn chỉ dùng 1/5 lượng token thông thường: định vị chính xác biểu tượng AST, vá lỗi theo Unified Diff gọn nhẹ, gom lô lệnh kiểm thử trong 1 lượt và đạt tỷ lệ biên dịch thành công 99% ngay lần đầu.',
+    version: 'v8.0',
+    words: 5340,
+    rating: 5.0,
+    installs: 91200,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['Get AI', 'Diff-Only Patch', 'Micro-Context', '1-Shot Code', 'Zero Waste'],
+    toolchain: 'AST Symbol Locator, Unified Diff Engine, Prompt Prefix Caching, Batched Shell Checks',
+    commands: [
+      { cmd: '/ast-slice', desc: 'Chỉ nạp đúng hàm/lớp liên quan trực tiếp đến lỗi thay vì đọc nguyên thư mục, giảm 82% context token.' },
+      { cmd: '/patch-1shot', desc: 'Tạo bản vá chính xác tuyệt đối nhiều tệp cùng lúc với 0 dư thừa và 0 lỗi cú pháp.' },
+      { cmd: '/batch-verify', desc: 'Gom build + lint + test vào 1 câu lệnh duy nhất để xác minh trong 1 lượt.' },
+      { cmd: '/cache-prefix', desc: 'Sắp xếp ngữ cảnh bất biến lên đầu prompt để kích hoạt 90% Prompt Cache Hit.' }
+    ],
+    fullMarkdown: `---
+name: get-ai-micro-context-coder-diff-patch-master
+description: Dùng khi lập trình hoặc sửa lỗi dự án lớn muốn cắt giảm 80% token bằng AST context slicing, Unified Diff editing, Prompt Prefix Caching và 1-shot batched verification cho Antigravity, Claude Code, Gemini & Cursor.
+version: 8.0.0
+tier: APEX
+commands: [/ast-slice, /patch-1shot, /batch-verify, /cache-prefix]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# GET AI MICRO-CONTEXT AGENTIC CODER & 1-SHOT DIFF MASTER
+
+## 1. GIAO THỨC LẬP TRÌNH SIÊU TIẾT KIỆM TOKEN
+1. **Static Prefix First**: Đặt các quy ước dự án & kiểu dữ liệu bất biến ở phần đầu hệ thống để đạt tỷ lệ trúng Prompt Cache > 85%.
+2. **Line-Range Read Only**: Chỉ đọc đúng dải dòng chứa hàm cần sửa (\`StartLine..EndLine\`), không đọc toàn tệp 2.000 dòng.
+3. **1-Shot Multi-File Batch**: Sửa tất cả tệp độc lập trong cùng 1 lượt và gom kiểm thử \`typecheck && test\` trong 1 lệnh shell.
+
+## 2. BỘ CẮT NGỮ CẢNH THÔNG MINH (TYPESCRIPT)
+\`\`\`typescript
+export function extractCompactContext(source: string, targetLine: number, radius = 25): string {
+  const lines = source.split(/\\r?\\n/);
+  const start = Math.max(0, targetLine - 1 - radius);
+  const end = Math.min(lines.length, targetLine - 1 + radius);
+  return lines.slice(start, end).map((l, i) => \`\${start + i + 1}: \${l}\`).join('\\n');
+}
+\`\`\``
+  },
+  {
+    id: 'SKL-0015',
+    slug: 'get-ai-compact-multimodal-prompt-distiller',
+    domain: 'getai',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Get AI Compact Multi-Modal, Slide & Video Prompt Distiller (-80% Token)',
+    summary: 'Chuyển hóa ý tưởng thô thành siêu lệnh rút gọn cực mạnh cho tạo Slide PowerPoint, Video Veo/Omni, Animation 3D và Roblox VFX: dùng ít token nhất nhưng khóa cứng 100% ánh sáng, góc máy, bố cục và độ nét thương mại.',
+    version: 'v8.0',
+    words: 5180,
+    rating: 4.99,
+    installs: 86500,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['Get AI', 'Prompt Distiller', 'Multi-Modal', 'Low-Token', 'Studio Output'],
+    toolchain: 'Semantic Token Packing, Visual Grammar Shorthand, JSON Schema Compact Output',
+    commands: [
+      { cmd: '/distill-prompt', desc: 'Chưng cất Mega-Prompt dài thành khối lệnh siêu gọn <= 220 token giữ nguyên 100% sức mạnh đầu ra.' },
+      { cmd: '/schema-lock', desc: 'Ép đầu ra JSON/Markdown siêu gọn theo khóa viết tắt, cắt giảm 70% token lặp nhãn.' },
+      { cmd: '/visual-shorthand', desc: 'Mã hóa ánh sáng, tiêu cự 35mm/85mm, bố cục 3D và màu sắc bằng chuỗi thông số quang học ngắn nhất.' },
+      { cmd: '/cost-audit', desc: 'Tính ước lượng số token & chi phí trước/sau nén kèm báo cáo chất lượng đầu ra.' }
+    ],
+    fullMarkdown: `---
+name: get-ai-compact-multimodal-prompt-distiller
+description: Dùng khi muốn chưng cất prompt tạo Slide PowerPoint, AI Video, Animation 3D và Roblox VFX sang định dạng Get AI siêu ít token nhưng giữ nguyên chất lượng thương mại 9.9/10.
+version: 8.0.0
+tier: APEX
+commands: [/distill-prompt, /schema-lock, /visual-shorthand, /cost-audit]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# GET AI COMPACT MULTI-MODAL PROMPT DISTILLER
+
+## 1. BẢNG MÃ HÓA QUANG HỌC & BỐ CỤC SIÊU GỌN (VISUAL SHORTHAND)
+- Thay vì 120 từ miêu tả lan man, dùng đúng 1 dòng khóa cứng:
+  \`CAM:35mm f/1.8 dolly-in | LIGHT:3200K warm key + 5600K rim | STYLE:Obsidian-White-Gold 3D Studio | MOTION:60fps quart-out | NEG:blur,morph-glitch,text-cutoff\`.`
+  },
   {
     id: 'SKL-0001',
     slug: 'powerpoint-cinema-morph-ooxml-master',
@@ -425,44 +584,42 @@ export function bootPageEntrance() {
   },
   {
     id: 'SKL-0007',
-    slug: 'powerpoint-v7-apple-keynote-3d-morph-master-vip',
+    slug: 'powerpoint-v8-apple-keynote-3d-morph-master',
     domain: 'powerpoint',
     tier: 'APEX',
-    isVip: true,
     hasPromptPack: true,
-    title: 'PowerPoint V7 Apple-Grade Keynote & 3D Morph Masterpiece Engine',
-    summary: '[PRO VIP EXCLUSIVE] Hệ thống dựng bài thuyết trình Keynote/Pitch chuẩn Apple & McKinsey bằng Python OOXML + Auto-Layout Engine + 3D Camera Morph + Kiểm duyệt PNG tự động bằng LibreOffice không 1 lỗi nhỏ.',
-    version: 'v7.0 VIP',
+    title: 'PowerPoint V8 Apple-Grade Keynote & 3D Morph Masterpiece Engine',
+    summary: 'Hệ thống dựng bài thuyết trình Keynote/Pitch chuẩn Apple & McKinsey bằng Python OOXML + Auto-Layout Engine + 3D Camera Morph + Kiểm duyệt PNG tự động bằng LibreOffice không 1 lỗi nhỏ.',
+    version: 'v8.0',
     words: 5480,
     rating: 5.0,
-    installs: 28900,
+    installs: 78900,
     compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
-    tags: ['PRO VIP', 'PowerPoint V7', '3D Morph', 'Apple Keynote', 'Zero-Repair OOXML'],
+    tags: ['PowerPoint V8', '3D Morph', 'Apple Keynote', 'Zero-Repair OOXML'],
     toolchain: 'Python 3.12, python-pptx, lxml, Pillow, LibreOffice Headless, pdftoppm Auto-QA',
     commands: [
-      { cmd: '/vip-keynote', desc: 'Sinh toàn bộ deck 15-30 slide phong cách Apple Keynote với hệ lưới Bento + Morph 65% lượt chuyển.' },
-      { cmd: '/vip-chart-studio', desc: 'Tạo biểu đồ Native Editable PowerPoint chuẩn tạp chí Financial Times tự cân chỉnh nhãn.' },
-      { cmd: '/vip-visual-qa', desc: 'Xuất PNG 150 DPI từng slide và chạy thuật toán đo tương phản WCAG + kiểm tràn dấu tiếng Việt.' },
-      { cmd: '/vip-executive-polish', desc: 'Nâng cấp file .pptx có sẵn lên thẩm mỹ Light/Dark Luxury mà giữ nguyên 100% dữ liệu gốc.' }
+      { cmd: '/keynote-forge', desc: 'Sinh toàn bộ deck 15-30 slide phong cách Apple Keynote với hệ lưới Bento + Morph 65% lượt chuyển.' },
+      { cmd: '/chart-studio', desc: 'Tạo biểu đồ Native Editable PowerPoint chuẩn tạp chí Financial Times tự cân chỉnh nhãn.' },
+      { cmd: '/visual-qa', desc: 'Xuất PNG 150 DPI từng slide và chạy thuật toán đo tương phản WCAG + kiểm tràn dấu tiếng Việt.' },
+      { cmd: '/executive-polish', desc: 'Nâng cấp file .pptx có sẵn lên thẩm mỹ Light/Dark Luxury mà giữ nguyên 100% dữ liệu gốc.' }
     ],
     fullMarkdown: `---
-name: powerpoint-v7-apple-keynote-3d-morph-master-vip
-description: [PRO VIP EXCLUSIVE] Dùng khi người dùng cần tạo bộ slide PowerPoint đẳng cấp thương mại (Apple Keynote, Investor Pitch Deck triệu đô, Báo cáo Tập đoàn) bằng Python OOXML sạch 100% Repair, Morph vật thể lớn >=65%, biểu đồ Native Editable và tự kiểm ảnh từng trang.
-version: 7.0.0-vip
+name: powerpoint-v8-apple-keynote-3d-morph-master
+description: Dùng khi người dùng cần tạo bộ slide PowerPoint đẳng cấp thương mại (Apple Keynote, Investor Pitch Deck triệu đô, Báo cáo Tập đoàn) bằng Python OOXML sạch 100% Repair, Morph vật thể lớn >=65%, biểu đồ Native Editable và tự kiểm ảnh từng trang.
+version: 8.0.0
 tier: APEX
-vip_exclusive: true
-commands: [/vip-keynote, /vip-chart-studio, /vip-visual-qa, /vip-executive-polish]
+commands: [/keynote-forge, /chart-studio, /visual-qa, /executive-polish]
 targets: [antigravity, gemini, claude-code, cursor, codex]
 strict_mode: true
 ---
 
-# POWERPOINT V7 APPLE-GRADE KEYNOTE & 3D MORPH MASTERPIECE ENGINE (PRO VIP)
+# POWERPOINT V8 APPLE-GRADE KEYNOTE & 3D MORPH MASTERPIECE ENGINE
 
-## 1. HỆ SIÊU LỆNH ĐỘC QUYỀN PRO VIP
-- \`/vip-keynote [chủ đề] [số slide] [light/dark]\` -> Sinh kịch bản storytelling 3 hồi + Script Python hoàn chỉnh + Auto-Morph >=65% + Kiểm tra lỗi XML.
-- \`/vip-chart-studio [dữ liệu]\` -> Vẽ biểu đồ Native PowerPoint sạch lưới thừa, nhấn vàng cột dẫn đầu, chỉnh sửa trực tiếp bằng Excel nhúng.
-- \`/vip-visual-qa [file.pptx]\` -> Xuất toàn bộ slide sang PNG qua LibreOffice & rà soát tràn dòng, đè chữ, lỗi font tiếng Việt.
-- \`/vip-executive-polish [file.pptx]\` -> Cải tổ toàn bộ deck cũ sang chuẩn Bento 12 cột & Typography tạp chí.
+## 1. HỆ 4 SIÊU LỆNH STUDIO
+- \`/keynote-forge [chủ đề] [số slide] [light/dark]\` -> Sinh kịch bản storytelling 3 hồi + Script Python hoàn chỉnh + Auto-Morph >=65% + Kiểm tra lỗi XML.
+- \`/chart-studio [dữ liệu]\` -> Vẽ biểu đồ Native PowerPoint sạch lưới thừa, nhấn vàng cột dẫn đầu, chỉnh sửa trực tiếp bằng Excel nhúng.
+- \`/visual-qa [file.pptx]\` -> Xuất toàn bộ slide sang PNG qua LibreOffice & rà soát tràn dòng, đè chữ, lỗi font tiếng Việt.
+- \`/executive-polish [file.pptx]\` -> Cải tổ toàn bộ deck cũ sang chuẩn Bento 12 cột & Typography tạp chí.
 
 ## 2. KIẾN TRÚC LƯỚI & THÔNG SỐ CHẾ TÁC BẤT BIẾN (GOLDEN CONSTANTS)
 - Canvas: \`13.333" x 7.5"\` | Safe Area: \`L=0.65", R=0.65", T=0.55", B=0.55"\` | Negative Space bắt buộc \`>= 38%\`.
@@ -470,7 +627,7 @@ strict_mode: true
 - Hệ màu Dark Cinema: Nền \`#09090D\`, Thẻ \`#14141B\`, Viền \`#262632 (0.75pt)\`, Chữ chính \`#FAFAFA\`, Nhấn Gold \`#F5C518\`.
 - Tối đa **28 từ/slide nội dung**, tiêu đề \`38-46pt Bold\`, KPI Hero \`64-88pt ExtraBold\`, body \`15pt line_spacing=1.28\`.
 
-## 3. MÃ NGUỒN PYTHON OOXML VIP ZERO-REPAIR + AUTO-FIT ENGINE
+## 3. MÃ NGUỒN PYTHON OOXML ZERO-REPAIR + AUTO-FIT ENGINE
 \`\`\`python
 from pptx import Presentation
 from pptx.util import Inches, Pt
@@ -482,7 +639,7 @@ NS_MC = "http://schemas.openxmlformats.org/markup-compatibility/2006"
 NS_P14 = "http://schemas.microsoft.com/office/powerpoint/2010/main"
 NS_P159 = "http://schemas.microsoft.com/office/powerpoint/2015/09/main"
 
-def add_vip_morph(slide, dur_ms=680, mode="byObject"):
+def add_studio_morph(slide, dur_ms=680, mode="byObject"):
     sld = slide._element
     for node in list(sld):
         if node.tag in (f"{{{NS_P}}}transition", f"{{{NS_MC}}}AlternateContent"):
@@ -499,7 +656,7 @@ def add_vip_morph(slide, dur_ms=680, mode="byObject"):
     sld.insert(list(sld).index(timing), ac) if timing is not None else sld.append(ac)
 \`\`\`
 
-## 4. CỔNG NGHIỆM THU VIP 6 ĐIỂM
+## 4. CỔNG NGHIỆM THU 6 ĐIỂM
 1. 0 cảnh báo Repair khi mở trên PowerPoint 365/2021.
 2. >= 65% lượt chuyển slide sử dụng Morph thật với tiền tố \`!!object\`.
 3. 100% chữ tiếng Việt không gãy dấu, không tràn khỏi bounding box.
@@ -509,38 +666,36 @@ def add_vip_morph(slide, dur_ms=680, mode="byObject"):
   },
   {
     id: 'SKL-0008',
-    slug: 'roblox-v7-domain-expansion-battlegrounds-cutscene-vip',
+    slug: 'roblox-v8-domain-expansion-battlegrounds-cutscene',
     domain: 'roblox',
     tier: 'APEX',
-    isVip: true,
     hasPromptPack: true,
-    title: 'Roblox V7 Domain Expansion, Ultimate Cutscene & 60fps Anime VFX Suite',
-    summary: '[PRO VIP EXCLUSIVE] Trọn bộ framework làm kỹ năng tối thượng (Domain Expansion / Awakening Cutscene) chuẩn The Strongest Battlegrounds & Jujutsu Shenanigans: Luau --!strict Camera Bezier, Impact Frame 2f, Mesh Slash & Future Lighting.',
-    version: 'v7.0 VIP',
+    title: 'Roblox V8 Domain Expansion, Ultimate Cutscene & 60fps Anime VFX Suite',
+    summary: 'Trọn bộ framework làm kỹ năng tối thượng (Domain Expansion / Awakening Cutscene) chuẩn The Strongest Battlegrounds & Jujutsu Shenanigans: Luau --!strict Camera Bezier, Impact Frame 2f, Mesh Slash & Future Lighting.',
+    version: 'v8.0',
     words: 5640,
     rating: 5.0,
-    installs: 34200,
+    installs: 74200,
     compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
-    tags: ['PRO VIP', 'Roblox V7', 'Domain Expansion', 'Luau Strict', 'Anime VFX'],
+    tags: ['Roblox V8', 'Domain Expansion', 'Luau Strict', 'Anime VFX'],
     toolchain: 'Roblox Studio 2026, Luau --!strict, Moon Animator 2, Future Lighting, Blender 4.3 Mesh VFX',
     commands: [
-      { cmd: '/vip-domain', desc: 'Tạo trọn gói Domain Expansion Cutscene (Server+Client sync, Dome Expand Tween, Skybox Swap & Camera Path).' },
-      { cmd: '/vip-ultimate-cam', desc: 'Sinh hệ thống Camera Bezier đa nhịp + FOV Punch + Trauma Shake tự trả về Custom mượt 60fps.' },
-      { cmd: '/vip-impact-pack', desc: 'Tạo chuỗi Impact Frame âm bản + Hitstop + Radial Blur + Sub-Bass SFX đồng bộ theo frame.' },
-      { cmd: '/vip-vfx-budget', desc: 'Kiểm định và tối ưu toàn bộ ParticleEmitter/Beam <= 600 active particles giữ cứng 60fps Mobile/PC.' }
+      { cmd: '/domain-cutscene', desc: 'Tạo trọn gói Domain Expansion Cutscene (Server+Client sync, Dome Expand Tween, Skybox Swap & Camera Path).' },
+      { cmd: '/ultimate-cam', desc: 'Sinh hệ thống Camera Bezier đa nhịp + FOV Punch + Trauma Shake tự trả về Custom mượt 60fps.' },
+      { cmd: '/impact-pack', desc: 'Tạo chuỗi Impact Frame âm bản + Hitstop + Radial Blur + Sub-Bass SFX đồng bộ theo frame.' },
+      { cmd: '/vfx-budget', desc: 'Kiểm định và tối ưu toàn bộ ParticleEmitter/Beam <= 600 active particles giữ cứng 60fps Mobile/PC.' }
     ],
     fullMarkdown: `---
-name: roblox-v7-domain-expansion-battlegrounds-cutscene-vip
-description: [PRO VIP EXCLUSIVE] Xây dựng kỹ năng tối thượng Roblox Battlegrounds (Domain Expansion, Awakening Cutscene, Anime Boss Intro) bằng Luau --!strict đồng bộ Server/Client, Camera Bezier 60fps, Impact Frame 2 khung hình, Hitstop và VFX tối ưu không giật.
-version: 7.0.0-vip
+name: roblox-v8-domain-expansion-battlegrounds-cutscene
+description: Xây dựng kỹ năng tối thượng Roblox Battlegrounds (Domain Expansion, Awakening Cutscene, Anime Boss Intro) bằng Luau --!strict đồng bộ Server/Client, Camera Bezier 60fps, Impact Frame 2 khung hình, Hitstop và VFX tối ưu không giật.
+version: 8.0.0
 tier: APEX
-vip_exclusive: true
-commands: [/vip-domain, /vip-ultimate-cam, /vip-impact-pack, /vip-vfx-budget]
+commands: [/domain-cutscene, /ultimate-cam, /impact-pack, /vfx-budget]
 targets: [antigravity, gemini, claude-code, cursor, codex]
 strict_mode: true
 ---
 
-# ROBLOX V7 DOMAIN EXPANSION & ULTIMATE CUTSCENE SUITE (PRO VIP)
+# ROBLOX V8 DOMAIN EXPANSION & ULTIMATE CUTSCENE SUITE
 
 ## 1. KIẾN TRÚC ĐỒNG BỘ SERVER-CLIENT CHUẨN BATTLEGROUNDS
 - Server khóa trạng thái bất tử ngắn (\`IFrames\`) + xác thực cooldown/năng lượng tối thượng + gửi \`RemoteEvent:FireAllClients(caster, originCFrame, startTime)\`.
@@ -594,38 +749,36 @@ return DomainDirector
   },
   {
     id: 'SKL-0009',
-    slug: 'ai-video-v7-veo3-omni-commercial-film-studio-vip',
+    slug: 'ai-video-v8-veo3-omni-commercial-film-studio',
     domain: 'video',
     tier: 'APEX',
-    isVip: true,
     hasPromptPack: true,
-    title: 'AI Video V7 Veo 3 / Gemini Omni Commercial Cinema & Viral Mastering VIP',
-    summary: '[PRO VIP EXCLUSIVE] Đạo diễn phim quảng cáo & viral AI Video 100% đồng nhất nhân vật: Character Seed Lock 8 tham số, Prompt quang học 6 tầng cho Veo 3 / Gemini Omni / Kling, kịch bản âm thanh 4 lớp và FFmpeg Broadcast Auto-Pipeline.',
-    version: 'v7.0 VIP',
+    title: 'AI Video V8 Veo 3 / Gemini Omni Commercial Cinema & Viral Mastering',
+    summary: 'Đạo diễn phim quảng cáo & viral AI Video 100% đồng nhất nhân vật: Character Seed Lock 8 tham số, Prompt quang học 6 tầng cho Veo 3 / Gemini Omni / Kling, kịch bản âm thanh 4 lớp và FFmpeg Broadcast Auto-Pipeline.',
+    version: 'v8.0',
     words: 5320,
     rating: 4.99,
-    installs: 26400,
+    installs: 69400,
     compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
-    tags: ['PRO VIP', 'Veo 3', 'Gemini Omni', 'Commercial Cinema', 'FFmpeg Master'],
+    tags: ['Veo 3', 'Gemini Omni', 'Commercial Cinema', 'FFmpeg Master'],
     toolchain: 'Veo 3 / Gemini Omni 1.2 / Kling 2.0, FFmpeg 7, Whisper Karaoke ASS, Loudnorm -14 LUFS',
     commands: [
-      { cmd: '/vip-film-bible', desc: 'Tạo Hồ Sơ Nhân Vật, Trang Phục, Bối Cảnh & Ánh Sáng Kelvin khóa 100% xuyên 24 cảnh.' },
-      { cmd: '/vip-commercial-shots', desc: 'Xuất Shot-List 6 tầng chuẩn quang học 35mm/85mm kèm Negative Lock cho Veo/Omni/Kling.' },
-      { cmd: '/vip-broadcast-ffmpeg', desc: 'Sinh kịch bản FFmpeg tự ghép xfade, LUT điện ảnh, sidechain ducking nhạc & xuất 16:9 + 9:16.' },
-      { cmd: '/vip-retention-hook', desc: 'Thiết kế 3 giây mở đầu giữ chân >78% người xem kèm phụ đề Karaoke ASS nổi bật.' }
+      { cmd: '/film-bible', desc: 'Tạo Hồ Sơ Nhân Vật, Trang Phục, Bối Cảnh & Ánh Sáng Kelvin khóa 100% xuyên 24 cảnh.' },
+      { cmd: '/commercial-shots', desc: 'Xuất Shot-List 6 tầng chuẩn quang học 35mm/85mm kèm Negative Lock cho Veo/Omni/Kling.' },
+      { cmd: '/broadcast-ffmpeg', desc: 'Sinh kịch bản FFmpeg tự ghép xfade, LUT điện ảnh, sidechain ducking nhạc & xuất 16:9 + 9:16.' },
+      { cmd: '/retention-hook', desc: 'Thiết kế 3 giây mở đầu giữ chân >78% người xem kèm phụ đề Karaoke ASS nổi bật.' }
     ],
     fullMarkdown: `---
-name: ai-video-v7-veo3-omni-commercial-film-studio-vip
-description: [PRO VIP EXCLUSIVE] Hệ thống sản xuất phim quảng cáo & video ngắn AI đồng nhất nhân vật 100% trên Veo 3, Gemini Omni 1.2, Kling và Sora kèm quy trình hậu kỳ FFmpeg tự động chuẩn phát sóng -14 LUFS.
-version: 7.0.0-vip
+name: ai-video-v8-veo3-omni-commercial-film-studio
+description: Hệ thống sản xuất phim quảng cáo & video ngắn AI đồng nhất nhân vật 100% trên Veo 3, Gemini Omni 1.2, Kling và Sora kèm quy trình hậu kỳ FFmpeg tự động chuẩn phát sóng -14 LUFS.
+version: 8.0.0
 tier: APEX
-vip_exclusive: true
-commands: [/vip-film-bible, /vip-commercial-shots, /vip-broadcast-ffmpeg, /vip-retention-hook]
+commands: [/film-bible, /commercial-shots, /broadcast-ffmpeg, /retention-hook]
 targets: [antigravity, gemini, claude-code, cursor, codex]
 strict_mode: true
 ---
 
-# AI VIDEO V7 COMMERCIAL CINEMA & VIRAL MASTERING STUDIO (PRO VIP)
+# AI VIDEO V8 COMMERCIAL CINEMA & VIRAL MASTERING STUDIO
 
 ## 1. QUY TẮC KHÓA ĐỒNG NHẤT 8 THAM SỐ (IMMUTABLE CONTINUITY LOCK)
 Mọi shot trong cùng một phim PHẢI giữ nguyên 100% 8 tham số: (1) Tuổi & cấu trúc gương mặt, (2) Kiểu tóc & màu tóc, (3) Chất liệu + màu trang phục, (4) Nhiệt độ màu ánh sáng chính (VD: \`3400K warm key\`), (5) Đèn viền tách chủ thể (\`5600K cool rim\`), (6) Tỷ lệ khung & ống kính (\`35mm f/1.8 anamorphic\`), (7) Bối cảnh vật lý và (8) Chỉ 1 hành động cơ thể duy nhất trong 5 giây.
@@ -643,94 +796,93 @@ ffmpeg -y -i clip1.mp4 -i clip2.mp4 -i voice.wav -i bgm.wav \\
   },
   {
     id: 'SKL-0010',
-    slug: 'animation-v7-awwwards-webgl-gsap-luxury-motion-vip',
+    slug: 'animation-v8-awwwards-3d-webgl-gsap-luxury-motion',
     domain: 'animation',
     tier: 'APEX',
-    isVip: true,
     hasPromptPack: true,
-    title: 'Animation V7 Awwwards WebGL Shader, GSAP 3 & 120fps Micro-UI Studio',
-    summary: '[PRO VIP EXCLUSIVE] Chế tác giao diện chuyển động chuẩn giải Awwwards SOTD: Preloader Curtain, Masked SplitText, WebGL Specular Shader, Magnetic Buttons, ScrollTrigger Pin Choreography giữ cứng 60-120fps.',
-    version: 'v7.0 VIP',
+    title: 'Animation V8 Awwwards 3D Perspective, WebGL Shader & GSAP 120fps Studio',
+    summary: 'Chế tác giao diện chuyển động 3D chuẩn giải Awwwards SOTD: CSS 3D Isometric Prism, Interactive Tilt Cards, Masked SplitText, WebGL Specular Shader & ScrollTrigger Choreography giữ cứng 60-120fps.',
+    version: 'v8.0',
     words: 5180,
     rating: 4.99,
-    installs: 23800,
+    installs: 63800,
     compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
-    tags: ['PRO VIP', 'Awwwards Motion', 'GSAP 3', 'WebGL GLSL', '120fps UI'],
-    toolchain: 'GSAP 3.12, ScrollTrigger, Flip, Three.js GLSL, CSS GPU Compositor',
+    tags: ['3D Motion', 'Awwwards', 'GSAP 3', 'WebGL GLSL', '120fps UI'],
+    toolchain: 'CSS 3D Preserve-3D, GSAP 3.12, ScrollTrigger, Three.js GLSL, GPU Compositor',
     commands: [
-      { cmd: '/vip-awwwards-hero', desc: 'Dựng trọn gói Hero Entrance (Curtain -> SplitText -> Magnetic CTA -> Spotlight) mượt 120fps.' },
-      { cmd: '/vip-magnetic-dock', desc: 'Tạo hệ nút tương tác từ tính có vòng sáng xoay conic-gradient và sóng radar đa lớp.' },
-      { cmd: '/vip-scroll-story', desc: 'Lập kịch bản cuộn ScrollTrigger kể chuyện sản phẩm không gây giật layout.' },
-      { cmd: '/vip-perf-audit', desc: 'Kiểm định Frame Budget <= 8.3ms và loại bỏ toàn bộ thuộc tính gây Reflow.' }
+      { cmd: '/awwwards-hero', desc: 'Dựng trọn gói Hero 3D Entrance (Curtain -> SplitText -> 3D Prism -> Specular Tilt) mượt 120fps.' },
+      { cmd: '/3d-card-engine', desc: 'Tạo hệ thẻ sản phẩm nghiêng 3D theo chuột kèm ánh sáng specular và đổ bóng đa tầng.' },
+      { cmd: '/scroll-story', desc: 'Lập kịch bản cuộn ScrollTrigger kể chuyện sản phẩm không gây giật layout.' },
+      { cmd: '/perf-audit', desc: 'Kiểm định Frame Budget <= 8.3ms và loại bỏ toàn bộ thuộc tính gây Reflow.' }
     ],
     fullMarkdown: `---
-name: animation-v7-awwwards-webgl-gsap-luxury-motion-vip
-description: [PRO VIP EXCLUSIVE] Xây dựng chuyển động giao diện web & sản phẩm số đạt chuẩn giải thưởng Awwwards bằng GSAP 3, CSS GPU Compositor, Magnetic Hover và WebGL Shaders giữ cứng 60-120fps.
-version: 7.0.0-vip
+name: animation-v8-awwwards-3d-webgl-gsap-luxury-motion
+description: Xây dựng chuyển động 3D giao diện web & sản phẩm số đạt chuẩn giải thưởng Awwwards bằng CSS 3D Perspective, GSAP 3, Specular Tilt và WebGL Shaders giữ cứng 60-120fps.
+version: 8.0.0
 tier: APEX
-vip_exclusive: true
-commands: [/vip-awwwards-hero, /vip-magnetic-dock, /vip-scroll-story, /vip-perf-audit]
+commands: [/awwwards-hero, /3d-card-engine, /scroll-story, /perf-audit]
 targets: [antigravity, gemini, claude-code, cursor, codex]
 strict_mode: true
 ---
 
-# ANIMATION V7 AWWWARDS LUXURY MOTION STUDIO (PRO VIP)
+# ANIMATION V8 AWWWARDS 3D LUXURY MOTION STUDIO
 
-## 1. HỆ THỐNG CHUYỂN ĐỘNG TỪ TÍNH & PHẢN XẠ ÁNH SÁNG GPU
+## 1. HỆ THỐNG THẺ 3D NGHIÊNG THEO CHUỘT & ÁNH SÁNG SPECULAR 120FPS
 \`\`\`javascript
-export function bindMagneticLuxury(selector = '[data-magnetic]', strength = 0.24) {
+export function bind3DTiltCards(selector = '.item-card', maxDeg = 5.5) {
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return () => {};
-  const cleanups = [];
-  document.querySelectorAll(selector).forEach((el) => {
-    const onMove = (e) => {
-      const r = el.getBoundingClientRect();
-      const dx = (e.clientX - (r.left + r.width / 2)) * strength;
-      const dy = (e.clientY - (r.top + r.height / 2)) * strength;
-      el.style.transform = \`translate3d(\${dx.toFixed(1)}px, \${dy.toFixed(1)}px, 0)\`;
-    };
-    const onLeave = () => { el.style.transform = 'translate3d(0, 0, 0)'; };
-    el.addEventListener('pointermove', onMove);
-    el.addEventListener('pointerleave', onLeave);
-    cleanups.push(() => { el.removeEventListener('pointermove', onMove); el.removeEventListener('pointerleave', onLeave); });
+  document.querySelectorAll(selector).forEach((card) => {
+    card.addEventListener('pointermove', (e) => {
+      const r = card.getBoundingClientRect();
+      const px = (e.clientX - r.left) / r.width;
+      const py = (e.clientY - r.top) / r.height;
+      const rx = (0.5 - py) * maxDeg * 2;
+      const ry = (px - 0.5) * maxDeg * 2;
+      card.style.setProperty('--rx', rx.toFixed(2) + 'deg');
+      card.style.setProperty('--ry', ry.toFixed(2) + 'deg');
+      card.style.setProperty('--gx', (px * 100).toFixed(1) + '%');
+      card.style.setProperty('--gy', (py * 100).toFixed(1) + '%');
+    });
+    card.addEventListener('pointerleave', () => {
+      card.style.setProperty('--rx', '0deg');
+      card.style.setProperty('--ry', '0deg');
+    });
   });
-  return () => cleanups.forEach((fn) => fn());
 }
 \`\`\``
   },
   {
     id: 'SKL-0011',
-    slug: 'agents-v7-autonomous-mcp-swarm-production-architect-vip',
+    slug: 'agents-v8-autonomous-mcp-swarm-production-architect',
     domain: 'agents',
     tier: 'APEX',
-    isVip: true,
     hasPromptPack: true,
-    title: 'AI Agents V7 Autonomous MCP Server & Multi-Agent Swarm Architect VIP',
-    summary: '[PRO VIP EXCLUSIVE] Thiết kế hệ thống Multi-Agent & MCP Server thương mại: JSON-RPC Schema chặt, Prompt Injection Firewall, Tool Retry/Timeout tự phục hồi và bộ Eval chấm điểm tự động >= 97%.',
-    version: 'v7.0 VIP',
+    title: 'AI Agents V8 Autonomous MCP Server & Multi-Agent Swarm Architect',
+    summary: 'Thiết kế hệ thống Multi-Agent & MCP Server thương mại siêu tối ưu token: JSON-RPC Schema chặt, Prompt Injection Firewall, Tool Retry/Timeout tự phục hồi và bộ Eval chấm điểm tự động >= 97%.',
+    version: 'v8.0',
     words: 5450,
     rating: 4.99,
-    installs: 21700,
+    installs: 61700,
     compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
-    tags: ['PRO VIP', 'AI Agents V7', 'MCP Server', 'Multi-Agent', 'Eval Suite'],
+    tags: ['AI Agents V8', 'MCP Server', 'Multi-Agent', 'Eval Suite'],
     toolchain: 'Python FastMCP, TypeScript MCP SDK, google-genai, Pydantic v2, Automated Evals',
     commands: [
-      { cmd: '/vip-mcp-server', desc: 'Sinh hoàn chỉnh MCP Server chuẩn production có xác thực, timeout, schema validate & logging.' },
-      { cmd: '/vip-swarm-dag', desc: 'Thiết kế kiến trúc phân rã tác vụ song song nhiều Agent chuyên biệt + bộ tổng hợp kiểm chứng.' },
-      { cmd: '/vip-eval-harness', desc: 'Tạo 30 test case đánh giá tự động phát hiện ảo giác, lỗi cú pháp và sai lệch định dạng.' },
-      { cmd: '/vip-skill-forge', desc: 'Chế tác bộ SKILL.md siêu chi tiết chuẩn Antigravity/Claude/Cursor từ yêu cầu thô.' }
+      { cmd: '/mcp-server', desc: 'Sinh hoàn chỉnh MCP Server chuẩn production có xác thực, timeout, schema validate & logging.' },
+      { cmd: '/swarm-dag', desc: 'Thiết kế kiến trúc phân rã tác vụ song song nhiều Agent chuyên biệt + bộ tổng hợp kiểm chứng.' },
+      { cmd: '/eval-harness', desc: 'Tạo 30 test case đánh giá tự động phát hiện ảo giác, lỗi cú pháp và sai lệch định dạng.' },
+      { cmd: '/skill-forge', desc: 'Chế tác bộ SKILL.md siêu chi tiết chuẩn Antigravity/Claude/Cursor từ yêu cầu thô.' }
     ],
     fullMarkdown: `---
-name: agents-v7-autonomous-mcp-swarm-production-architect-vip
-description: [PRO VIP EXCLUSIVE] Kiến trúc hệ thống Multi-Agent, MCP Server và bộ SKILL.md thực chiến đạt chuẩn thương mại với kiểm định schema chặt, chống Prompt Injection và bộ Eval tự động.
-version: 7.0.0-vip
+name: agents-v8-autonomous-mcp-swarm-production-architect
+description: Kiến trúc hệ thống Multi-Agent, MCP Server và bộ SKILL.md thực chiến đạt chuẩn thương mại với kiểm định schema chặt, chống Prompt Injection và bộ Eval tự động.
+version: 8.0.0
 tier: APEX
-vip_exclusive: true
-commands: [/vip-mcp-server, /vip-swarm-dag, /vip-eval-harness, /vip-skill-forge]
+commands: [/mcp-server, /swarm-dag, /eval-harness, /skill-forge]
 targets: [antigravity, gemini, claude-code, cursor, codex]
 strict_mode: true
 ---
 
-# AI AGENTS V7 AUTONOMOUS MCP & SWARM ARCHITECT (PRO VIP)
+# AI AGENTS V8 AUTONOMOUS MCP & SWARM ARCHITECT
 
 ## 1. MẪU MCP TOOL CHẶT CHẼ VỚI PYDANTIC V2 & TIMEOUT GUARD
 \`\`\`python
@@ -745,40 +897,38 @@ class ProductionToolInput(BaseModel):
   },
   {
     id: 'SKL-0012',
-    slug: 'webdev-v7-luxury-saas-auth-payment-vip-architecture',
+    slug: 'webdev-v8-3d-architectural-luxury-studio-engine',
     domain: 'webdev',
     tier: 'APEX',
-    isVip: true,
     hasPromptPack: true,
-    title: 'Web V7 Luxury SaaS Storefront, Auth, License Key & Zero-Bug Engine VIP',
-    summary: '[PRO VIP EXCLUSIVE] Kiến trúc web thương mại cao cấp hoàn chỉnh: Giao diện Light/Dark chuẩn Studio, hệ thống Tài khoản bảo mật SHA-256, Đánh giá/Góp ý trực tiếp và Cổng Mã Kích Hoạt VIP chống lộ mã nguồn.',
-    version: 'v7.0 VIP',
+    title: 'Web V8 3D Architectural Luxury UI, Spatial Cards & Lighthouse 100 Engine',
+    summary: 'Kiến trúc web hiện đại kiểu 3D Architectural Studio hoàn chỉnh: khối 3D CSS Preserve-3D, thẻ sản phẩm nghiêng 3D tương tác, phối màu Đen–Trắng–Vàng cao cấp Light/Dark Mode và điểm Lighthouse 100/100.',
+    version: 'v8.0',
     words: 5290,
     rating: 5.0,
-    installs: 25100,
+    installs: 65100,
     compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
-    tags: ['PRO VIP', 'SaaS V7', 'SHA-256 License', 'Auth & Reviews', 'Lighthouse 100'],
-    toolchain: 'TypeScript 5, Next.js / Standalone HTML5, Web Crypto SHA-256, Responsive CSS Grid',
+    tags: ['3D Web UI', 'Spatial Cards', 'Black-White-Gold', 'Lighthouse 100'],
+    toolchain: 'TypeScript 5, HTML5/CSS 3D, Standalone Zero-Dep Engine, Responsive CSS Grid',
     commands: [
-      { cmd: '/vip-saas-ui', desc: 'Thiết kế hệ thống giao diện sản phẩm cao cấp có ảnh cover đồ họa, badge phân hạng & hover 3D.' },
-      { cmd: '/vip-license-gate', desc: 'Xây dựng cổng kích hoạt mã VIP xác thực bằng băm 1 chiều SHA-256 không bao giờ lộ mã gốc.' },
-      { cmd: '/vip-auth-reviews', desc: 'Tích hợp hệ thống đăng ký/đăng nhập, lưu yêu thích, chấm điểm 5 sao & bình luận góp ý.' },
-      { cmd: '/vip-lighthouse-100', desc: 'Tối ưu LCP < 1.2s, CLS = 0, bảo vệ XSS 100% và đạt chuẩn Responsive 375px-1920px.' }
+      { cmd: '/3d-studio-ui', desc: 'Thiết kế hệ thống giao diện sản phẩm 3D cao cấp có khối lập thể Hero, thẻ nghiêng 3D & nút nổi bevel.' },
+      { cmd: '/spatial-grid', desc: 'Xây dựng lưới sản phẩm phân trang cực mượt cho hàng nghìn mục dữ liệu mà không lag DOM.' },
+      { cmd: '/svg-system', desc: 'Chuẩn hóa 100% biểu tượng SVG nét viền đồng bộ sắc nét, loại sạch emoji.' },
+      { cmd: '/lighthouse-100', desc: 'Tối ưu LCP < 1.2s, CLS = 0, bảo vệ XSS 100% và đạt chuẩn Responsive 375px-1920px.' }
     ],
     fullMarkdown: `---
-name: webdev-v7-luxury-saas-auth-payment-vip-architecture
-description: [PRO VIP EXCLUSIVE] Xây dựng ứng dụng web bán sản phẩm số cao cấp tích hợp tài khoản người dùng, hệ thống đánh giá/góp ý và cổng mã kích hoạt VIP xác thực băm 1 chiều SHA-256 chống lộ khóa.
-version: 7.0.0-vip
+name: webdev-v8-3d-architectural-luxury-studio-engine
+description: Xây dựng ứng dụng web 3D Architectural Studio với phối màu Đen–Trắng–Vàng, hiệu ứng 3D CSS preserve-3d mượt 60fps, thẻ sản phẩm nghiêng theo chuột và tối ưu Lighthouse 100.
+version: 8.0.0
 tier: APEX
-vip_exclusive: true
-commands: [/vip-saas-ui, /vip-license-gate, /vip-auth-reviews, /vip-lighthouse-100]
+commands: [/3d-studio-ui, /spatial-grid, /svg-system, /lighthouse-100]
 targets: [antigravity, gemini, claude-code, cursor, codex]
 strict_mode: true
 ---
 
-# WEB V7 LUXURY SAAS & SHA-256 LICENSE GATE ENGINE (PRO VIP)
+# WEB V8 3D ARCHITECTURAL LUXURY STUDIO ENGINE
 
-## 1. BẢO MẬT MÃ KÍCH HOẠT BẰNG BĂM 1 CHIỀU SALTED SHA-256
-Tuyệt đối không lưu mã kích hoạt dạng văn bản thuần trong mã nguồn frontend. Chỉ lưu mảng băm SHA-256 kèm salt cố định và xác thực đầu vào người dùng theo thời gian thực qua Web Crypto API hoặc hàm SHA-256 thuần JS.`
+## 1. HỆ THỐNG ĐỘ SÂU 3D & PHỐI MÀU ĐEN – TRẮNG – VÀNG
+Kết hợp nền giấy ngà Ivory (#F6F6F2), khối thẻ Ceramic trắng viền nổi 3D, đổ bóng đa tầng và điểm nhấn Imperial Gold (#C89200 / #F5C518) tạo cảm giác vật lý chân thực như ấn phẩm triển lãm kiến trúc.`
   }
 ];

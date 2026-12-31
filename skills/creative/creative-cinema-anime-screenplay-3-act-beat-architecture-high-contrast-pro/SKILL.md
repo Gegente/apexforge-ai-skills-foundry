@@ -1,17 +1,17 @@
 ---
 name: creative-cinema-anime-screenplay-3-act-beat-architecture-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Cinema & Anime Screenplay 3-Act Beat Architecture (Screenwriting & Worlds) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/write-script, /world-bible, /dialogue-punch, /plot-twist), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3569
+id: SKL-5919
 domain: Screenwriting & Worlds
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/write-script, /world-bible, /dialogue-punch, /plot-twist]
 strict_mode: true
 ---
 
 # CINEMA & ANIME SCREENPLAY 3-ACT BEAT ARCHITECTURE — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3569 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5919 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Screenwriting & Worlds** | Stack thực thi: `3-Act Beats + Fountain Format + Character Voice`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

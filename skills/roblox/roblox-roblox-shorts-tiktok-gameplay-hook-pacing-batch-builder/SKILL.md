@@ -1,17 +1,17 @@
 ---
 name: roblox-roblox-shorts-tiktok-gameplay-hook-pacing-batch-builder
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Roblox Shorts/TikTok Gameplay Hook & Pacing (Roblox Video & VFX) theo chuẩn Batch Builder. Tích hợp 4 siêu lệnh (/director-cut, /impact-frame, /vfx-burst, /blender-gfx), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0993
+id: SKL-1793
 domain: Roblox Video & VFX
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/director-cut, /impact-frame, /vfx-burst, /blender-gfx]
 strict_mode: true
 ---
 
 # ROBLOX SHORTS/TIKTOK GAMEPLAY HOOK & PACING — BATCH BUILDER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0993 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-1793 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Roblox Video & VFX** | Stack thực thi: `Roblox Studio + Luau Strict + Moon Animator 2 + Future Lighting + Blender 4.2 Cycles`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

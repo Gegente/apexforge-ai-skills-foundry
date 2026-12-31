@@ -1,17 +1,17 @@
 ---
 name: business-executive-prd-rfc-product-roadmap-authoring-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Executive PRD, RFC & Product Roadmap Authoring (Business, PRD & Ops) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/write-prd, /sop-builder, /pitch-narrative, /contract-review), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3419
+id: SKL-5669
 domain: Business, PRD & Ops
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/write-prd, /sop-builder, /pitch-narrative, /contract-review]
 strict_mode: true
 ---
 
 # EXECUTIVE PRD, RFC & PRODUCT ROADMAP AUTHORING — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3419 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5669 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Business, PRD & Ops** | Stack thực thi: `Pyramid Principle + RICE + OKR Trees + SOP Specs`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,17 +1,17 @@
 ---
 name: devops-observability-opentelemetry-structured-logs-batch-builder
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Observability, OpenTelemetry & Structured Logs (DevOps & Cloud) theo chuẩn Batch Builder. Tích hợp 4 siêu lệnh (/docker-slim, /ci-deploy, /ps1-automate, /cloud-iac), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2818
+id: SKL-4678
 domain: DevOps & Cloud
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/docker-slim, /ci-deploy, /ps1-automate, /cloud-iac]
 strict_mode: true
 ---
 
 # OBSERVABILITY, OPENTELEMETRY & STRUCTURED LOGS — BATCH BUILDER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2818 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4678 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **DevOps & Cloud** | Stack thực thi: `Docker + GitHub Actions + Terraform + Cloudflare/Vercel`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

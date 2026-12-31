@@ -1,17 +1,17 @@
 ---
 name: audio-dynamic-audio-ducking-multi-track-mixing-interactive-pack
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Dynamic Audio Ducking & Multi-Track Mixing (Audio, Music & TTS) theo chuẩn Interactive Pack. Tích hợp 4 siêu lệnh (/master-vocal, /layer-sfx, /duck-bgm, /score-bpm), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2396
+id: SKL-4026
 domain: Audio, Music & TTS
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/master-vocal, /layer-sfx, /duck-bgm, /score-bpm]
 strict_mode: true
 ---
 
 # DYNAMIC AUDIO DUCKING & MULTI-TRACK MIXING — INTERACTIVE PACK
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2396 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4026 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Audio, Music & TTS** | Stack thực thi: `Gemini TTS / Lyria / ElevenLabs + FFmpeg Loudnorm`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

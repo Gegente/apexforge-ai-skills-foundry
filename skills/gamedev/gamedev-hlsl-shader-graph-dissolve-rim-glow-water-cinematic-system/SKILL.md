@@ -1,17 +1,17 @@
 ---
 name: gamedev-hlsl-shader-graph-dissolve-rim-glow-water-cinematic-system
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về HLSL Shader Graph Dissolve, Rim Glow & Water (Game Dev Engines) theo chuẩn Cinematic System. Tích hợp 4 siêu lệnh (/combat-fsm, /pool-system, /shader-fx, /netcode-sync), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2099
+id: SKL-3569
 domain: Game Dev Engines
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/combat-fsm, /pool-system, /shader-fx, /netcode-sync]
 strict_mode: true
 ---
 
 # HLSL SHADER GRAPH DISSOLVE, RIM GLOW & WATER — CINEMATIC SYSTEM
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2099 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3569 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Game Dev Engines** | Stack thực thi: `Unity 6 C# / Unreal Engine 5.4 / Godot 4.3 + HLSL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,17 +1,17 @@
 ---
 name: data-interactive-plotly-streamlit-analytics-dashboards-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Interactive Plotly/Streamlit Analytics Dashboards (Python & Data Ops) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/etl-fast, /auto-report, /sql-optimize, /extract-clean), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2474
+id: SKL-4184
 domain: Python & Data Ops
 tier: APEX
-version: 6.0.0
+version: 8.0.0
 commands: [/etl-fast, /auto-report, /sql-optimize, /extract-clean]
 strict_mode: true
 ---
 
 # INTERACTIVE PLOTLY/STREAMLIT ANALYTICS DASHBOARDS — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2474 | APEX TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4184 | APEX TIER | 100% OPEN)**
 > Lĩnh vực: **Python & Data Ops** | Stack thực thi: `Python 3.12 + Polars + DuckDB + Pydantic + SQL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

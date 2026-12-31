@@ -1,17 +1,17 @@
 ---
 name: mobile-kotlin-jetpack-compose-modern-architecture-director-edition
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Kotlin Jetpack Compose Modern Architecture (Mobile Engineering) theo chuẩn Director Edition. Tích hợp 4 siêu lệnh (/flutter-120, /native-ux, /offline-sync, /store-release), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3031
+id: SKL-5011
 domain: Mobile Engineering
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/flutter-120, /native-ux, /offline-sync, /store-release]
 strict_mode: true
 ---
 
 # KOTLIN JETPACK COMPOSE MODERN ARCHITECTURE — DIRECTOR EDITION
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3031 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5011 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Mobile Engineering** | Stack thực thi: `Flutter 3 + React Native Reanimated + SwiftUI + Compose`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

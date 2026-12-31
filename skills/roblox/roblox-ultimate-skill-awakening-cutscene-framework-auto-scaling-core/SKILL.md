@@ -1,17 +1,17 @@
 ---
 name: roblox-ultimate-skill-awakening-cutscene-framework-auto-scaling-core
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Ultimate Skill Awakening Cutscene Framework (Roblox Video & VFX) theo chuẩn Auto-Scaling Core. Tích hợp 4 siêu lệnh (/director-cut, /impact-frame, /vfx-burst, /blender-gfx), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0950
+id: SKL-1750
 domain: Roblox Video & VFX
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/director-cut, /impact-frame, /vfx-burst, /blender-gfx]
 strict_mode: true
 ---
 
 # ULTIMATE SKILL AWAKENING CUTSCENE FRAMEWORK — AUTO-SCALING CORE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0950 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-1750 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Roblox Video & VFX** | Stack thực thi: `Roblox Studio + Luau Strict + Moon Animator 2 + Future Lighting + Blender 4.2 Cycles`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

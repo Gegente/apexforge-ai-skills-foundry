@@ -1,17 +1,17 @@
 ---
 name: image-consistent-character-sheet-multi-angle-turnaround-interactive-pack
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Consistent Character Sheet & Multi-Angle Turnaround (AI Image & Branding) theo chuẩn Interactive Pack. Tích hợp 4 siêu lệnh (/concept-sheet, /thumb-ctr, /studio-shot, /brand-pack), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2252
+id: SKL-3812
 domain: AI Image & Branding
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/concept-sheet, /thumb-ctr, /studio-shot, /brand-pack]
 strict_mode: true
 ---
 
 # CONSISTENT CHARACTER SHEET & MULTI-ANGLE TURNAROUND — INTERACTIVE PACK
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2252 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3812 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **AI Image & Branding** | Stack thực thi: `Nano Banana / Imagen 4 / Flux Pro / Midjourney`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,17 +1,17 @@
 ---
 name: data-resilient-structured-data-extraction-cleaning-rapid-studio-workflow-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Resilient Structured Data Extraction & Cleaning (Python & Data Ops) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/etl-fast, /auto-report, /sql-optimize, /extract-clean), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2587
+id: SKL-4297
 domain: Python & Data Ops
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/etl-fast, /auto-report, /sql-optimize, /extract-clean]
 strict_mode: true
 ---
 
 # RESILIENT STRUCTURED DATA EXTRACTION & CLEANING — RAPID STUDIO WORKFLOW MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2587 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4297 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Python & Data Ops** | Stack thực thi: `Python 3.12 + Polars + DuckDB + Pydantic + SQL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

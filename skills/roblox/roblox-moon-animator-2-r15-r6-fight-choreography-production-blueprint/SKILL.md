@@ -1,17 +1,17 @@
 ---
 name: roblox-moon-animator-2-r15-r6-fight-choreography-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Moon Animator 2 & R15/R6 Fight Choreography (Roblox Video & VFX) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/director-cut, /impact-frame, /vfx-burst, /blender-gfx), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0802
+id: SKL-1602
 domain: Roblox Video & VFX
 tier: APEX
-version: 6.0.0
+version: 8.0.0
 commands: [/director-cut, /impact-frame, /vfx-burst, /blender-gfx]
 strict_mode: true
 ---
 
 # MOON ANIMATOR 2 & R15/R6 FIGHT CHOREOGRAPHY — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0802 | APEX TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-1602 | APEX TIER | 100% OPEN)**
 > Lĩnh vực: **Roblox Video & VFX** | Stack thực thi: `Roblox Studio + Luau Strict + Moon Animator 2 + Future Lighting + Blender 4.2 Cycles`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

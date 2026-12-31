@@ -1,17 +1,17 @@
 ---
 name: powerpoint-glassmorphism-scrim-luxury-dark-deck-rapid-studio-workflow
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Glassmorphism Scrim & Luxury Dark Deck (PowerPoint & Slides) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/forge-deck, /inject-morph, /audit-pptx, /wire-game), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0054
+id: SKL-0474
 domain: PowerPoint & Slides
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/forge-deck, /inject-morph, /audit-pptx, /wire-game]
 strict_mode: true
 ---
 
 # GLASSMORPHISM SCRIM & LUXURY DARK DECK — RAPID STUDIO WORKFLOW
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0054 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-0474 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **PowerPoint & Slides** | Stack thực thi: `Python 3.11 + python-pptx + lxml OOXML + LibreOffice Visual QA`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

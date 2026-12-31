@@ -1,17 +1,17 @@
 ---
 name: roblox_dev-matchmaking-teleportservice-lobby-architecture-cinematic-system
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Matchmaking, TeleportService & Lobby Architecture (Roblox Luau Systems) theo chuẩn Cinematic System. Tích hợp 4 siêu lệnh (/luau-combat, /profile-store, /ui-tween, /anti-exploit), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1160
+id: SKL-2100
 domain: Roblox Luau Systems
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/luau-combat, /profile-store, /ui-tween, /anti-exploit]
 strict_mode: true
 ---
 
 # MATCHMAKING, TELEPORTSERVICE & LOBBY ARCHITECTURE — CINEMATIC SYSTEM
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1160 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2100 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Roblox Luau Systems** | Stack thực thi: `Roblox Studio + Luau Strict + Rojo + Wally + ProfileService`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

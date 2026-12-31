@@ -1,17 +1,17 @@
 ---
 name: gamedev-game-feel-juice-hitstop-screen-shake-core-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Game Feel, Juice, Hitstop & Screen Shake Core (Game Dev Engines) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/combat-fsm, /pool-system, /shader-fx, /netcode-sync), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2111
+id: SKL-3581
 domain: Game Dev Engines
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/combat-fsm, /pool-system, /shader-fx, /netcode-sync]
 strict_mode: true
 ---
 
 # GAME FEEL, JUICE, HITSTOP & SCREEN SHAKE CORE — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2111 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3581 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Game Dev Engines** | Stack thực thi: `Unity 6 C# / Unreal Engine 5.4 / Godot 4.3 + HLSL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,17 +1,17 @@
 ---
 name: devops-nginx-caddy-reverse-proxy-tls-auto-renewal-zero-bug-master
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Nginx/Caddy Reverse Proxy & TLS Auto-Renewal (DevOps & Cloud) theo chuẩn Zero-Bug Master. Tích hợp 4 siêu lệnh (/docker-slim, /ci-deploy, /ps1-automate, /cloud-iac), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2827
+id: SKL-4687
 domain: DevOps & Cloud
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/docker-slim, /ci-deploy, /ps1-automate, /cloud-iac]
 strict_mode: true
 ---
 
 # NGINX/CADDY REVERSE PROXY & TLS AUTO-RENEWAL — ZERO-BUG MASTER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2827 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4687 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **DevOps & Cloud** | Stack thực thi: `Docker + GitHub Actions + Terraform + Cloudflare/Vercel`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

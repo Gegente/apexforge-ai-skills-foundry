@@ -1,17 +1,17 @@
 ---
 name: animation-liquid-morphing-transitions-view-transitions-api-batch-builder
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Liquid Morphing Transitions & View Transitions API (Animation & Motion) theo chuẩn Batch Builder. Tích hợp 4 siêu lệnh (/choreo-entrance, /gsap-scroll, /shader-pass, /render-manim), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0460
+id: SKL-1020
 domain: Animation & Motion
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/choreo-entrance, /gsap-scroll, /shader-pass, /render-manim]
 strict_mode: true
 ---
 
 # LIQUID MORPHING TRANSITIONS & VIEW TRANSITIONS API — BATCH BUILDER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0460 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-1020 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Animation & Motion** | Stack thực thi: `GSAP 3.12 + ScrollTrigger + Three.js GLSL + Python Manim + After Effects JSX`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

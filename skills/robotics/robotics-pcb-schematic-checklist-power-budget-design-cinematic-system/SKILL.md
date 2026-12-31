@@ -1,17 +1,17 @@
 ---
 name: robotics-pcb-schematic-checklist-power-budget-design-cinematic-system
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về PCB Schematic Checklist & Power Budget Design (Hardware & Robotics) theo chuẩn Cinematic System. Tích hợp 4 siêu lệnh (/esp32-fw, /pid-tune, /ros2-node, /bom-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3485
+id: SKL-5785
 domain: Hardware & Robotics
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/esp32-fw, /pid-tune, /ros2-node, /bom-verify]
 strict_mode: true
 ---
 
 # PCB SCHEMATIC CHECKLIST & POWER BUDGET DESIGN — CINEMATIC SYSTEM
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3485 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5785 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Hardware & Robotics** | Stack thực thi: `PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

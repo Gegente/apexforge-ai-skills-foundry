@@ -1,17 +1,17 @@
 ---
 name: animation-three-js-glsl-shader-particle-motion-strict-qa-pipeline
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Three.js & GLSL Shader Particle Motion (Animation & Motion) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/choreo-entrance, /gsap-scroll, /shader-pass, /render-manim), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0301
+id: SKL-0861
 domain: Animation & Motion
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/choreo-entrance, /gsap-scroll, /shader-pass, /render-manim]
 strict_mode: true
 ---
 
 # THREE.JS & GLSL SHADER PARTICLE MOTION — STRICT QA PIPELINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0301 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-0861 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Animation & Motion** | Stack thực thi: `GSAP 3.12 + ScrollTrigger + Three.js GLSL + Python Manim + After Effects JSX`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

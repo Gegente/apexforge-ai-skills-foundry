@@ -1,17 +1,17 @@
 ---
 name: audio-cinematic-trailer-sound-design-sub-bass-drops-multi-layer-spec
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Cinematic Trailer Sound Design & Sub-Bass Drops (Audio, Music & TTS) theo chuẩn Multi-Layer Spec. Tích hợp 4 siêu lệnh (/master-vocal, /layer-sfx, /duck-bgm, /score-bpm), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2384
+id: SKL-4014
 domain: Audio, Music & TTS
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/master-vocal, /layer-sfx, /duck-bgm, /score-bpm]
 strict_mode: true
 ---
 
 # CINEMATIC TRAILER SOUND DESIGN & SUB-BASS DROPS — MULTI-LAYER SPEC
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2384 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4014 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Audio, Music & TTS** | Stack thực thi: `Gemini TTS / Lyria / ElevenLabs + FFmpeg Loudnorm`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

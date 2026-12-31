@@ -1,17 +1,17 @@
 ---
 name: gamedev-unity-6-c-dots-scriptableobject-systems-multi-layer-spec
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Unity 6 C# DOTS & ScriptableObject Systems (Game Dev Engines) theo chuẩn Multi-Layer Spec. Tích hợp 4 siêu lệnh (/combat-fsm, /pool-system, /shader-fx, /netcode-sync), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2073
+id: SKL-3543
 domain: Game Dev Engines
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/combat-fsm, /pool-system, /shader-fx, /netcode-sync]
 strict_mode: true
 ---
 
 # UNITY 6 C# DOTS & SCRIPTABLEOBJECT SYSTEMS — MULTI-LAYER SPEC
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2073 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3543 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Game Dev Engines** | Stack thực thi: `Unity 6 C# / Unreal Engine 5.4 / Godot 4.3 + HLSL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

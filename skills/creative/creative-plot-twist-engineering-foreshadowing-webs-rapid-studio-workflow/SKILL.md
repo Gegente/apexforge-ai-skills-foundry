@@ -1,17 +1,17 @@
 ---
 name: creative-plot-twist-engineering-foreshadowing-webs-rapid-studio-workflow
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Plot Twist Engineering & Foreshadowing Webs (Screenwriting & Worlds) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/write-script, /world-bible, /dialogue-punch, /plot-twist), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3537
+id: SKL-5887
 domain: Screenwriting & Worlds
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/write-script, /world-bible, /dialogue-punch, /plot-twist]
 strict_mode: true
 ---
 
 # PLOT TWIST ENGINEERING & FORESHADOWING WEBS — RAPID STUDIO WORKFLOW
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3537 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5887 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Screenwriting & Worlds** | Stack thực thi: `3-Act Beats + Fountain Format + Character Voice`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

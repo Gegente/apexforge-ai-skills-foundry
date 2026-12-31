@@ -1,17 +1,17 @@
 ---
 name: animation-rive-spine-interactive-state-machine-strict-qa-pipeline-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Rive & Spine Interactive State Machine (Animation & Motion) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/choreo-entrance, /gsap-scroll, /shader-pass, /render-manim), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0524
+id: SKL-1084
 domain: Animation & Motion
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/choreo-entrance, /gsap-scroll, /shader-pass, /render-manim]
 strict_mode: true
 ---
 
 # RIVE & SPINE INTERACTIVE STATE MACHINE — STRICT QA PIPELINE MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0524 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-1084 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Animation & Motion** | Stack thực thi: `GSAP 3.12 + ScrollTrigger + Three.js GLSL + Python Manim + After Effects JSX`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

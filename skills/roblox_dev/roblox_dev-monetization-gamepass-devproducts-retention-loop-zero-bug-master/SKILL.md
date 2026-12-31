@@ -1,17 +1,17 @@
 ---
 name: roblox_dev-monetization-gamepass-devproducts-retention-loop-zero-bug-master
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Monetization GamePass, DevProducts & Retention Loop (Roblox Luau Systems) theo chuẩn Zero-Bug Master. Tích hợp 4 siêu lệnh (/luau-combat, /profile-store, /ui-tween, /anti-exploit), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1210
+id: SKL-2150
 domain: Roblox Luau Systems
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/luau-combat, /profile-store, /ui-tween, /anti-exploit]
 strict_mode: true
 ---
 
 # MONETIZATION GAMEPASS, DEVPRODUCTS & RETENTION LOOP — ZERO-BUG MASTER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1210 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2150 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Roblox Luau Systems** | Stack thực thi: `Roblox Studio + Luau Strict + Rojo + Wally + ProfileService`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

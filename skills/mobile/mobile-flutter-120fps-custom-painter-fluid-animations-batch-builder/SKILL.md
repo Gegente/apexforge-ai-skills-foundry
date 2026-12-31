@@ -1,17 +1,17 @@
 ---
 name: mobile-flutter-120fps-custom-painter-fluid-animations-batch-builder
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Flutter 120fps Custom Painter & Fluid Animations (Mobile Engineering) theo chuẩn Batch Builder. Tích hợp 4 siêu lệnh (/flutter-120, /native-ux, /offline-sync, /store-release), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3014
+id: SKL-4994
 domain: Mobile Engineering
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/flutter-120, /native-ux, /offline-sync, /store-release]
 strict_mode: true
 ---
 
 # FLUTTER 120FPS CUSTOM PAINTER & FLUID ANIMATIONS — BATCH BUILDER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3014 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4994 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Mobile Engineering** | Stack thực thi: `Flutter 3 + React Native Reanimated + SwiftUI + Compose`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,17 +1,17 @@
 ---
 name: powerpoint-training-workshop-gamified-classroom-deck-strict-qa-pipeline-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Training Workshop & Gamified Classroom Deck (PowerPoint & Slides) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/forge-deck, /inject-morph, /audit-pptx, /wire-game), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0278
+id: SKL-0698
 domain: PowerPoint & Slides
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/forge-deck, /inject-morph, /audit-pptx, /wire-game]
 strict_mode: true
 ---
 
 # TRAINING WORKSHOP & GAMIFIED CLASSROOM DECK — STRICT QA PIPELINE MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0278 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-0698 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **PowerPoint & Slides** | Stack thực thi: `Python 3.11 + python-pptx + lxml OOXML + LibreOffice Visual QA`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,17 +1,17 @@
 ---
 name: finance-excel-dynamic-arrays-xlookup-powerquery-director-edition
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Excel Dynamic Arrays, XLOOKUP & PowerQuery (Excel & Finance Ops) theo chuẩn Director Edition. Tích hợp 4 siêu lệnh (/excel-engine, /dcf-model, /kpi-board, /quant-backtest), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3197
+id: SKL-5287
 domain: Excel & Finance Ops
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/excel-engine, /dcf-model, /kpi-board, /quant-backtest]
 strict_mode: true
 ---
 
 # EXCEL DYNAMIC ARRAYS, XLOOKUP & POWERQUERY — DIRECTOR EDITION
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3197 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5287 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Excel & Finance Ops** | Stack thực thi: `Excel 365 XLOOKUP/VBA + Python openpyxl + NumPy`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

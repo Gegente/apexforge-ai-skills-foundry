@@ -1,17 +1,17 @@
 ---
 name: webdev-multi-tenant-saas-auth-rbac-billing-engine-interactive-pack-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Multi-Tenant SaaS Auth, RBAC & Billing Engine (Web & Full-Stack) theo chuẩn Interactive Pack. Tích hợp 4 siêu lệnh (/scaffold-app, /perf-100, /api-contract, /e2e-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1500
+id: SKL-2550
 domain: Web & Full-Stack
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/scaffold-app, /perf-100, /api-contract, /e2e-verify]
 strict_mode: true
 ---
 
 # MULTI-TENANT SAAS AUTH, RBAC & BILLING ENGINE — INTERACTIVE PACK MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1500 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2550 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Web & Full-Stack** | Stack thực thi: `TypeScript 5 + Next.js/React + PostgreSQL + Playwright`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

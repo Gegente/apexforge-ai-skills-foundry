@@ -1,17 +1,17 @@
 ---
 name: finance-3-statement-financial-model-cashflow-forecast-strict-qa-pipeline
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về 3-Statement Financial Model & Cashflow Forecast (Excel & Finance Ops) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/excel-engine, /dcf-model, /kpi-board, /quant-backtest), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3139
+id: SKL-5229
 domain: Excel & Finance Ops
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/excel-engine, /dcf-model, /kpi-board, /quant-backtest]
 strict_mode: true
 ---
 
 # 3-STATEMENT FINANCIAL MODEL & CASHFLOW FORECAST — STRICT QA PIPELINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3139 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5229 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Excel & Finance Ops** | Stack thực thi: `Excel 365 XLOOKUP/VBA + Python openpyxl + NumPy`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

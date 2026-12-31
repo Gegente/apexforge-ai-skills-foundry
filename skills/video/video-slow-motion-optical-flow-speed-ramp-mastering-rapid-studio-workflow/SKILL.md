@@ -1,17 +1,17 @@
 ---
 name: video-slow-motion-optical-flow-speed-ramp-mastering-rapid-studio-workflow
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Slow-Motion Optical Flow & Speed-Ramp Mastering (AI Video & Cinema) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/shot-bible, /write-shots, /ffmpeg-master, /karaoke-ass), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0592
+id: SKL-1272
 domain: AI Video & Cinema
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/shot-bible, /write-shots, /ffmpeg-master, /karaoke-ass]
 strict_mode: true
 ---
 
 # SLOW-MOTION OPTICAL FLOW & SPEED-RAMP MASTERING — RAPID STUDIO WORKFLOW
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0592 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-1272 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **AI Video & Cinema** | Stack thực thi: `Gemini Omni / Veo 3 / Kling / Sora + FFmpeg 7 + Loudnorm -14 LUFS + ASS Subtitles`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

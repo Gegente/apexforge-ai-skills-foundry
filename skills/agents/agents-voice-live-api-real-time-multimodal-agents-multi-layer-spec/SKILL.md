@@ -1,17 +1,17 @@
 ---
 name: agents-voice-live-api-real-time-multimodal-agents-multi-layer-spec
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Voice Live API & Real-Time Multimodal Agents (AI Agents & MCP) theo chuẩn Multi-Layer Spec. Tích hợp 4 siêu lệnh (/forge-skill, /build-mcp, /eval-agent, /rag-pipeline), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1728
+id: SKL-2978
 domain: AI Agents & MCP
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/forge-skill, /build-mcp, /eval-agent, /rag-pipeline]
 strict_mode: true
 ---
 
 # VOICE LIVE API & REAL-TIME MULTIMODAL AGENTS — MULTI-LAYER SPEC
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1728 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2978 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **AI Agents & MCP** | Stack thực thi: `Python FastMCP / TypeScript MCP SDK + google-genai + Vector RAG`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

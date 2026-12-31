@@ -1,17 +1,17 @@
 ---
 name: roblox-impact-frames-hitstop-perlin-camera-shake-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Impact Frames, Hitstop & Perlin Camera Shake (Roblox Video & VFX) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/director-cut, /impact-frame, /vfx-burst, /blender-gfx), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0804
+id: SKL-1604
 domain: Roblox Video & VFX
 tier: APEX
-version: 6.0.0
+version: 8.0.0
 commands: [/director-cut, /impact-frame, /vfx-burst, /blender-gfx]
 strict_mode: true
 ---
 
 # IMPACT FRAMES, HITSTOP & PERLIN CAMERA SHAKE — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0804 | APEX TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-1604 | APEX TIER | 100% OPEN)**
 > Lĩnh vực: **Roblox Video & VFX** | Stack thực thi: `Roblox Studio + Luau Strict + Moon Animator 2 + Future Lighting + Blender 4.2 Cycles`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

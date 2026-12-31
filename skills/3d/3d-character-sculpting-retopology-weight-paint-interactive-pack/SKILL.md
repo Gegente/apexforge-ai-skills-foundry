@@ -1,17 +1,17 @@
 ---
 name: 3d-character-sculpting-retopology-weight-paint-interactive-pack
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Character Sculpting, Retopology & Weight Paint (3D, Blender & CAD) theo chuẩn Interactive Pack. Tích hợp 4 siêu lệnh (/bpy-scene, /geo-nodes, /pbr-gold, /pack-glb), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1928
+id: SKL-3298
 domain: 3D, Blender & CAD
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/bpy-scene, /geo-nodes, /pbr-gold, /pack-glb]
 strict_mode: true
 ---
 
 # CHARACTER SCULPTING, RETOPOLOGY & WEIGHT PAINT — INTERACTIVE PACK
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1928 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3298 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **3D, Blender & CAD** | Stack thực thi: `Blender 4.2 bpy + Cycles AgX + CadQuery + glTF-Transform`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

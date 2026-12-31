@@ -1,17 +1,17 @@
 ---
 name: image-poster-cinema-key-art-typography-layout-enterprise-engine
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Poster Cinema Key-Art & Typography Layout (AI Image & Branding) theo chuẩn Enterprise Engine. Tích hợp 4 siêu lệnh (/concept-sheet, /thumb-ctr, /studio-shot, /brand-pack), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2239
+id: SKL-3799
 domain: AI Image & Branding
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/concept-sheet, /thumb-ctr, /studio-shot, /brand-pack]
 strict_mode: true
 ---
 
 # POSTER CINEMA KEY-ART & TYPOGRAPHY LAYOUT — ENTERPRISE ENGINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2239 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3799 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **AI Image & Branding** | Stack thực thi: `Nano Banana / Imagen 4 / Flux Pro / Midjourney`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

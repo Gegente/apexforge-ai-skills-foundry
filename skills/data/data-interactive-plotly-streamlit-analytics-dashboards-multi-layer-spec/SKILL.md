@@ -1,17 +1,17 @@
 ---
 name: data-interactive-plotly-streamlit-analytics-dashboards-multi-layer-spec
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Interactive Plotly/Streamlit Analytics Dashboards (Python & Data Ops) theo chuẩn Multi-Layer Spec. Tích hợp 4 siêu lệnh (/etl-fast, /auto-report, /sql-optimize, /extract-clean), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2506
+id: SKL-4216
 domain: Python & Data Ops
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/etl-fast, /auto-report, /sql-optimize, /extract-clean]
 strict_mode: true
 ---
 
 # INTERACTIVE PLOTLY/STREAMLIT ANALYTICS DASHBOARDS — MULTI-LAYER SPEC
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2506 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4216 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Python & Data Ops** | Stack thực thi: `Python 3.12 + Polars + DuckDB + Pydantic + SQL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

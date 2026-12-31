@@ -1,17 +1,17 @@
 ---
 name: gamedev-multiplayer-netcode-prediction-lag-comp-multi-layer-spec-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Multiplayer Netcode, Prediction & Lag Comp (Game Dev Engines) theo chuẩn Multi-Layer Spec. Tích hợp 4 siêu lệnh (/combat-fsm, /pool-system, /shader-fx, /netcode-sync), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2197
+id: SKL-3667
 domain: Game Dev Engines
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/combat-fsm, /pool-system, /shader-fx, /netcode-sync]
 strict_mode: true
 ---
 
 # MULTIPLAYER NETCODE, PREDICTION & LAG COMP — MULTI-LAYER SPEC MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2197 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3667 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Game Dev Engines** | Stack thực thi: `Unity 6 C# / Unreal Engine 5.4 / Godot 4.3 + HLSL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

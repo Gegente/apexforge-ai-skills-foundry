@@ -1,17 +1,17 @@
 ---
 name: gamedev-procedural-dungeon-wave-spawner-algorithms-enterprise-engine-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Procedural Dungeon & Wave Spawner Algorithms (Game Dev Engines) theo chuẩn Enterprise Engine. Tích hợp 4 siêu lệnh (/combat-fsm, /pool-system, /shader-fx, /netcode-sync), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2186
+id: SKL-3656
 domain: Game Dev Engines
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/combat-fsm, /pool-system, /shader-fx, /netcode-sync]
 strict_mode: true
 ---
 
 # PROCEDURAL DUNGEON & WAVE SPAWNER ALGORITHMS — ENTERPRISE ENGINE MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2186 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3656 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Game Dev Engines** | Stack thực thi: `Unity 6 C# / Unreal Engine 5.4 / Godot 4.3 + HLSL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

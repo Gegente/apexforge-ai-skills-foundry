@@ -1,17 +1,17 @@
 ---
 name: powerpoint-interactive-escape-room-branching-lesson-director-edition
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Interactive Escape Room & Branching Lesson (PowerPoint & Slides) theo chuẩn Director Edition. Tích hợp 4 siêu lệnh (/forge-deck, /inject-morph, /audit-pptx, /wire-game), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0231
+id: SKL-0651
 domain: PowerPoint & Slides
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/forge-deck, /inject-morph, /audit-pptx, /wire-game]
 strict_mode: true
 ---
 
 # INTERACTIVE ESCAPE ROOM & BRANCHING LESSON — DIRECTOR EDITION
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0231 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-0651 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **PowerPoint & Slides** | Stack thực thi: `Python 3.11 + python-pptx + lxml OOXML + LibreOffice Visual QA`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

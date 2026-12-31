@@ -1,17 +1,17 @@
 ---
 name: creative-deep-fantasy-sci-fi-worldbuilding-power-systems-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Deep Fantasy / Sci-Fi Worldbuilding & Power Systems (Screenwriting & Worlds) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/write-script, /world-bible, /dialogue-punch, /plot-twist), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3571
+id: SKL-5921
 domain: Screenwriting & Worlds
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/write-script, /world-bible, /dialogue-punch, /plot-twist]
 strict_mode: true
 ---
 
 # DEEP FANTASY / SCI-FI WORLDBUILDING & POWER SYSTEMS — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3571 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5921 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Screenwriting & Worlds** | Stack thực thi: `3-Act Beats + Fountain Format + Character Voice`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

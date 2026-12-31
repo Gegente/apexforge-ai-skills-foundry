@@ -1,17 +1,17 @@
 ---
 name: powerpoint-interactive-slide-show-quiz-trigger-game-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Interactive Slide Show Quiz & Trigger Game (PowerPoint & Slides) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/forge-deck, /inject-morph, /audit-pptx, /wire-game), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0163
+id: SKL-0583
 domain: PowerPoint & Slides
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/forge-deck, /inject-morph, /audit-pptx, /wire-game]
 strict_mode: true
 ---
 
 # INTERACTIVE SLIDE SHOW QUIZ & TRIGGER GAME — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0163 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-0583 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **PowerPoint & Slides** | Stack thực thi: `Python 3.11 + python-pptx + lxml OOXML + LibreOffice Visual QA`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

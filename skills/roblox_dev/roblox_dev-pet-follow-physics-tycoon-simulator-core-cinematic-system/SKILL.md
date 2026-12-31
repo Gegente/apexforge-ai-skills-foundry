@@ -1,17 +1,17 @@
 ---
 name: roblox_dev-pet-follow-physics-tycoon-simulator-core-cinematic-system
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Pet Follow Physics, Tycoon & Simulator Core (Roblox Luau Systems) theo chuẩn Cinematic System. Tích hợp 4 siêu lệnh (/luau-combat, /profile-store, /ui-tween, /anti-exploit), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1159
+id: SKL-2099
 domain: Roblox Luau Systems
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/luau-combat, /profile-store, /ui-tween, /anti-exploit]
 strict_mode: true
 ---
 
 # PET FOLLOW PHYSICS, TYCOON & SIMULATOR CORE — CINEMATIC SYSTEM
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1159 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2099 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Roblox Luau Systems** | Stack thực thi: `Roblox Studio + Luau Strict + Rojo + Wally + ProfileService`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

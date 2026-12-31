@@ -1,17 +1,17 @@
 ---
 name: data-resilient-structured-data-extraction-cleaning-enterprise-engine-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Resilient Structured Data Extraction & Cleaning (Python & Data Ops) theo chuẩn Enterprise Engine. Tích hợp 4 siêu lệnh (/etl-fast, /auto-report, /sql-optimize, /extract-clean), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2595
+id: SKL-4305
 domain: Python & Data Ops
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/etl-fast, /auto-report, /sql-optimize, /extract-clean]
 strict_mode: true
 ---
 
 # RESILIENT STRUCTURED DATA EXTRACTION & CLEANING — ENTERPRISE ENGINE MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2595 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4305 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Python & Data Ops** | Stack thực thi: `Python 3.12 + Polars + DuckDB + Pydantic + SQL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

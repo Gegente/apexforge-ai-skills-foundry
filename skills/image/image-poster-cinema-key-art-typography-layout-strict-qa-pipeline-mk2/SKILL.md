@@ -1,17 +1,17 @@
 ---
 name: image-poster-cinema-key-art-typography-layout-strict-qa-pipeline-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Poster Cinema Key-Art & Typography Layout (AI Image & Branding) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/concept-sheet, /thumb-ctr, /studio-shot, /brand-pack), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2339
+id: SKL-3899
 domain: AI Image & Branding
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/concept-sheet, /thumb-ctr, /studio-shot, /brand-pack]
 strict_mode: true
 ---
 
 # POSTER CINEMA KEY-ART & TYPOGRAPHY LAYOUT — STRICT QA PIPELINE MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2339 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3899 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **AI Image & Branding** | Stack thực thi: `Nano Banana / Imagen 4 / Flux Pro / Midjourney`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

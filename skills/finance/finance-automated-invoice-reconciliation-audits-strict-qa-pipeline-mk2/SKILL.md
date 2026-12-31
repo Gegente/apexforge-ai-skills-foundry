@@ -1,17 +1,17 @@
 ---
 name: finance-automated-invoice-reconciliation-audits-strict-qa-pipeline-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Automated Invoice Reconciliation & Audits (Excel & Finance Ops) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/excel-engine, /dcf-model, /kpi-board, /quant-backtest), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3214
+id: SKL-5304
 domain: Excel & Finance Ops
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/excel-engine, /dcf-model, /kpi-board, /quant-backtest]
 strict_mode: true
 ---
 
 # AUTOMATED INVOICE RECONCILIATION & AUDITS — STRICT QA PIPELINE MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3214 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5304 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Excel & Finance Ops** | Stack thực thi: `Excel 365 XLOOKUP/VBA + Python openpyxl + NumPy`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

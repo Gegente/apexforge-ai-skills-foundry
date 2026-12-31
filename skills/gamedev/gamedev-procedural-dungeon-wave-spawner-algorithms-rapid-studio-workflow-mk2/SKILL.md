@@ -1,17 +1,17 @@
 ---
 name: gamedev-procedural-dungeon-wave-spawner-algorithms-rapid-studio-workflow-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Procedural Dungeon & Wave Spawner Algorithms (Game Dev Engines) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/combat-fsm, /pool-system, /shader-fx, /netcode-sync), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2176
+id: SKL-3646
 domain: Game Dev Engines
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/combat-fsm, /pool-system, /shader-fx, /netcode-sync]
 strict_mode: true
 ---
 
 # PROCEDURAL DUNGEON & WAVE SPAWNER ALGORITHMS — RAPID STUDIO WORKFLOW MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2176 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3646 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Game Dev Engines** | Stack thực thi: `Unity 6 C# / Unreal Engine 5.4 / Godot 4.3 + HLSL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

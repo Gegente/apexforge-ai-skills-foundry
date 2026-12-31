@@ -1,17 +1,17 @@
 ---
 name: marketing-short-form-viral-script-engine-tiktok-reels-shorts-rapid-studio-workflow
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Short-Form Viral Script Engine (TikTok/Reels/Shorts) (Viral & Marketing) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/viral-hook, /yt-package, /sales-copy, /seo-cluster), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2628
+id: SKL-4418
 domain: Viral & Marketing
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/viral-hook, /yt-package, /sales-copy, /seo-cluster]
 strict_mode: true
 ---
 
 # SHORT-FORM VIRAL SCRIPT ENGINE (TIKTOK/REELS/SHORTS) — RAPID STUDIO WORKFLOW
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2628 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4418 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Viral & Marketing** | Stack thực thi: `Retention Curve Matrix + PAS/StoryBrand + Semantic SEO`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,17 +1,17 @@
 ---
 name: data-scheduled-automation-fault-tolerant-batch-jobs-multi-layer-spec-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Scheduled Automation & Fault-Tolerant Batch Jobs (Python & Data Ops) theo chuẩn Multi-Layer Spec. Tích hợp 4 siêu lệnh (/etl-fast, /auto-report, /sql-optimize, /extract-clean), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2605
+id: SKL-4315
 domain: Python & Data Ops
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/etl-fast, /auto-report, /sql-optimize, /extract-clean]
 strict_mode: true
 ---
 
 # SCHEDULED AUTOMATION & FAULT-TOLERANT BATCH JOBS — MULTI-LAYER SPEC MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2605 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4315 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Python & Data Ops** | Stack thực thi: `Python 3.12 + Polars + DuckDB + Pydantic + SQL`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

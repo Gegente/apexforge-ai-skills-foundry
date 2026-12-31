@@ -1,17 +1,17 @@
 ---
 name: powerpoint-interactive-slide-show-quiz-trigger-game-strict-qa-pipeline
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Interactive Slide Show Quiz & Trigger Game (PowerPoint & Slides) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/forge-deck, /inject-morph, /audit-pptx, /wire-game), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0023
+id: SKL-0443
 domain: PowerPoint & Slides
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/forge-deck, /inject-morph, /audit-pptx, /wire-game]
 strict_mode: true
 ---
 
 # INTERACTIVE SLIDE SHOW QUIZ & TRIGGER GAME — STRICT QA PIPELINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0023 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-0443 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **PowerPoint & Slides** | Stack thực thi: `Python 3.11 + python-pptx + lxml OOXML + LibreOffice Visual QA`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,17 +1,17 @@
 ---
 name: security-cloud-iam-least-privilege-secret-rotation-director-edition
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Cloud IAM Least-Privilege & Secret Rotation (Cybersecurity & AppSec) theo chuẩn Director Edition. Tích hợp 4 siêu lệnh (/owasp-audit, /harden-headers, /threat-model, /patch-vuln), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2933
+id: SKL-4853
 domain: Cybersecurity & AppSec
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/owasp-audit, /harden-headers, /threat-model, /patch-vuln]
 strict_mode: true
 ---
 
 # CLOUD IAM LEAST-PRIVILEGE & SECRET ROTATION — DIRECTOR EDITION
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2933 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4853 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Cybersecurity & AppSec** | Stack thực thi: `OWASP ASVS + Semgrep + Trivy + CSP + OAuth2/PKCE`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

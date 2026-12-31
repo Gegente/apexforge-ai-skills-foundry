@@ -1,17 +1,17 @@
 ---
 name: security-owasp-top-10-web-api-security-auditing-strict-qa-pipeline-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về OWASP Top 10 Web & API Security Auditing (Cybersecurity & AppSec) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/owasp-audit, /harden-headers, /threat-model, /patch-vuln), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2942
+id: SKL-4862
 domain: Cybersecurity & AppSec
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/owasp-audit, /harden-headers, /threat-model, /patch-vuln]
 strict_mode: true
 ---
 
 # OWASP TOP 10 WEB & API SECURITY AUDITING — STRICT QA PIPELINE MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2942 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4862 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Cybersecurity & AppSec** | Stack thực thi: `OWASP ASVS + Semgrep + Trivy + CSP + OAuth2/PKCE`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

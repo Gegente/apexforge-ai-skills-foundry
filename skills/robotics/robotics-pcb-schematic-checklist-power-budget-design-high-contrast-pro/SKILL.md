@@ -1,17 +1,17 @@
 ---
 name: robotics-pcb-schematic-checklist-power-budget-design-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về PCB Schematic Checklist & Power Budget Design (Hardware & Robotics) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/esp32-fw, /pid-tune, /ros2-node, /bom-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3495
+id: SKL-5795
 domain: Hardware & Robotics
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/esp32-fw, /pid-tune, /ros2-node, /bom-verify]
 strict_mode: true
 ---
 
 # PCB SCHEMATIC CHECKLIST & POWER BUDGET DESIGN — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3495 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5795 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Hardware & Robotics** | Stack thực thi: `PlatformIO / ESP-IDF / ROS 2 Jazzy + C++20`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

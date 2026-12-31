@@ -1,17 +1,17 @@
 ---
 name: 3d-cycles-product-photography-rim-lighting-auto-scaling-core
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Cycles Product Photography & Rim Lighting (3D, Blender & CAD) theo chuẩn Auto-Scaling Core. Tích hợp 4 siêu lệnh (/bpy-scene, /geo-nodes, /pbr-gold, /pack-glb), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1945
+id: SKL-3315
 domain: 3D, Blender & CAD
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/bpy-scene, /geo-nodes, /pbr-gold, /pack-glb]
 strict_mode: true
 ---
 
 # CYCLES PRODUCT PHOTOGRAPHY & RIM LIGHTING — AUTO-SCALING CORE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1945 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3315 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **3D, Blender & CAD** | Stack thực thi: `Blender 4.2 bpy + Cycles AgX + CadQuery + glTF-Transform`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

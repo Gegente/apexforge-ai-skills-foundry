@@ -1,17 +1,17 @@
 ---
 name: webdev-zero-dependency-standalone-single-html-web-apps-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Zero-Dependency Standalone Single-HTML Web Apps (Web & Full-Stack) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/scaffold-app, /perf-100, /api-contract, /e2e-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1388
+id: SKL-2438
 domain: Web & Full-Stack
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/scaffold-app, /perf-100, /api-contract, /e2e-verify]
 strict_mode: true
 ---
 
 # ZERO-DEPENDENCY STANDALONE SINGLE-HTML WEB APPS — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1388 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2438 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Web & Full-Stack** | Stack thực thi: `TypeScript 5 + Next.js/React + PostgreSQL + Playwright`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

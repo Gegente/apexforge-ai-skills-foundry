@@ -1,17 +1,17 @@
 ---
 name: creative-game-lore-questlines-branching-rpg-narrative-enterprise-engine
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Game Lore, Questlines & Branching RPG Narrative (Screenwriting & Worlds) theo chuẩn Enterprise Engine. Tích hợp 4 siêu lệnh (/write-script, /world-bible, /dialogue-punch, /plot-twist), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3544
+id: SKL-5894
 domain: Screenwriting & Worlds
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/write-script, /world-bible, /dialogue-punch, /plot-twist]
 strict_mode: true
 ---
 
 # GAME LORE, QUESTLINES & BRANCHING RPG NARRATIVE — ENTERPRISE ENGINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3544 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5894 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Screenwriting & Worlds** | Stack thực thi: `3-Act Beats + Fountain Format + Character Voice`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

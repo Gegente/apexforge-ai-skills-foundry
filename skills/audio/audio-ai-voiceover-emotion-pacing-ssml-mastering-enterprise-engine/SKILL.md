@@ -1,17 +1,17 @@
 ---
 name: audio-ai-voiceover-emotion-pacing-ssml-mastering-enterprise-engine
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về AI Voiceover, Emotion Pacing & SSML Mastering (Audio, Music & TTS) theo chuẩn Enterprise Engine. Tích hợp 4 siêu lệnh (/master-vocal, /layer-sfx, /duck-bgm, /score-bpm), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2375
+id: SKL-4005
 domain: Audio, Music & TTS
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/master-vocal, /layer-sfx, /duck-bgm, /score-bpm]
 strict_mode: true
 ---
 
 # AI VOICEOVER, EMOTION PACING & SSML MASTERING — ENTERPRISE ENGINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2375 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4005 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Audio, Music & TTS** | Stack thực thi: `Gemini TTS / Lyria / ElevenLabs + FFmpeg Loudnorm`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

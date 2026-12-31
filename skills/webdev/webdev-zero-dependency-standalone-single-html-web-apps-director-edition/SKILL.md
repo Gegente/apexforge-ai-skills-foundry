@@ -1,17 +1,17 @@
 ---
 name: webdev-zero-dependency-standalone-single-html-web-apps-director-edition
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Zero-Dependency Standalone Single-HTML Web Apps (Web & Full-Stack) theo chuẩn Director Edition. Tích hợp 4 siêu lệnh (/scaffold-app, /perf-100, /api-contract, /e2e-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1424
+id: SKL-2474
 domain: Web & Full-Stack
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/scaffold-app, /perf-100, /api-contract, /e2e-verify]
 strict_mode: true
 ---
 
 # ZERO-DEPENDENCY STANDALONE SINGLE-HTML WEB APPS — DIRECTOR EDITION
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1424 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2474 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Web & Full-Stack** | Stack thực thi: `TypeScript 5 + Next.js/React + PostgreSQL + Playwright`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

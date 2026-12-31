@@ -1,17 +1,17 @@
 ---
 name: devops-kubernetes-autoscaling-healthcheck-mastery-cinematic-system
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Kubernetes Autoscaling & Healthcheck Mastery (DevOps & Cloud) theo chuẩn Cinematic System. Tích hợp 4 siêu lệnh (/docker-slim, /ci-deploy, /ps1-automate, /cloud-iac), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2796
+id: SKL-4656
 domain: DevOps & Cloud
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/docker-slim, /ci-deploy, /ps1-automate, /cloud-iac]
 strict_mode: true
 ---
 
 # KUBERNETES AUTOSCALING & HEALTHCHECK MASTERY — CINEMATIC SYSTEM
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2796 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4656 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **DevOps & Cloud** | Stack thực thi: `Docker + GitHub Actions + Terraform + Cloudflare/Vercel`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

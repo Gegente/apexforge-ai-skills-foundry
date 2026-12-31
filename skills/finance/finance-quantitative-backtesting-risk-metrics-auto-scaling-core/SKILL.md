@@ -1,17 +1,17 @@
 ---
 name: finance-quantitative-backtesting-risk-metrics-auto-scaling-core
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Quantitative Backtesting & Risk Metrics (Excel & Finance Ops) theo chuẩn Auto-Scaling Core. Tích hợp 4 siêu lệnh (/excel-engine, /dcf-model, /kpi-board, /quant-backtest), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3177
+id: SKL-5267
 domain: Excel & Finance Ops
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/excel-engine, /dcf-model, /kpi-board, /quant-backtest]
 strict_mode: true
 ---
 
 # QUANTITATIVE BACKTESTING & RISK METRICS — AUTO-SCALING CORE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3177 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5267 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Excel & Finance Ops** | Stack thực thi: `Excel 365 XLOOKUP/VBA + Python openpyxl + NumPy`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

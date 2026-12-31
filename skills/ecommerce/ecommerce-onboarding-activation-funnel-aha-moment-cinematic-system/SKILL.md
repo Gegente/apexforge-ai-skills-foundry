@@ -1,17 +1,17 @@
 ---
 name: ecommerce-onboarding-activation-funnel-aha-moment-cinematic-system
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Onboarding Activation Funnel & AHA-Moment (E-Commerce & SaaS) theo chuẩn Cinematic System. Tích hợp 4 siêu lệnh (/cro-audit, /pricing-tier, /checkout-flow, /winback-seq), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3090
+id: SKL-5130
 domain: E-Commerce & SaaS
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/cro-audit, /pricing-tier, /checkout-flow, /winback-seq]
 strict_mode: true
 ---
 
 # ONBOARDING ACTIVATION FUNNEL & AHA-MOMENT — CINEMATIC SYSTEM
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3090 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5130 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **E-Commerce & SaaS** | Stack thực thi: `GA4 Funnels + Stripe/Shopify + A/B Conversion`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,17 +1,17 @@
 ---
 name: architecture-photorealistic-archviz-exterior-golden-hour-strict-qa-pipeline-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Photorealistic ArchViz Exterior & Golden Hour (Architecture & Interior) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/archviz-prompt, /space-plan, /lighting-plan, /material-board), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3286
+id: SKL-5436
 domain: Architecture & Interior
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/archviz-prompt, /space-plan, /lighting-plan, /material-board]
 strict_mode: true
 ---
 
 # PHOTOREALISTIC ARCHVIZ EXTERIOR & GOLDEN HOUR — STRICT QA PIPELINE MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3286 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5436 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Architecture & Interior** | Stack thực thi: `Blender Cycles / D5 Render / SketchUp / Revit`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

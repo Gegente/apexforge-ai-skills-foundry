@@ -1,17 +1,17 @@
 ---
 name: ecommerce-shopify-woocommerce-speed-cro-tuning-rapid-studio-workflow
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Shopify / WooCommerce Speed & CRO Tuning (E-Commerce & SaaS) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/cro-audit, /pricing-tier, /checkout-flow, /winback-seq), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3067
+id: SKL-5107
 domain: E-Commerce & SaaS
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/cro-audit, /pricing-tier, /checkout-flow, /winback-seq]
 strict_mode: true
 ---
 
 # SHOPIFY / WOOCOMMERCE SPEED & CRO TUNING — RAPID STUDIO WORKFLOW
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3067 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5107 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **E-Commerce & SaaS** | Stack thực thi: `GA4 Funnels + Stripe/Shopify + A/B Conversion`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,17 +1,17 @@
 ---
 name: audio-tiktok-shorts-hook-sound-effects-beat-sync-director-edition
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về TikTok/Shorts Hook Sound Effects & Beat Sync (Audio, Music & TTS) theo chuẩn Director Edition. Tích hợp 4 siêu lệnh (/master-vocal, /layer-sfx, /duck-bgm, /score-bpm), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2446
+id: SKL-4076
 domain: Audio, Music & TTS
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/master-vocal, /layer-sfx, /duck-bgm, /score-bpm]
 strict_mode: true
 ---
 
 # TIKTOK/SHORTS HOOK SOUND EFFECTS & BEAT SYNC — DIRECTOR EDITION
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2446 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4076 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Audio, Music & TTS** | Stack thực thi: `Gemini TTS / Lyria / ElevenLabs + FFmpeg Loudnorm`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

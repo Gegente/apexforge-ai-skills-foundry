@@ -1,17 +1,17 @@
 ---
 name: 3d-roblox-game-ready-low-poly-asset-optimization-auto-scaling-core
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Roblox/Game Ready Low-Poly Asset Optimization (3D, Blender & CAD) theo chuẩn Auto-Scaling Core. Tích hợp 4 siêu lệnh (/bpy-scene, /geo-nodes, /pbr-gold, /pack-glb), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1950
+id: SKL-3320
 domain: 3D, Blender & CAD
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/bpy-scene, /geo-nodes, /pbr-gold, /pack-glb]
 strict_mode: true
 ---
 
 # ROBLOX/GAME READY LOW-POLY ASSET OPTIMIZATION — AUTO-SCALING CORE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1950 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3320 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **3D, Blender & CAD** | Stack thực thi: `Blender 4.2 bpy + Cycles AgX + CadQuery + glTF-Transform`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

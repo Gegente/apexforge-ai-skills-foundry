@@ -1,17 +1,17 @@
 ---
 name: roblox_dev-profileservice-datastore-session-locking-engine-interactive-pack-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về ProfileService / DataStore Session-Locking Engine (Roblox Luau Systems) theo chuẩn Interactive Pack. Tích hợp 4 siêu lệnh (/luau-combat, /profile-store, /ui-tween, /anti-exploit), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1286
+id: SKL-2226
 domain: Roblox Luau Systems
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/luau-combat, /profile-store, /ui-tween, /anti-exploit]
 strict_mode: true
 ---
 
 # PROFILESERVICE / DATASTORE SESSION-LOCKING ENGINE — INTERACTIVE PACK MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1286 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2226 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Roblox Luau Systems** | Stack thực thi: `Roblox Studio + Luau Strict + Rojo + Wally + ProfileService`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

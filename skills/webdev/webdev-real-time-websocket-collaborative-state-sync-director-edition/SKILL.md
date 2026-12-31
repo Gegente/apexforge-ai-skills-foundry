@@ -1,17 +1,17 @@
 ---
 name: webdev-real-time-websocket-collaborative-state-sync-director-edition
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Real-Time WebSocket & Collaborative State Sync (Web & Full-Stack) theo chuẩn Director Edition. Tích hợp 4 siêu lệnh (/scaffold-app, /perf-100, /api-contract, /e2e-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1427
+id: SKL-2477
 domain: Web & Full-Stack
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/scaffold-app, /perf-100, /api-contract, /e2e-verify]
 strict_mode: true
 ---
 
 # REAL-TIME WEBSOCKET & COLLABORATIVE STATE SYNC — DIRECTOR EDITION
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1427 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2477 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Web & Full-Stack** | Stack thực thi: `TypeScript 5 + Next.js/React + PostgreSQL + Playwright`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

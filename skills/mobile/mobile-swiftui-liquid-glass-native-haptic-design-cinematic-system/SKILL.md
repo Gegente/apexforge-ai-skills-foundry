@@ -1,17 +1,17 @@
 ---
 name: mobile-swiftui-liquid-glass-native-haptic-design-cinematic-system
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về SwiftUI Liquid Glass & Native Haptic Design (Mobile Engineering) theo chuẩn Cinematic System. Tích hợp 4 siêu lệnh (/flutter-120, /native-ux, /offline-sync, /store-release), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2995
+id: SKL-4975
 domain: Mobile Engineering
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/flutter-120, /native-ux, /offline-sync, /store-release]
 strict_mode: true
 ---
 
 # SWIFTUI LIQUID GLASS & NATIVE HAPTIC DESIGN — CINEMATIC SYSTEM
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2995 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4975 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Mobile Engineering** | Stack thực thi: `Flutter 3 + React Native Reanimated + SwiftUI + Compose`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

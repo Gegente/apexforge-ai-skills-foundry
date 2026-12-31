@@ -1,17 +1,17 @@
 ---
 name: mobile-biometric-auth-keychain-secure-storage-zero-bug-master
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Biometric Auth, Keychain & Secure Storage (Mobile Engineering) theo chuẩn Zero-Bug Master. Tích hợp 4 siêu lệnh (/flutter-120, /native-ux, /offline-sync, /store-release), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3026
+id: SKL-5006
 domain: Mobile Engineering
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/flutter-120, /native-ux, /offline-sync, /store-release]
 strict_mode: true
 ---
 
 # BIOMETRIC AUTH, KEYCHAIN & SECURE STORAGE — ZERO-BUG MASTER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3026 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5006 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Mobile Engineering** | Stack thực thi: `Flutter 3 + React Native Reanimated + SwiftUI + Compose`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

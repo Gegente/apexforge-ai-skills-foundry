@@ -1,17 +1,17 @@
 ---
 name: webdev-node-js-bun-high-concurrency-backend-services-strict-qa-pipeline
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Node.js / Bun High-Concurrency Backend Services (Web & Full-Stack) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/scaffold-app, /perf-100, /api-contract, /e2e-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1313
+id: SKL-2363
 domain: Web & Full-Stack
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/scaffold-app, /perf-100, /api-contract, /e2e-verify]
 strict_mode: true
 ---
 
 # NODE.JS / BUN HIGH-CONCURRENCY BACKEND SERVICES — STRICT QA PIPELINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1313 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2363 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **Web & Full-Stack** | Stack thực thi: `TypeScript 5 + Next.js/React + PostgreSQL + Playwright`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

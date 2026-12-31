@@ -1,17 +1,17 @@
 ---
 name: business-high-stakes-executive-memo-board-decks-production-blueprint
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về High-Stakes Executive Memo & Board Decks (Business, PRD & Ops) theo chuẩn Production Blueprint. Tích hợp 4 siêu lệnh (/write-prd, /sop-builder, /pitch-narrative, /contract-review), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3376
+id: SKL-5626
 domain: Business, PRD & Ops
 tier: APEX
-version: 6.0.0
+version: 8.0.0
 commands: [/write-prd, /sop-builder, /pitch-narrative, /contract-review]
 strict_mode: true
 ---
 
 # HIGH-STAKES EXECUTIVE MEMO & BOARD DECKS — PRODUCTION BLUEPRINT
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3376 | APEX TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5626 | APEX TIER | 100% OPEN)**
 > Lĩnh vực: **Business, PRD & Ops** | Stack thực thi: `Pyramid Principle + RICE + OKR Trees + SOP Specs`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,17 +1,17 @@
 ---
 name: agents-hybrid-rag-embeddings-citation-grounding-enterprise-engine-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Hybrid RAG, Embeddings & Citation Grounding (AI Agents & MCP) theo chuẩn Enterprise Engine. Tích hợp 4 siêu lệnh (/forge-skill, /build-mcp, /eval-agent, /rag-pipeline), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1854
+id: SKL-3104
 domain: AI Agents & MCP
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/forge-skill, /build-mcp, /eval-agent, /rag-pipeline]
 strict_mode: true
 ---
 
 # HYBRID RAG, EMBEDDINGS & CITATION GROUNDING — ENTERPRISE ENGINE MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1854 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3104 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **AI Agents & MCP** | Stack thực thi: `Python FastMCP / TypeScript MCP SDK + google-genai + Vector RAG`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

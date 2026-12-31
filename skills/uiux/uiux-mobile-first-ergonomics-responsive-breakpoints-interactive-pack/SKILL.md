@@ -1,17 +1,17 @@
 ---
 name: uiux-mobile-first-ergonomics-responsive-breakpoints-interactive-pack
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Mobile-First Ergonomics & Responsive Breakpoints (UI/UX & Design) theo chuẩn Interactive Pack. Tích hợp 4 siêu lệnh (/design-tokens, /bento-layout, /ux-audit, /micro-polish), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1556
+id: SKL-2716
 domain: UI/UX & Design
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/design-tokens, /bento-layout, /ux-audit, /micro-polish]
 strict_mode: true
 ---
 
 # MOBILE-FIRST ERGONOMICS & RESPONSIVE BREAKPOINTS — INTERACTIVE PACK
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1556 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2716 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **UI/UX & Design** | Stack thực thi: `CSS Variables + Fluid Clamp + Figma Variables + WCAG AAA`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

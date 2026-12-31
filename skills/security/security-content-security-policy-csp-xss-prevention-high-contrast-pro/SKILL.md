@@ -1,17 +1,17 @@
 ---
 name: security-content-security-policy-csp-xss-prevention-high-contrast-pro
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Content Security Policy (CSP) & XSS Prevention (Cybersecurity & AppSec) theo chuẩn High-Contrast Pro. Tích hợp 4 siêu lệnh (/owasp-audit, /harden-headers, /threat-model, /patch-vuln), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2910
+id: SKL-4830
 domain: Cybersecurity & AppSec
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/owasp-audit, /harden-headers, /threat-model, /patch-vuln]
 strict_mode: true
 ---
 
 # CONTENT SECURITY POLICY (CSP) & XSS PREVENTION — HIGH-CONTRAST PRO
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2910 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-4830 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Cybersecurity & AppSec** | Stack thực thi: `OWASP ASVS + Semgrep + Trivy + CSP + OAuth2/PKCE`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

@@ -1,17 +1,17 @@
 ---
 name: education-visual-concept-breakdown-analogy-engine-auto-scaling-core
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Visual Concept Breakdown & Analogy Engine (Education & Courses) theo chuẩn Auto-Scaling Core. Tích hợp 4 siêu lệnh (/syllabus-pro, /lesson-deck, /quiz-bank, /socratic-tutor), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3336
+id: SKL-5536
 domain: Education & Courses
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/syllabus-pro, /lesson-deck, /quiz-bank, /socratic-tutor]
 strict_mode: true
 ---
 
 # VISUAL CONCEPT BREAKDOWN & ANALOGY ENGINE — AUTO-SCALING CORE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3336 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5536 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **Education & Courses** | Stack thực thi: `Bloom Taxonomy + Backward Design + Interactive PPTX`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

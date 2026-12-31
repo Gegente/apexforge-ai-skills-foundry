@@ -1,17 +1,17 @@
 ---
 name: finance-automated-invoice-reconciliation-audits-zero-bug-master
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Automated Invoice Reconciliation & Audits (Excel & Finance Ops) theo chuẩn Zero-Bug Master. Tích hợp 4 siêu lệnh (/excel-engine, /dcf-model, /kpi-board, /quant-backtest), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3196
+id: SKL-5286
 domain: Excel & Finance Ops
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/excel-engine, /dcf-model, /kpi-board, /quant-backtest]
 strict_mode: true
 ---
 
 # AUTOMATED INVOICE RECONCILIATION & AUDITS — ZERO-BUG MASTER
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3196 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5286 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Excel & Finance Ops** | Stack thực thi: `Excel 365 XLOOKUP/VBA + Python openpyxl + NumPy`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

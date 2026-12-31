@@ -1,17 +1,17 @@
 ---
 name: video-music-video-beat-sync-visual-rhythm-engine-rapid-studio-workflow
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Music Video Beat-Sync & Visual Rhythm Engine (AI Video & Cinema) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/shot-bible, /write-shots, /ffmpeg-master, /karaoke-ass), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-0587
+id: SKL-1267
 domain: AI Video & Cinema
 tier: ELITE
-version: 6.0.0
+version: 8.0.0
 commands: [/shot-bible, /write-shots, /ffmpeg-master, /karaoke-ass]
 strict_mode: true
 ---
 
 # MUSIC VIDEO BEAT-SYNC & VISUAL RHYTHM ENGINE — RAPID STUDIO WORKFLOW
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-0587 | ELITE TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-1267 | ELITE TIER | 100% OPEN)**
 > Lĩnh vực: **AI Video & Cinema** | Stack thực thi: `Gemini Omni / Veo 3 / Kling / Sora + FFmpeg 7 + Loudnorm -14 LUFS + ASS Subtitles`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

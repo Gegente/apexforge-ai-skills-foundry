@@ -1,17 +1,17 @@
 ---
 name: business-standard-operating-procedures-sop-playbooks-auto-scaling-core
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Standard Operating Procedures (SOP) & Playbooks (Business, PRD & Ops) theo chuẩn Auto-Scaling Core. Tích hợp 4 siêu lệnh (/write-prd, /sop-builder, /pitch-narrative, /contract-review), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3414
+id: SKL-5664
 domain: Business, PRD & Ops
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/write-prd, /sop-builder, /pitch-narrative, /contract-review]
 strict_mode: true
 ---
 
 # STANDARD OPERATING PROCEDURES (SOP) & PLAYBOOKS — AUTO-SCALING CORE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3414 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5664 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Business, PRD & Ops** | Stack thực thi: `Pyramid Principle + RICE + OKR Trees + SOP Specs`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

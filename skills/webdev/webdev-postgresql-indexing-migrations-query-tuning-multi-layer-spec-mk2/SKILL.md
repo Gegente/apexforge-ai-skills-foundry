@@ -1,17 +1,17 @@
 ---
 name: webdev-postgresql-indexing-migrations-query-tuning-multi-layer-spec-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về PostgreSQL Indexing, Migrations & Query Tuning (Web & Full-Stack) theo chuẩn Multi-Layer Spec. Tích hợp 4 siêu lệnh (/scaffold-app, /perf-100, /api-contract, /e2e-verify), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1494
+id: SKL-2544
 domain: Web & Full-Stack
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/scaffold-app, /perf-100, /api-contract, /e2e-verify]
 strict_mode: true
 ---
 
 # POSTGRESQL INDEXING, MIGRATIONS & QUERY TUNING — MULTI-LAYER SPEC MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1494 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2544 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **Web & Full-Stack** | Stack thực thi: `TypeScript 5 + Next.js/React + PostgreSQL + Playwright`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

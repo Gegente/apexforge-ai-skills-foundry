@@ -1,17 +1,17 @@
 ---
 name: ecommerce-subscription-retention-upsell-churn-prevention-auto-scaling-core
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Subscription Retention, Upsell & Churn Prevention (E-Commerce & SaaS) theo chuẩn Auto-Scaling Core. Tích hợp 4 siêu lệnh (/cro-audit, /pricing-tier, /checkout-flow, /winback-seq), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-3098
+id: SKL-5138
 domain: E-Commerce & SaaS
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/cro-audit, /pricing-tier, /checkout-flow, /winback-seq]
 strict_mode: true
 ---
 
 # SUBSCRIPTION RETENTION, UPSELL & CHURN PREVENTION — AUTO-SCALING CORE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-3098 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-5138 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **E-Commerce & SaaS** | Stack thực thi: `GA4 Funnels + Stripe/Shopify + A/B Conversion`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

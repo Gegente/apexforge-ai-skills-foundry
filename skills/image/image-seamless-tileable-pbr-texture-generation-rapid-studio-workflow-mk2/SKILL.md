@@ -1,17 +1,17 @@
 ---
 name: image-seamless-tileable-pbr-texture-generation-rapid-studio-workflow-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Seamless Tileable PBR Texture Generation (AI Image & Branding) theo chuẩn Rapid Studio Workflow. Tích hợp 4 siêu lệnh (/concept-sheet, /thumb-ctr, /studio-shot, /brand-pack), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-2350
+id: SKL-3910
 domain: AI Image & Branding
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/concept-sheet, /thumb-ctr, /studio-shot, /brand-pack]
 strict_mode: true
 ---
 
 # SEAMLESS TILEABLE PBR TEXTURE GENERATION — RAPID STUDIO WORKFLOW MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-2350 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3910 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **AI Image & Branding** | Stack thực thi: `Nano Banana / Imagen 4 / Flux Pro / Midjourney`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

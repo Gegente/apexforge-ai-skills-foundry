@@ -1,17 +1,17 @@
 ---
 name: uiux-dual-theme-dark-light-semantic-color-systems-multi-layer-spec-mk2
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Dual-Theme Dark/Light Semantic Color Systems (UI/UX & Design) theo chuẩn Multi-Layer Spec. Tích hợp 4 siêu lệnh (/design-tokens, /bento-layout, /ux-audit, /micro-polish), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1664
+id: SKL-2824
 domain: UI/UX & Design
 tier: PRO
-version: 6.0.0
+version: 8.0.0
 commands: [/design-tokens, /bento-layout, /ux-audit, /micro-polish]
 strict_mode: true
 ---
 
 # DUAL-THEME DARK/LIGHT SEMANTIC COLOR SYSTEMS — MULTI-LAYER SPEC MK.2
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1664 | PRO TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-2824 | PRO TIER | 100% OPEN)**
 > Lĩnh vực: **UI/UX & Design** | Stack thực thi: `CSS Variables + Fluid Clamp + Figma Variables + WCAG AAA`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)

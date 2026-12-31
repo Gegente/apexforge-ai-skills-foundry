@@ -1,17 +1,17 @@
 ---
 name: 3d-web3d-glb-gltf-optimization-draco-pipeline-strict-qa-pipeline
 description: Kích hoạt khi người dùng cần thiết kế, lập trình hoặc sản xuất thành phẩm chuyên sâu về Web3D GLB/GLTF Optimization & Draco Pipeline (3D, Blender & CAD) theo chuẩn Strict QA Pipeline. Tích hợp 4 siêu lệnh (/bpy-scene, /geo-nodes, /pbr-gold, /pack-glb), khế ước đầu ra, thông số thẩm mỹ studio, neo mã nguồn chạy thật và cổng tự kiểm định 5 điểm chống lỗi.
-id: SKL-1889
+id: SKL-3259
 domain: 3D, Blender & CAD
 tier: MASTER
-version: 6.0.0
+version: 8.0.0
 commands: [/bpy-scene, /geo-nodes, /pbr-gold, /pack-glb]
 strict_mode: true
 ---
 
 # WEB3D GLB/GLTF OPTIMIZATION & DRACO PIPELINE — STRICT QA PIPELINE
 
-> **APEXFORGE V6 STUDIO CERTIFIED SKILL (SKL-1889 | MASTER TIER)**
+> **APEXFORGE V8 STUDIO CERTIFIED SKILL (SKL-3259 | MASTER TIER | 100% OPEN)**
 > Lĩnh vực: **3D, Blender & CAD** | Stack thực thi: `Blender 4.2 bpy + Cycles AgX + CadQuery + glTF-Transform`
 
 ## 1. Siêu Lệnh Thực Thi (Executable Super-Commands)
