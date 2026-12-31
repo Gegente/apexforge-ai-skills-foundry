@@ -1,10 +1,62 @@
 /* =========================================================================
-   APEXFORGE V9 — 1,080 HYPER-SPECIALIZED PROFESSIONAL DOMAINS (25 ECOSYSTEMS)
-   Every single domain is a distinct, industry-grade specialization.
-   1,080 Domains × 10 Skills = 10,800 Skills | 1,080 Domains × 10 Prompts = 10,800 Prompts
+   APEXFORGE V11 — 1,130 HYPER-SPECIALIZED PROFESSIONAL DOMAINS (26 ECOSYSTEMS)
+   Includes Dedicated SKILL TOKEN Category (50 Domains × 20 = 1,000 FREE Packs)
+   for Gemini, Antigravity, ChatGPT, Claude & Grok!
    ========================================================================= */
 
 const SUBDOMAIN_MAP = {
+  skilltoken: [
+    'Gemini Context Caching 90% & Zero-Waste Token Engine',
+    'Antigravity Agent Batched Parallel Calls (-92% Token)',
+    'ChatGPT / Codex Symbolic Memory & 1-Shot Diff Protocol',
+    'Claude Opus / Sonnet Prefix-Cache & AST Slicer (-90%)',
+    'Grok (xAI) Fast-Tier Router & Lossless Compression',
+    'Multi-AI Universal Skill Token Auto-Detect Header',
+    '10x-20x Effective Token Budget Multiplier Architecture',
+    'Unified Diff-Only Code Editing (Zero File Reprinting)',
+    'AST Function-Window Extraction (Read 30 Lines Not 3,000)',
+    'Zero-Preamble & Zero-Filler Direct Output Protocol',
+    'Silent 6-Point Self-Audit (Eliminate 4-Turn Fix Loops)',
+    'Lossless Conversation Compaction & State Hash Snapshot',
+    'Ultra-Dense Spec-DSL Prompt Compiler (5:1 Compression)',
+    'JSON Schema Key-Aliasing & Compact Wire Payloads',
+    'Gemini Gems System-Instruction Ultra-Lean Distillation',
+    'Antigravity SKILL.md Minimal-Overhead Trigger Rules',
+    'Claude Artifacts Surgical Patch & Zero-Echo Workflow',
+    'ChatGPT Custom GPT Memory Pruning & Token Guardrails',
+    'Grok Real-Time Research Summary Ultra-Compact Mode',
+    'Cursor .mdc Context Ignore & Symbol-Only Indexing',
+    'Prefix-Static vs Suffix-Dynamic Prompt Cache Partitioning',
+    'RAG Top-K Semantic Deduplication & Chunk Compression',
+    'Long-Horizon Coding Session Checkpointer (Zero Drift)',
+    'Multi-File Atomic Edit Batching in Single AI Turn',
+    'Deterministic Tool-Call Argument Minification',
+    'Error Stacktrace Slicing & Root-Cause Pinpointing',
+    'Low-Token UI Component & CSS Token Diff Authoring',
+    'Compact SQL Migration & Prisma Schema Delta Engine',
+    'Token-Lean Playwright & Vitest Test Generation',
+    'Ultra-Short Chain-of-Draft Reasoning (CoD -80% Tokens)',
+    'Sparse Attention Anchoring (Anti Lost-in-the-Middle)',
+    'Automated Context Budget Meter & Soft-Cap Warnings',
+    'Model Cascade Routing (Flash/Mini -> Pro/Opus Escalation)',
+    'Zero-Redundancy PR Review & Security Diff Auditor',
+    'Compact API Spec & OpenAPI 3.1 Delta Synthesizer',
+    'Token-Optimal Roblox Luau Modular Refactoring',
+    'Token-Optimal Python OOXML PowerPoint Batch Builder',
+    'Token-Lean FFmpeg & Cinema Shot-List Shorthand',
+    'Compact Translation & Vietnamese Copy Localization',
+    'High-Density Knowledge Graph Extraction (Entity-Edge)',
+    'Zero-Bloat Documentation & README Diff Updater',
+    'Streaming Structured Output & Early-Stop Token Guard',
+    'Local Script Offloading (Run Shell/AST Instead of LLM)',
+    'Cross-Session Project Memory Card (< 400 Tokens)',
+    'Smart Image Downscaling & Vision Token Saver (-75%)',
+    'PDF / Large Doc Table-of-Contents Selective Reader',
+    'Compact Regex, Cron & CLI One-Liner Synthesizer',
+    'Enterprise Team API Spend Reduction (-85% Monthly Bill)',
+    'Zero-Hallucination Citation ID Shorthand ([S1]..[S9])',
+    'Hyper-Endurance 100-Turn Coding Session Token Protocol'
+  ],
   getai: [
     'Semantic DSL Prompt Compression (-85% Token)',
     'Anti-Laziness High-Density Zero-Fluff Execution',

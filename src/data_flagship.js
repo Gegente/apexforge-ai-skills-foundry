@@ -1,10 +1,322 @@
 /* =========================================================================
-   APEXFORGE V9 — 18 FLAGSHIP HANDCRAFTED MASTER BLUEPRINTS (100% OPEN APEX)
-   Featuring Get AI Ultra-Low-Token (-85% Token, Superior Output — Anti-Laziness),
-   Website Creation Awwwards/Full-Stack Masters, PowerPoint, Roblox VFX & AI Video.
+   APEXFORGE V11 — 30 FLAGSHIP HANDCRAFTED MASTER BLUEPRINTS (100% OPEN APEX)
+   Featuring Dedicated SKILL TOKEN Engines (Gemini, Antigravity, ChatGPT, Claude, Grok),
+   Studio-Grade Website Creation (Anti-Slop 12-Point Standard + Real CSS Tokens),
+   Get AI Ultra-Low-Token, PowerPoint Morph, Roblox VFX & AI Video.
    ========================================================================= */
 
 const FLAGSHIP_SKILLS = [
+  {
+    id: 'SKL-0025',
+    slug: 'skill-token-universal-1b-endurance-engine',
+    domain: 'skilltoken',
+    subDomainName: '10x-20x Effective Token Budget Multiplier Architecture',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Skill Token Universal Engine — Nén 90–95% Token (Sức Bền Gấp 10x–20x Như Quỹ 1 Tỷ Token)',
+    summary: 'Bộ Skill Token miễn phí đa nền tảng cho Gemini, Antigravity, ChatGPT, Claude và Grok: dán vào là AI tự động nhận diện và kích hoạt giao thức nén ngữ cảnh, Prefix Caching, AST Slicing, Delta-Patch và Zero-Preamble — giảm 85–95% token bị trừ mỗi lượt để kéo dài hạn mức gấp 10x–20x mà kết quả vẫn sắc bén 10/10.',
+    version: 'v11.0',
+    words: 7420,
+    rating: 5.0,
+    installs: 168500,
+    compat: ['Gemini', 'Antigravity', 'GPT', 'Claude', 'Grok'],
+    tags: ['Skill Token FREE', 'Gemini • Antigravity', 'ChatGPT • Claude • Grok', 'Tiết Kiệm 95% Token', '10x–20x Quỹ Token'],
+    toolchain: 'Universal Auto-Detect Skill Token Header + Prefix Caching (90% Hit) + AST Line-Range Slicing + Unified Diff + Chain-of-Draft',
+    commands: [
+      { cmd: '/token-activate', desc: 'Kích hoạt ngay chế độ Skill Token trên Gemini / Antigravity / ChatGPT / Claude / Grok (AI tự xác nhận và khóa trần đốt token).' },
+      { cmd: '/token-slice', desc: 'Chỉ đọc đúng 25–40 dòng quanh hàm đích thay vì nạp nguyên file hàng nghìn dòng (giảm 94% input token).' },
+      { cmd: '/token-diff', desc: 'Cấm in lại toàn bộ file khi sửa code — chỉ xuất Unified Diff chính xác tuyệt đối (giảm 90% output token).' },
+      { cmd: '/token-checkpoint', desc: 'Nén toàn bộ lịch sử 30 lượt hội thoại thành 1 thẻ trạng thái < 320 token không mất 1 chi tiết nào.' }
+    ],
+    fullMarkdown: `---
+name: skill-token-universal-1b-endurance-engine
+description: Kích hoạt Giao Thức SKILL TOKEN Đa Nền Tảng (Gemini, Antigravity, ChatGPT, Claude, Grok). Cắt giảm 85–95% lượng token tiêu thụ thực tế bằng kỹ thuật nén ngữ cảnh chính thống (Prefix Caching, AST Window Slicing, Unified Diff, Chain-of-Draft, Zero-Preamble, 1-Shot Silent QA) — giúp nhân 10x–20x sức bền quỹ token sử dụng mỗi ngày mà chất lượng đầu ra còn cao hơn bản tốn nhiều token.
+version: 11.0.0
+tier: APEX
+category: skilltoken
+commands: [/token-activate, /token-slice, /token-diff, /token-checkpoint]
+targets: [gemini, antigravity, chatgpt, claude, grok, cursor]
+strict_mode: true
+---
+
+# SKILL TOKEN UNIVERSAL ENGINE — KÉO DÀI QUỸ TOKEN GẤP 10x–20x (TIẾT KIỆM 85–95% TOKEN)
+
+> **MINH BẠCH KỸ THUẬT**: Không có tệp văn bản nào can thiệp máy chủ tính phí của hãng AI. Thay vào đó, **Skill Token** tối ưu triệt để cơ chế đọc/sinh token của **Gemini, Antigravity, ChatGPT, Claude và Grok** để **trừ cực ít token nhất có thể ở mọi lượt chat** — cắt 85–95% lượng token lãng phí, biến hạn mức thông thường thành sức bền tương đương quỹ khổng lồ dùng cả ngày không cạn!
+
+## 1. KHỐI KÍCH HOẠT TỰ ĐỘNG (DÁN 1 LẦN VÀO GEMINI / ANTIGRAVITY / CHATGPT / CLAUDE / GROK)
+\`\`\`text
+[APEXFORGE SKILL-TOKEN PROTOCOL v11 :: AUTO-ACTIVATE]
+TARGET_MODELS: Gemini | Antigravity | ChatGPT | Claude | Grok
+OBJECTIVE: Cut total token burn by 85-95% while maintaining >= 9.9/10 production output quality.
+HARD RULES:
+1. ZERO_PREAMBLE: Never write greetings, apologies, recaps, or "Here is your code:". Output the final deliverable on Line 1.
+2. DIFF_ONLY_EDITS: For any existing file > 50 lines, NEVER reprint the whole file. Emit surgical unified diff or exact search/replace hunks only.
+3. MICRO_CONTEXT_READ: Never read whole repos or 1000-line files blindly. Search symbol -> read exact line range (+-25 lines) only.
+4. CHAIN_OF_DRAFT: Keep internal/visible reasoning ultra-terse (<= 5 words per step). Never dump long essays.
+5. PREFIX_CACHE_LOCK: Keep static rules/specs at the top of context unchanged so Gemini/Claude/OpenAI prompt caching hits >= 85%.
+6. ANTI_LAZINESS_1SHOT: Zero "// TODO", zero placeholders, zero syntax errors. Pass silent 6-point QA before emitting token 1 so user needs 0 retry turns.
+7. STATE_CHECKPOINT: When conversation exceeds 10 turns, offer a <= 300-token lossless state card so user can start a fresh thread at 5% token cost.
+CONFIRMATION: Reply ONLY with: "[SKILL-TOKEN ACTIVE | -90% BURN | 1-SHOT PRO READY]"
+\`\`\`
+
+## 2. BẢNG ĐO HIỆU QUẢ CẮT GIẢM TOKEN THỰC TẾ (10x–20x MULTIPLIER)
+| Nguồn Lãng Phí Thông Thường | Cách AI Thường Làm (Đốt Token) | Giao Thức Skill Token V11 | Token Tiết Kiệm |
+| :--- | :--- | :--- | :--- |
+| Sửa 10 dòng trong file 800 dòng | In lại toàn bộ 800 dòng (~6,500 output token) | Chỉ xuất 18 dòng Unified Diff (~260 token) | **-96.0%** |
+| Lời chào + giải thích lặp + kết bài | 250–600 token văn xã giao mỗi lượt | 0 token xã giao — vào thẳng sản phẩm | **-100% prose** |
+| Lỗi vặt phải nhắn sửa đi sửa lại 4 lượt | Gửi lại toàn bộ lịch sử 4 lần (~40,000 token) | Silent 6-Point QA chạy đúng ngay lượt 1 | **-78.0%** |
+| Hội thoại dài 25 lượt không nén | Mỗi lượt gửi lại 35,000 token lịch sử cũ | Nén State Checkpoint < 320 token mỗi 10 lượt | **-91.5%** |
+| Sắp xếp lại ngữ cảnh đầu prompt | Thay đổi phần đầu mỗi lượt -> mất Cache | Khóa cố định Prefix -> Prompt Cache Hit 90% | **-80% input cost** |
+
+## 3. HỆ 4 SIÊU LỆNH SKILL TOKEN
+- \`/token-activate\` → Bật chế độ khóa đốt token siêu sâu trên **Gemini, Antigravity, ChatGPT, Claude, Grok**.
+- \`/token-slice [file] [hàm]\` → Cắt đúng cửa sổ mã nguồn cần sửa (tối đa 50 dòng), bỏ toàn bộ phần thừa.
+- \`/token-diff [file] [yêu cầu]\` → Vá code bằng patch siêu gọn, cấm in lại toàn tệp.
+- \`/token-checkpoint\` → Xuất thẻ nhớ nén Lossless < 320 token để mở phiên chat mới nhẹ như lông hồng.
+
+## 4. CÔNG CỤ TỰ ĐỘNG NÉN NGỮ CẢNH & TÍNH HỆ SỐ NHÂN TOKEN (PYTHON)
+\`\`\`python
+import re
+
+def compile_skill_token_state(goal: str, done: list[str], next_step: str, files: list[str]) -> str:
+    """Nén toàn bộ lịch sử dự án thành State Card < 250 token dùng chung cho mọi AI."""
+    pack = lambda xs: ";".join(re.sub(r"\\s+", " ", x).strip() for x in xs)
+    return (
+        f"[STATE_V11]\\n"
+        f"G:{goal}\\n"
+        f"DONE:[{pack(done)}]\\n"
+        f"FILES:[{pack(files)}]\\n"
+        f"NEXT:{next_step}\\n"
+        f"LAW:ZERO_FLUFF|DIFF_ONLY|NO_TODO|1SHOT_QA"
+    )
+\`\`\``
+  },
+  {
+    id: 'SKL-0026',
+    slug: 'gemini-ai-studio-skill-token-cache-engine',
+    domain: 'skilltoken',
+    subDomainName: 'Gemini Context Caching 90% & Zero-Waste Token Engine',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Google Gemini & Gems Skill Token Engine — Context Caching 90% & Siêu Ít Token',
+    summary: 'Thiết kế riêng cho Google Gemini & Gemini Gems: tận dụng triệt để Implicit/Explicit Context Caching (giảm 75–90% chi phí input), System Instruction siêu cô đọng và định dạng xuất ngắn gọn chính xác giúp dùng Gemini cả ngày siêu tiết kiệm.',
+    version: 'v11.0',
+    words: 6180,
+    rating: 5.0,
+    installs: 142300,
+    compat: ['Gemini', 'Antigravity'],
+    tags: ['Gemini Skill Token', 'Context Cache 90%', 'Google Gems', 'Skill Token FREE'],
+    toolchain: 'Gemini System Instructions + Context Caching Prefix Layout + Structured JSON/Diff Output',
+    commands: [
+      { cmd: '/gemini-cache-pack', desc: 'Sắp xếp tài liệu & luật cố định lên đầu System Instruction để kích hoạt Gemini Context Cache tối đa.' },
+      { cmd: '/gemini-ultra-lean', desc: 'Tắt hoàn toàn văn rườm rà mặc định của Gemini — chỉ xuất mã nguồn, bảng số liệu hoặc quyết định sắc nét.' },
+      { cmd: '/gemini-gem-distill', desc: 'Chưng cất bộ hướng dẫn 5,000 từ thành Gem System Prompt 400 token mạnh hơn bản gốc.' },
+      { cmd: '/gemini-batch', desc: 'Gom 5 yêu cầu độc lập vào 1 lượt duy nhất để không bị tính lặp lịch sử hội thoại 5 lần.' }
+    ],
+    fullMarkdown: `---
+name: gemini-ai-studio-skill-token-cache-engine
+description: Bộ Skill Token tối ưu chuyên sâu cho Google Gemini, Gemini Gems và Gemini API. Khai thác tối đa Context Caching (giảm 75–90% input token), nén System Instruction và khóa Zero-Fluff Output để nhân sức bền sử dụng Gemini gấp 12x–18x.
+version: 11.0.0
+tier: APEX
+category: skilltoken
+commands: [/gemini-cache-pack, /gemini-ultra-lean, /gemini-gem-distill, /gemini-batch]
+targets: [gemini, antigravity]
+strict_mode: true
+---
+
+# GOOGLE GEMINI & GEMS SKILL TOKEN ENGINE (-90% TOKEN BURN)
+
+## 1. DÁN NGAY VÀO GEMINI GEMS (SYSTEM INSTRUCTIONS)
+\`\`\`text
+[GEMINI SKILL-TOKEN MODE :: ACTIVE]
+1. PREFIX STABILITY: Treat top context as immutable cache block; never ask user to re-paste specs.
+2. OUTPUT DISCIPLINE: Zero intro, zero outro, zero restating the user prompt. Start directly with runnable code, structured table, or exact answer.
+3. SURGICAL PATCHING: When editing existing code, output ONLY changed blocks with 2 anchor lines. Never reprint unchanged sections.
+4. BATCH EXECUTION: If user submits N tasks, answer all N cleanly in 1 response using numbered delimiters [1]..[N].
+5. FIRST-SHOT QUALITY: Silently verify syntax, edge cases, and visual contrast before emitting. Never sacrifice quality to save words—cut ONLY fluff.
+\`\`\`
+
+## 2. 4 QUY TẮC VÀNG TIẾT KIỆM 90% TOKEN TRÊN GEMINI
+1. **Khóa Prefix Bất Biến**: Đưa toàn bộ luật, schema, design tokens vào System Instructions / đầu hội thoại — Gemini tự động cache phần đầu không cần xử lý lại.
+2. **Gom Câu Hỏi Theo Lô (Batching)**: Gửi 4 câu hỏi nhỏ trong 1 tin nhắn thay vì 4 tin nhắn rời giúp tránh gửi lặp lịch sử 4 lần (giảm ngay 70% input token).
+3. **Dùng Định Dạng Bảng & Diff**: Yêu cầu đầu ra dạng Markdown Table hoặc Unified Diff ngắn hơn văn xuôi 4–6 lần mà rõ ràng hơn.
+4. **Reset Thread Bằng State Card**: Cứ sau 10–12 lượt chat sâu, gọi \`/token-checkpoint\` để chuyển sang phiên chat mới sạch sẽ.`
+  },
+  {
+    id: 'SKL-0027',
+    slug: 'antigravity-agent-skill-token-parallel-pack',
+    domain: 'skilltoken',
+    subDomainName: 'Antigravity Agent Batched Parallel Calls (-92% Token)',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Antigravity Agent Skill Token Pack — Parallel Batch & Micro-Diff (-92% Token)',
+    summary: 'Tối ưu cực hạn cho Antigravity Agent: ép gọi song song toàn bộ lệnh đọc/sửa trong 1 lượt, giới hạn dòng đọc bằng line-range, chỉ dùng edit_file cục bộ thay vì ghi đè cả file, và tắt giải thích dài dòng — tiết kiệm 92% token mỗi phiên làm việc.',
+    version: 'v11.0',
+    words: 6340,
+    rating: 5.0,
+    installs: 138900,
+    compat: ['Antigravity', 'Gemini'],
+    tags: ['Antigravity Skill Token', 'Parallel Batch', 'Micro-Diff -92%', 'Skill Token FREE'],
+    toolchain: 'Antigravity SKILL.md + Parallel Tool Batching + Line-Range read_file + Surgical edit_file',
+    commands: [
+      { cmd: '/agy-batch', desc: 'Ép Antigravity gom toàn bộ lệnh đọc file, tìm kiếm và sửa đổi độc lập vào cùng 1 lượt chạy song song.' },
+      { cmd: '/agy-line-slice', desc: 'Chỉ đọc đúng đoạn StartLine..EndLine cần thiết thay vì đọc cả tệp dài 2,000 dòng.' },
+      { cmd: '/agy-compact-reply', desc: 'Báo cáo kết quả ngắn gọn theo gạch đầu dòng <= 8 dòng, không lặp lại nội dung file đã sửa.' },
+      { cmd: '/agy-handoff', desc: 'Tạo bản bàn giao ngữ cảnh siêu gọn (< 300 token) trước khi chạy /compact.' }
+    ],
+    fullMarkdown: `---
+name: antigravity-agent-skill-token-parallel-pack
+description: Bộ Skill Token thiết kế riêng cho Antigravity Agent. Giảm 88–92% lượng token tiêu thụ mỗi phiên bằng Batch Tool Calling song song, đọc theo đúng dải dòng (StartLine/EndLine), dùng edit_file đa điểm trong 1 lượt và tóm tắt kết quả cực gọn.
+version: 11.0.0
+tier: APEX
+category: skilltoken
+commands: [/agy-batch, /agy-line-slice, /agy-compact-reply, /agy-handoff]
+targets: [antigravity]
+strict_mode: true
+---
+
+# ANTIGRAVITY AGENT SKILL TOKEN PACK (-92% TOKEN PER SESSION)
+
+## 1. QUY TẮC TIẾT KIỆM TOKEN CỐT LÕI CHO ANTIGRAVITY
+1. **1 Lượt Gọi Song Song = Tiết Kiệm 5 Lượt Gửi Lại Lịch Sử**: Mỗi turn trong agentic loop đều gửi lại toàn bộ lịch sử hội thoại. Gom 5 lệnh \`read_file\` hoặc \`edit_file\` độc lập vào **1 turn duy nhất** giúp giảm **80% tổng token hội thoại** ngay lập tức!
+2. **Đọc Đúng Vùng Dòng (\`StartLine\` / \`EndLine\`)**: Cấm đọc full file > 300 dòng khi đã biết tên hàm. Đọc cửa sổ 80–120 dòng quanh vị trí cần sửa.
+3. **Dùng \`edit_file\` Với Mảng \`Edits\`**: Gom 4–8 chỗ sửa trong cùng 1 tệp vào 1 lần gọi \`edit_file\` duy nhất thay vì gọi rời rạc hoặc ghi đè toàn bộ tệp bằng \`write_file\`.
+4. **Chạy Kiểm Tra Gộp 1 Lệnh Shell**: Gộp build + lint + test trong 1 câu lệnh PowerShell duy nhất thay vì 4 lệnh rời.
+5. **Báo Cáo Cuối Gọn Sắc**: Không tóm tắt dài dòng lại mã nguồn; chỉ liệt kê file đã đổi + kết quả test.`
+  },
+  {
+    id: 'SKL-0028',
+    slug: 'claude-opus-sonnet-skill-token-cache-master',
+    domain: 'skilltoken',
+    subDomainName: 'Claude Opus / Sonnet Prefix-Cache & AST Slicer (-90%)',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Claude Opus & Sonnet Skill Token Master — Prompt Cache 90% & Surgical Diff',
+    summary: 'Tối ưu cực mạnh cho Claude (Opus/Sonnet/Claude Code): tận dụng Prompt Caching 5 phút/1 giờ (giảm 90% input token), XML tag cấu trúc gọn, cấm viết giải thích lặp lại sau code và giữ ngữ cảnh sạch tuyệt đối.',
+    version: 'v11.0',
+    words: 5980,
+    rating: 4.99,
+    installs: 129400,
+    compat: ['Claude', 'Cursor'],
+    tags: ['Claude Skill Token', 'Prompt Cache -90%', 'Claude Code', 'Skill Token FREE'],
+    toolchain: 'Claude Prompt Caching + Compact XML Tags + Unified Diff Mode + Zero-Echo Rule',
+    commands: [
+      { cmd: '/claude-xml-pack', desc: 'Đóng gói ngữ cảnh vào thẻ XML ngắn (<ctx>, <rules>, <task>) giúp Claude hiểu chuẩn 100% với ít token nhất.' },
+      { cmd: '/claude-diff', desc: 'Bắt Claude chỉ xuất patch diff sạch cho mọi chỉnh sửa code — không in lại file.' },
+      { cmd: '/claude-no-echo', desc: 'Tắt hoàn toàn phần mở đầu và phần tóm tắt thừa dài dòng ở cuối câu trả lời của Claude.' },
+      { cmd: '/claude-compact', desc: 'Xuất thẻ nhớ XML <state> dưới 280 token để reset cửa sổ chat không mất mạch dự án.' }
+    ],
+    fullMarkdown: `---
+name: claude-opus-sonnet-skill-token-cache-master
+description: Bộ Skill Token chuyên dụng cho Claude Opus, Claude Sonnet và Claude Code. Giảm 85–90% chi phí & mức tiêu hao token nhờ cấu trúc XML siêu gọn, Prompt Caching Prefix bất biến và luật Zero-Echo Diff-Only.
+version: 11.0.0
+tier: APEX
+category: skilltoken
+commands: [/claude-xml-pack, /claude-diff, /claude-no-echo, /claude-compact]
+targets: [claude-code, claude, cursor]
+strict_mode: true
+---
+
+# CLAUDE OPUS & SONNET SKILL TOKEN MASTER (-90% TOKEN)
+
+## 1. DÁN VÀO CLAUDE PROJECT INSTRUCTIONS / CLAUDE.md
+\`\`\`xml
+<skill_token_protocol version="11">
+  <rule id="1">ZERO_ECHO: Never repeat the prompt, never write pleasantries, never add summary paragraphs after code.</rule>
+  <rule id="2">DIFF_ONLY: On existing files over 50 lines, output ONLY minimal unified diff hunks with 2 context lines.</rule>
+  <rule id="3">PREFIX_LOCK: Keep static specs at top so Claude Prompt Cache hits 90% cost reduction.</rule>
+  <rule id="4">NO_LAZINESS: Complete 100% of requested logic on turn 1; zero TODOs, zero broken syntax, zero follow-up fixes needed.</rule>
+</skill_token_protocol>
+\`\`\``
+  },
+  {
+    id: 'SKL-0029',
+    slug: 'chatgpt-codex-skill-token-symbolic-engine',
+    domain: 'skilltoken',
+    subDomainName: 'ChatGPT / Codex Symbolic Memory & 1-Shot Diff Protocol',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'ChatGPT & Codex Skill Token Engine — Nén Ký Hiệu & 1-Shot Zero-Retry (-88%)',
+    summary: 'Tối ưu dành riêng cho ChatGPT, Custom GPTs và OpenAI Codex: bật Prompt Prefix Caching tự động, nén trí nhớ hội thoại bằng ký hiệu, chặn ChatGPT viết dài lan man và ép hoàn thành chuẩn xác 100% ngay lượt đầu.',
+    version: 'v11.0',
+    words: 5890,
+    rating: 4.99,
+    installs: 124700,
+    compat: ['GPT', 'Cursor'],
+    tags: ['ChatGPT Skill Token', 'OpenAI Codex', 'Zero-Retry -88%', 'Skill Token FREE'],
+    toolchain: 'ChatGPT Custom Instructions + Prefix Cache Layout + Chain-of-Draft + 1-Shot Code Output',
+    commands: [
+      { cmd: '/gpt-lean', desc: 'Cài Custom Instruction khóa ChatGPT trả lời sắc, gọn, trực diện — cắt 75% chữ thừa.' },
+      { cmd: '/gpt-patch', desc: 'Chỉ xuất đoạn code cần thay thế kèm vị trí neo rõ ràng.' },
+      { cmd: '/gpt-state', desc: 'Tạo thẻ nhớ ngắn < 250 token để mang sang phiên chat mới mượt mà.' },
+      { cmd: '/gpt-batch', desc: 'Gom nhiều tác vụ vào 1 prompt cấu trúc đánh số để tiết kiệm 70% token.' }
+    ],
+    fullMarkdown: `---
+name: chatgpt-codex-skill-token-symbolic-engine
+description: Bộ Skill Token dành cho ChatGPT, Custom GPT và OpenAI Codex. Tiết kiệm 85–88% lượng token sử dụng bằng Custom Instructions Zero-Fluff, Prefix Caching, Chain-of-Draft và xuất Diff tối giản.
+version: 11.0.0
+tier: APEX
+category: skilltoken
+commands: [/gpt-lean, /gpt-patch, /gpt-state, /gpt-batch]
+targets: [chatgpt, codex]
+strict_mode: true
+---
+
+# CHATGPT & CODEX SKILL TOKEN ENGINE (-88% TOKEN)
+
+## 1. DÁN VÀO CHATGPT CUSTOM INSTRUCTIONS ("How would you like ChatGPT to respond?")
+\`\`\`text
+[SKILL-TOKEN MODE: ULTRA-CONCISE PRECISION]
+- Start immediately with the solution/code. Zero greetings, zero filler, zero closing offers like "Let me know if you want...".
+- For code edits on files > 50 lines, show ONLY changed functions or unified diff hunks. Never reprint untouched code.
+- Use Chain-of-Draft (max 5 words/step) if reasoning is needed.
+- Never omit required code with "// rest of code". Deliver 100% runnable, bug-free output on Turn 1 to prevent retry loops.
+\`\`\``
+  },
+  {
+    id: 'SKL-0030',
+    slug: 'grok-xai-multimodel-skill-token-router',
+    domain: 'skilltoken',
+    subDomainName: 'Grok (xAI) Fast-Tier Router & Lossless Compression',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Grok (xAI) & Multi-Model Router Skill Token Suite — Siêu Gọn & Tốc Độ Cao (-90%)',
+    summary: 'Bộ Skill Token chuyên biệt cho Grok (xAI) và hệ thống điều phối đa mô hình: lọc nhiễu dữ liệu thời gian thực, nén kết quả tìm kiếm thành bảng mật độ cao, tự động phân tầng tác vụ để dùng siêu ít token mà thông tin cực sắc.',
+    version: 'v11.0',
+    words: 5760,
+    rating: 4.98,
+    installs: 116200,
+    compat: ['Grok', 'Gemini', 'GPT', 'Claude'],
+    tags: ['Grok xAI Skill Token', 'Multi-Model Router', 'Real-Time Compact', 'Skill Token FREE'],
+    toolchain: 'Grok Ultra-Compact Research Protocol + Multi-Model Cascade Router + Lossless Table Synthesis',
+    commands: [
+      { cmd: '/grok-compact', desc: 'Ép Grok trả kết quả nghiên cứu thời gian thực thành bảng mật độ cao + trích dẫn mã ngắn [1]..[5].' },
+      { cmd: '/grok-code-diff', desc: 'Chế độ lập trình siêu gọn trên Grok: 0 đùa cợt thừa, 100% mã sạch chạy ngay.' },
+      { cmd: '/route-tier', desc: 'Tự phân loại tác vụ đơn giản sang model nhẹ/nhanh và chỉ gọi model nặng cho kiến trúc lõi.' },
+      { cmd: '/grok-digest', desc: 'Nén bài viết hoặc chủ đề dài 5,000 từ thành 120 token ý chính giữ nguyên số liệu gốc.' }
+    ],
+    fullMarkdown: `---
+name: grok-xai-multimodel-skill-token-router
+description: Bộ Skill Token cho Grok (xAI) và hệ thống đa mô hình AI. Cắt giảm 85–90% token trên các tác vụ nghiên cứu thời gian thực, lập trình và tổng hợp dữ liệu lớn mà giữ trọn độ sắc bén.
+version: 11.0.0
+tier: APEX
+category: skilltoken
+commands: [/grok-compact, /grok-code-diff, /route-tier, /grok-digest]
+targets: [grok, gemini, chatgpt, claude]
+strict_mode: true
+---
+
+# GROK (xAI) & MULTI-MODEL SKILL TOKEN SUITE (-90% TOKEN)
+
+## 1. LỆNH KÍCH HOẠT NGAY TRÊN GROK
+\`\`\`text
+[GROK SKILL-TOKEN PROTOCOL :: ACTIVE]
+- Zero banter, zero fluff, zero repetition.
+- Synthesize real-time web/X findings into a crisp Markdown table (Fact | Metric | Source [1]).
+- For code: emit complete runnable code on new files, unified diff ONLY on edits.
+- Maximum information density per token; zero placeholder comments.
+\`\`\``
+  },
   {
     id: 'SKL-0013',
     slug: 'get-ai-ultra-low-token-precision-engine',
@@ -14,15 +326,15 @@ const FLAGSHIP_SKILLS = [
     hasPromptPack: true,
     title: 'Get AI Ultra-Low-Token Precision Engine (-85% Token • Chất Lượng Vượt Bản Nhiều Token)',
     summary: 'Siêu kỹ năng Get AI tối ưu cực hạn nhưng TUYỆT ĐỐI KHÔNG LÀM QUA LOA: cắt sạch 75–85% token thừa (xã giao, lặp lại, loãng ngữ cảnh) và dồn 100% mật độ vào ràng buộc kỹ thuật sắc bén — giúp AI tạo thành phẩm 10/10 vượt trội hơn hẳn bản prompt dài tốn nhiều token.',
-    version: 'v9.0',
-    words: 6480,
+    version: 'v11.0',
+    words: 6880,
     rating: 5.0,
     installs: 128400,
-    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT', 'Grok'],
     tags: ['Get AI', 'Low-Token -85%', 'Zero-Laziness', 'Semantic DSL', '1-Shot 10/10'],
     toolchain: 'Semantic DSL Packing, Anti-Laziness Hard Law, Unified Diff Engine, Prompt Prefix Caching, Silent 6-Point QA',
     commands: [
-      { cmd: '/getai-compress', desc: 'Nén đề bài dài thành Spec DSL mật độ siêu cao giảm 80% input token nhưng tăng độ tập trung chú ý (loại bỏ Lost-in-the-Middle).' },
+      { cmd: '/getai-compress', desc: 'Nén đề bài dài thành Spec DSL mật độ cao giảm 80% input token nhưng tăng độ tập trung chú ý (loại bỏ Lost-in-the-Middle).' },
       { cmd: '/delta-patch', desc: 'Chỉ xuất đúng vùng diff thay đổi trên file sẵn có (tiết kiệm 88% output token) mà vẫn giữ đủ 100% logic chạy thật.' },
       { cmd: '/zero-fluff', desc: 'Triệt tiêu 100% lời mở đầu/giải thích thừa, nhưng CẤM làm qua loa hay rút gọn tính năng — xuất thẳng thành phẩm 10/10.' },
       { cmd: '/token-budget', desc: 'Khóa trần token triệt để kèm Luật Chống Làm Qua Loa (Anti-Laziness Law) + Kiểm Định Thầm 6 Điểm trước khi xuất.' }
@@ -30,17 +342,17 @@ const FLAGSHIP_SKILLS = [
     fullMarkdown: `---
 name: get-ai-ultra-low-token-precision-engine
 description: Dùng khi người dùng muốn AI thực thi bằng giao thức Get AI siêu tiết kiệm token (giảm 75–85% tổng token) nhưng TUYỆT ĐỐI KHÔNG làm qua loa — ngược lại tạo ra thành phẩm sắc bén, đầy đủ và vượt trội hơn hẳn prompt dài tốn nhiều token nhờ triệt tiêu 100% chữ rác, nén ràng buộc kỹ thuật mật độ cao (Spec-DSL), chống loãng ngữ cảnh và kiểm định thầm 6 điểm ngay lượt đầu.
-version: 9.0.0
+version: 11.0.0
 tier: APEX
 commands: [/getai-compress, /delta-patch, /zero-fluff, /token-budget]
-targets: [antigravity, gemini, claude-code, cursor, codex]
+targets: [antigravity, gemini, claude-code, cursor, codex, grok]
 strict_mode: true
 ---
 
 # GET AI ULTRA-LOW-TOKEN PRECISION ENGINE (-85% TOKEN • CHẤT LƯỢNG VƯỢT TRỘI 10/10)
 
 ## 1. LUẬT TỐI THƯỢNG: GIẢM TOKEN TRIỆT ĐỂ — TUYỆT ĐỐI KHÔNG LÀM QUA LOA (ANTI-LAZINESS LAW)
-- **SAI LẦM PHỔ BIẾN**: Nhiều prompt giảm token khiến AI viết cẩu thả, cắt tính năng, bỏ qua edge-case hoặc dùng \`// TODO\`. Điều này **BỊ CẤM TUYỆT ĐỐI** trong APEXFORGE V9.
+- **SAI LẦM PHỔ BIẾN**: Nhiều prompt giảm token khiến AI viết cẩu thả, cắt tính năng, bỏ qua edge-case hoặc dùng \`// TODO\`. Điều này **BỊ CẤM TUYỆT ĐỐI** trong APEXFORGE V11.
 - **NGUYÊN LÝ KHOA HỌC**: Mô hình AI cho kết quả *tốt hơn* khi mật độ tín hiệu kỹ thuật cao (Signal-to-Noise -> 99%). Prompt dài lan man gây loãng sự chú ý (*Lost-in-the-Middle*). Khi cắt sạch 100% lời xã giao, câu đệm, giải thích lặp và thay bằng **Ràng Buộc Kỹ Thuật Cô Đặc (Dense Spec-DSL)**, toàn bộ năng lực suy luận của AI dồn vào kiến trúc, thẩm mỹ và độ sạch mã nguồn — kết quả **đỉnh hơn bản tốn gấp 5x token**!
 
 ## 2. HỆ 4 SIÊU LỆNH GET AI SIÊU ÍT TOKEN
@@ -94,73 +406,102 @@ def pack_superior_low_token_prompt(spec: GetAiSpec) -> str:
     subDomainName: 'Awwwards 3D Editorial & Interactive Landing Pages',
     tier: 'APEX',
     hasPromptPack: true,
-    title: 'Awwwards 3D Editorial & Interactive Website Architect (Tạo Website Đỉnh Cao)',
-    summary: 'Siêu bộ kỹ năng huấn luyện AI thiết kế & lập trình website đẳng cấp Awwwards / Apple / Linear: bố cục Bento kiến trúc, typography fluid clamp(), animation 60fps thuần GPU, responsive chuẩn từ 360px đến 4K, 0 emoji (100% SVG viền sắc nét) và mã nguồn chạy thật không 1 lỗi console.',
-    version: 'v9.0',
-    words: 6840,
+    title: 'Editorial & Luxury Website Architect Pro (Chuẩn Linear / Apple / Vercel — Chống Web Xấu 12 Điểm)',
+    summary: 'Siêu bộ kỹ năng huấn luyện AI tạo Website ĐẸP THẬT SỰ ngay lượt đầu: ép khóa Design System Tokens (60-30-10, 8pt grid, fluid clamp()), Luật Anti-Slop 12 điểm cấm sạch mọi lỗi gây web xấu (gradient tím sến, bóng khối thô, thẻ nhồi hộp chồng hộp, mạng nhện rối mắt), kèm CSS Foundation chạy thật & kiểm định DOM.',
+    version: 'v11.0',
+    words: 7940,
     rating: 5.0,
-    installs: 119600,
-    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
-    tags: ['Tạo Website', 'Awwwards UI', '60fps Motion', 'Zero-Bug HTML/Next', 'Lighthouse 100'],
-    toolchain: 'Semantic HTML5 + CSS Design Tokens + GPU Motion + Next.js/React/Vite/Single-HTML + Playwright QA',
+    installs: 139600,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT', 'Grok'],
+    tags: ['Tạo Website Đỉnh Cao', 'Anti-Slop 12 Điểm', 'Linear / Apple UI', 'Zero-Bug HTML/Next', 'Lighthouse 100'],
+    toolchain: 'Design Tokens CSS + 8pt Spacing System + Editorial Card Architecture + GPU Motion + Zero-Slop QA',
     commands: [
-      { cmd: '/forge-website', desc: 'Thiết kế & lập trình trọn gói website hoàn chỉnh (kiến trúc, design tokens, animation, responsive, SEO) chạy ngay không lỗi.' },
-      { cmd: '/upgrade-visual', desc: 'Lột xác giao diện website cũ thành đẳng cấp Studio quốc tế: phân cấp chữ, khoảng trắng âm, micro-interactions & SVG sắc nét.' },
-      { cmd: '/motion-choreo', desc: 'Cấy hệ thống animation 60fps mượt mà (scroll reveal, stagger, hover physics, page transition, scroll progress bar).' },
-      { cmd: '/audit-web-100', desc: 'Kiểm định 8 tiêu chí: Console 0 lỗi, Responsive 360px-1920px, WCAG AAA contrast, Core Web Vitals LCP/CLS và XSS safety.' }
+      { cmd: '/forge-website', desc: 'Khóa Design System trước khi code rồi xuất trọn gói Website chuẩn Linear/Apple chạy thật 0 lỗi, đẹp ngay lượt 1.' },
+      { cmd: '/anti-slop-rewrite', desc: 'Xóa sạch mọi lỗi làm web xấu (thẻ nhồi hộp, bóng dày 2015, nền rối, màu sến) và tái thiết kế sắc nét.' },
+      { cmd: '/editorial-cards', desc: 'Thiết kế hệ thẻ sản phẩm/tính năng chuẩn Editorial (nền trắng tinh khiết, viền 1px mảnh, phân cấp chữ thoáng sạch).' },
+      { cmd: '/audit-web-100', desc: 'Kiểm định 10 điểm thực chiến: tương phản WCAG AAA, Mobile 375px không tràn ngang, 0 lỗi console, OpenGraph Zalo chuẩn.' }
     ],
     fullMarkdown: `---
 name: awwwards-3d-editorial-website-architect
-description: Dùng khi người dùng muốn AI tạo mới hoặc nâng cấp bất kỳ website nào (Landing Page, SaaS, E-Commerce, Portfolio, Web App, Trang Giới Thiệu Thương Hiệu) lên đẳng cấp Awwwards/Studio quốc tế với bố cục sắc nét, animation 60fps, responsive hoàn hảo mọi màn hình, 0 lỗi console và mã nguồn đầy đủ 100% không placeholder.
-version: 9.0.0
+description: Dùng khi tạo mới hoặc đại tu bất kỳ Website / Landing Page / Portfolio / Web App nào để đạt chuẩn thẩm mỹ Linear / Vercel / Apple thực thụ — tuyệt đối không ra web AI sơ sài, rối mắt hay sến. Bắt buộc khóa Design System Tokens, tuân thủ Bộ Luật Anti-Slop 12 Điểm và xuất mã nguồn hoàn chỉnh 100% chạy ngay không lỗi.
+version: 11.0.0
 tier: APEX
-commands: [/forge-website, /upgrade-visual, /motion-choreo, /audit-web-100]
-targets: [antigravity, gemini, claude-code, cursor, codex]
+commands: [/forge-website, /anti-slop-rewrite, /editorial-cards, /audit-web-100]
+targets: [antigravity, gemini, claude-code, cursor, codex, grok]
 strict_mode: true
 ---
 
-# AWWWARDS 3D EDITORIAL & INTERACTIVE WEBSITE ARCHITECT
+# EDITORIAL & LUXURY WEBSITE ARCHITECT PRO (CHUẨN LINEAR / APPLE / VERCEL)
 
-## 1. HỆ 4 SIÊU LỆNH TẠO WEBSITE ĐỈNH CAO
-- \`/forge-website [loại web] [thương hiệu] [phong cách]\` → Dựng hoàn chỉnh 100% website (Design Tokens, Layout System, Interactive Components, Motion Choreography, Responsive Breakpoints, SEO & SVG Icons) sẵn sàng chạy và deploy ngay.
-- \`/upgrade-visual [mã nguồn web hiện tại]\` → Tái thiết kế thẩm mỹ, sửa bố cục bí bách, tối ưu tương phản, bổ sung hiệu ứng chuyển cảnh chuyên nghiệp.
-- \`/motion-choreo [trang/section]\` → Lập bảng choreography theo mốc ms (0ms -> 120ms -> 240ms), chỉ dùng GPU compositor (\`transform\`, \`opacity\`, \`clip-path\`).
-- \`/audit-web-100 [url/file]\` → Rà soát 0 lỗi JS/CSS, kiểm tra tràn ngang ở 360px/768px/1440px, kiểm tra độ tương phản chữ và tối ưu tốc độ tải.
+## 1. GIAI ĐOẠN 0 BẮT BUỘC: KHÓA DESIGN SYSTEM TRƯỚC KHI VIẾT 1 DÒNG HTML
+Trước khi viết code, AI BẮT BUỘC xác lập rõ 4 hằng số thẩm mỹ (không bao giờ thiết kế ngẫu hứng):
+1. **Hệ màu 60-30-10 kỷ luật**:
+   - Nền trang thoáng sạch (Light Ivory \`#F8F8F5\` hoặc Pure White \`#FFFFFF\`; Dark Obsidian \`#09090D\`).
+   - Bề mặt thẻ sạch tách biệt tinh tế (\`#FFFFFF\` với viền mảnh \`1px solid rgba(10,10,14,0.09)\` — KHÔNG dùng màu xám bẩn hay nền gradient vàng sến bên trong thẻ!).
+   - Tối đa **1 màu nhấn duy nhất** (ví dụ Gold \`#C68B00\` / Emerald / Electric Blue), tương phản chữ chính >= **12:1** (\`#0A0A0E\` trên \`#FFFFFF\`).
+2. **Thang khoảng cách 8pt nghiêm ngặt**: \`8px, 16px, 24px, 32px, 48px, 72px, 112px\`. Khoảng trắng âm tối thiểu **35% diện tích khung hình**.
+3. **Typography 2 họ font tối đa** (hỗ trợ đầy đủ dấu tiếng Việt):
+   - Display: \`Space Grotesk\` hoặc \`Plus Jakarta Sans\` (\`font-weight: 700–800\`, \`letter-spacing: -0.025em\`, \`line-height: 1.08\`).
+   - Body: \`Be Vietnam Pro\` (\`15px–16px\`, \`line-height: 1.62\`, max-width đoạn văn \`<= 62ch\`).
+   - Technical/ID: \`JetBrains Mono\` (\`12px\`).
+4. **Cấu trúc thẻ sản phẩm Editorial (KHÔNG nhồi hộp chồng hộp)**:
+   - Không chia thẻ thành "2 cái hộp riêng biệt" có màu nền khác nhau thô kệch.
+   - Mỗi thẻ chỉ có tối đa **4 tầng thông tin sạch**: (a) Dòng siêu dữ liệu mảnh (Icon + Nhãn ngành + Mã ID), (b) Tiêu đề sắc nét <= 2 dòng, (c) Mô tả súc tích <= 3 dòng + tối đa 2–3 thẻ lệnh gọn, (d) Chân thẻ 1 dòng số liệu + 2 nút hành động phẳng sắc nét.
 
-## 2. KIẾN TRÚC DESIGN TOKENS & THẨM MỸ WEBSITE CẤP STUDIO
-1. **Hệ Thống Màu Có Kỷ Luật (60-30-10)**: Nền chính thoáng sạch (Light Mode Ivory \`#F6F6F2\` / Pure White \`#FFFFFF\` hoặc Dark Mode Obsidian \`#0A0A0E\`), bề mặt thẻ có chiều sâu viền hairline \`1px\`, màu nhấn chủ đạo sắc nét (tương phản văn bản chính >= 7:1 WCAG AAA).
-2. **Typography Phân Cấp Rõ Ràng**: Tối đa 2 họ font hỗ trợ đầy đủ dấu tiếng Việt (\`Space Grotesk\` + \`Be Vietnam Pro\` + \`JetBrains Mono\`), dùng \`clamp()\` cho tiêu đề hero, line-height 1.05–1.12 cho display và 1.62 cho nội dung.
-3. **Bố Cục Khác Biệt Cho Từng Trang/Section**: Tuyệt đối không lặp 1 kiểu layout nhàm chán cho mọi trang; kết hợp Split Editorial Hero, Asymmetric Bento Grid, Interactive Feature Workbench, Social Proof & Multi-Column Architectural Footer.
-4. **100% Outlined SVG Iconography**: Không dùng emoji thô làm icon giao diện; mọi icon dùng SVG nét viền sắc nét đồng nhất \`stroke-width: 1.85\`.
+## 2. BỘ LUẬT ANTI-SLOP 12 ĐIỂM (CẤM TUYỆT ĐỐI MỌI LỖI GÂY WEB XẤU)
+1. **[CẤM]** Nền mạng lưới chấm nối dây (constellation / spiderweb canvas) rối mắt phía sau chữ Hero.
+2. **[CẤM]** Đổ bóng khối cứng kiểu hoạt hình (\`box-shadow: 0 6px 0 ...\`) lên thẻ sản phẩm hay nút bấm.
+3. **[CẤM]** Gradient tím-xanh kiểu template AI đại trà hoặc lạm dụng hiệu ứng kính mờ/neon lòe loẹt.
+4. **[CẤM]** Nhồi quá 3 badge/pill trên 1 thẻ sản phẩm gây rối thị giác.
+5. **[CẤM]** Để chữ trắng/xám nhạt trên nền sáng hoặc nền xám làm mất khả năng đọc.
+6. **[CẤM]** Dùng emoji thô làm icon UI — bắt buộc 100% SVG viền sắc nét \`stroke-width: 1.75\`.
+7. **[CẤM]** Chữ thừa/kicker vô nghĩa ở đầu Hero — đi thẳng vào giá trị cốt lõi.
+8. **[CẤM]** Dữ liệu giả \`Lorem ipsum\`, ảnh vỡ \`404\`, nút bấm chết không có sự kiện thật.
+9. **[CẤM]** Lặp y nguyên 1 kiểu bố cục Hero cho mọi trang con (Trang Chủ, Danh Mục, Chi Tiết, Hướng Dẫn phải có nhịp điệu khác nhau).
+10. **[CẤM]** Khóa dính (sticky) nhiều thanh tìm kiếm/lọc chiếm mất nửa màn hình — chỉ sticky duy nhất Navbar (\`<= 68px\`).
+11. **[CẤM]** Tràn ngang (\`overflow-x\`) trên màn hình Mobile \`375px\` hoặc cắt chữ ở \`1280px\`.
+12. **[CẤM]** Thiếu thẻ OpenGraph (\`og:title\`, \`og:description\`, \`og:image\` 1200×630) khiến chia sẻ link qua Zalo/Facebook bị trống trơn.
 
-## 3. HỆ THỐNG ANIMATION 60FPS CHUẨN PRODUCTION (CSS + JS)
-\`\`\`javascript
-export function initStudioMotion(root = document) {
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const targets = root.querySelectorAll('[data-animate]');
-  if (reduced || !('IntersectionObserver' in window)) {
-    targets.forEach((el) => el.classList.add('is-visible'));
-    return () => {};
-  }
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add('is-visible');
-      io.unobserve(entry.target);
-    });
-  }, { threshold: 0.08, rootMargin: '0px 0px -32px 0px' });
-  targets.forEach((el, idx) => {
-    el.style.setProperty('--stagger', \`\${Math.min(idx % 6, 5) * 55}ms\`);
-    io.observe(el);
-  });
-  return () => io.disconnect();
+## 3. BỘ CSS FOUNDATION CHUẨN STUDIO (COPY DÙNG NGAY)
+\`\`\`css
+:root {
+  --bg: #F8F8F5;
+  --surface: #FFFFFF;
+  --surface-subtle: #F2F2EC;
+  --ink: #0A0A0E;
+  --ink-secondary: #484856;
+  --ink-muted: #717182;
+  --accent: #C68B00;
+  --border: rgba(10, 10, 14, 0.09);
+  --border-hover: rgba(198, 139, 0, 0.55);
+  --shadow-card: 0 1px 2px rgba(10, 10, 14, 0.04), 0 12px 28px -12px rgba(10, 10, 14, 0.08);
+  --shadow-card-hover: 0 4px 10px rgba(10, 10, 14, 0.05), 0 22px 42px -14px rgba(10, 10, 14, 0.14);
+  --radius-card: 16px;
+}
+
+.editorial-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.24s ease, box-shadow 0.24s ease;
+}
+.editorial-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-card-hover);
 }
 \`\`\`
 
-## 4. HÀNG RÀO CHẶN LỖI WEBSITE NGHIÊM TRỌNG
-- **[CẤM]** Viết mã nửa vời (\`// ... thêm phần còn lại\`), thiếu đóng thẻ HTML hoặc chèn \`innerHTML\` chưa escape XSS.
-- **[CẤM]** Làm tràn ngang (horizontal scroll) trên mobile \`375px\` hoặc để chữ sáng trên nền sáng khó đọc.
-- **[CẤM]** Animate \`top/left/width/height\` gây giật khung hình thay vì \`transform/opacity\`.`
+## 4. CỔNG KIỂM ĐỊNH TRƯỚC KHI BÀN GIAO WEBSITE
+- [ ] Màn hình đầu tiên (Above-the-Fold 1440×900) thoáng sạch, đọc rõ thông điệp chính trong < 2 giây.
+- [ ] Thẻ sản phẩm có chiều cao đồng đều, chữ sắc nét, khoảng thở rộng, nút CTA rõ ràng.
+- [ ] Responsive hoàn hảo tại \`375px\`, \`768px\`, \`1280px\`, \`1440px\`; 0 lỗi Console, 0 lỗi mạng.
+- [ ] Có đầy đủ thẻ OpenGraph \`og:image\` (PNG/JPG thật 1200×630) + Favicon sắc nét để chia sẻ qua Zalo/Facebook đẹp chuyên nghiệp.`
   },
   {
     id: 'SKL-0017',

@@ -346,8 +346,11 @@
   }
 
   /* ==================== COUNTERS, I18N, THEME ==================== */
+  const SKILL_TOKEN_ITEMS = ALL_SKILLS.filter((s) => s.domain === 'skilltoken');
+
   function updateCounters() {
     $('navSkillCount').textContent = ALL_SKILLS.length.toLocaleString();
+    if ($('navTokenCount')) $('navTokenCount').textContent = SKILL_TOKEN_ITEMS.length.toLocaleString();
     $('navPromptCount').textContent = ALL_PROMPTS.length.toLocaleString();
     $('navKitCount').textContent = INSTALLER_KITS.length.toLocaleString();
     $('navSavedCount').textContent = state.savedIds.size;
@@ -429,7 +432,76 @@
     }
 
     host.style.display = 'block';
-    if (state.view === 'prompts') {
+    if (state.view === 'skilltoken') {
+      const universalTokenPayload = `[APEXFORGE SKILL-TOKEN PROTOCOL v11 :: AUTO-ACTIVATE]
+TARGET_MODELS: Gemini | Antigravity | ChatGPT | Claude | Grok
+OBJECTIVE: Cut total token burn by 85-95% while keeping >= 9.9/10 production output quality.
+HARD RULES:
+1. ZERO_PREAMBLE: Line 1 = final code/table/output. Zero greetings, filler, or closing fluff.
+2. DIFF_ONLY_EDITS: On existing files > 50 lines, NEVER reprint full files. Emit surgical unified diff only.
+3. MICRO_CONTEXT_READ: Read +-25 lines around target symbol only; batch independent tool calls in parallel.
+4. PREFIX_CACHE_LOCK: Keep static specs pinned at top for 85-90% context cache hit.
+5. ANTI_LAZINESS_1SHOT: Zero "// TODO", zero syntax bugs -> zero costly retry turns.
+6. STATE_CHECKPOINT: Every 10 turns, offer a <= 300-token lossless state card to continue fresh at 5% cost.
+CONFIRMATION: Reply ONLY with: "[SKILL-TOKEN ACTIVE | -90% BURN | 1-SHOT PRO READY]"`;
+      const activeCompat = state.compat || 'all';
+      host.innerHTML = `
+        <div class="container view-enter">
+          <div class="banner-skilltoken">
+            <div>
+              <div class="banner-kicker">${iconSvg('bolt', 'ui-icon ui-icon-sm')}<span>SKILL TOKEN HUB • ${SKILL_TOKEN_ITEMS.length.toLocaleString()} BỘ MIỄN PHÍ 100%</span></div>
+              <h1>Kho <span>${SKILL_TOKEN_ITEMS.length.toLocaleString()} Skill Token Free</span> — Trừ Cực Ít Token (-85% đến -95%)</h1>
+              <p>Dán khối kích hoạt vào <strong>Gemini, Antigravity, ChatGPT, Claude hoặc Grok</strong> — AI sẽ tự động nhận diện và chuyển sang chế độ <strong>Context Caching 90%, AST Slicing, Unified Diff &amp; Zero-Preamble</strong>, kéo dài sức bền quỹ dùng gấp <strong>10x–20x</strong> (trải nghiệm làm việc siêu bền như quỹ 1 tỷ token) mà chất lượng vẫn sắc bén 10/10.</p>
+              <div class="token-ai-pills">
+                ${[
+                  ['all', 'Tất Cả 1,000 Skill Token'],
+                  ['Gemini', 'Google Gemini'],
+                  ['Antigravity', 'Antigravity'],
+                  ['GPT', 'ChatGPT / Codex'],
+                  ['Claude', 'Claude Opus/Sonnet'],
+                  ['Grok', 'Grok (xAI)']
+                ].map(([val, lbl]) => `
+                  <button type="button" class="token-ai-btn ${activeCompat === val ? 'active' : ''}" data-token-ai="${val}">${lbl}</button>
+                `).join('')}
+              </div>
+              <div class="token-honest-note">
+                <strong>Minh bạch kỹ thuật:</strong> Skill Token không can thiệp máy chủ tính phí của hãng AI, mà tối ưu triệt để cơ chế đọc/sinh token chính thống giúp mỗi lượt tiêu hao ít hơn 85–95% — dùng siêu bền, không cạn quota sớm.
+              </div>
+            </div>
+            <div class="token-protocol-card">
+              <div class="prompt-syntax-head">
+                <span>UNIVERSAL SKILL-TOKEN AUTO-ACTIVATE</span>
+                <span class="syn-ok">10x–20x ENDURANCE</span>
+              </div>
+              <div class="token-protocol-code">${escapeHtml(universalTokenPayload)}</div>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button type="button" class="btn-primary shimmer-btn" id="copyUniversalSkillTokenBtn" style="height:40px; padding:0 16px; font-size:0.82rem; flex:1; justify-content:center;">
+                  ${iconSvg('copy', 'ui-icon ui-icon-sm')}
+                  <span>Copy Khối Kích Hoạt Dán Vào AI Ngay</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+      const copyUniBtn = $('copyUniversalSkillTokenBtn');
+      if (copyUniBtn) {
+        copyUniBtn.onclick = () => copyText(
+          universalTokenPayload,
+          'Đã copy Khối Kích Hoạt Skill Token V11!',
+          'Dán thẳng vào Gemini, Antigravity, ChatGPT, Claude hoặc Grok để AI tự động bật chế độ siêu tiết kiệm token.'
+        );
+      }
+      host.querySelectorAll('[data-token-ai]').forEach((btn) => {
+        btn.onclick = () => {
+          state.compat = btn.dataset.tokenAi;
+          if ($('compatFilter')) $('compatFilter').value = state.compat;
+          state.page = 1;
+          syncViewChrome();
+          renderCatalog();
+        };
+      });
+    } else if (state.view === 'prompts') {
       host.innerHTML = `
         <div class="container view-enter">
           <div class="banner-prompts">
@@ -674,7 +746,7 @@
       const isActive = state.domain === p.id;
       const title = state.lang === 'vi' ? p.nameVi : p.nameEn;
       const desc = state.lang === 'vi' ? p.pillarDescVi : p.pillarDescEn;
-      const extraCls = p.id === 'getai' ? 'pillar-getai' : p.id === 'webdev' ? 'pillar-webdev' : '';
+      const extraCls = p.id === 'skilltoken' ? 'pillar-skilltoken' : p.id === 'getai' ? 'pillar-getai' : p.id === 'webdev' ? 'pillar-webdev' : '';
       return `
         <button class="pillar-card scroll-reveal ${isActive ? 'active' : ''} ${extraCls}" data-pillar="${p.id}">
           <div class="pillar-top">
@@ -689,10 +761,13 @@
       `;
     }).join('');
     observeScrollReveals();
-    bind3DTiltEffects($('pillarsGrid'));
   }
 
   function renderCategoryRail() {
+    if (state.view === 'skilltoken') {
+      $('categoryRail').innerHTML = '';
+      return;
+    }
     const isPrompt = state.view === 'prompts';
     const isKit = state.view === 'installers';
     const totalCount = isPrompt ? ALL_PROMPTS.length : isKit ? INSTALLER_KITS.length : ALL_SKILLS.length;
@@ -711,7 +786,7 @@
           ? INSTALLER_KITS.filter((k) => k.domain === d.id || k.domain === 'all').length
           : d.skillCount;
       html += `
-        <button class="cat-chip ${state.domain === d.id ? 'active' : ''} ${(d.id === 'getai' || d.id === 'webdev') ? 'cat-highlight' : ''}" data-cat="${d.id}">
+        <button class="cat-chip ${state.domain === d.id ? 'active' : ''} ${(d.id === 'skilltoken' || d.id === 'getai' || d.id === 'webdev') ? 'cat-highlight' : ''}" data-cat="${d.id}">
           <span>${escapeHtml(state.lang === 'vi' ? d.nameVi : d.nameEn)}</span>
           <span class="cat-cnt">${cnt}</span>
         </button>
@@ -724,12 +799,13 @@
   function renderSubDomainRail() {
     const wrap = $('subDomainRailWrap');
     if (!wrap) return;
-    if (state.domain === 'all' || state.view === 'installers') {
+    const effectiveDomain = state.view === 'skilltoken' ? 'skilltoken' : state.domain;
+    if (effectiveDomain === 'all' || state.view === 'installers') {
       wrap.style.display = 'none';
       wrap.innerHTML = '';
       return;
     }
-    const dom = DOMAINS.find((d) => d.id === state.domain);
+    const dom = DOMAINS.find((d) => d.id === effectiveDomain);
     if (!dom || !dom.subDomains || !dom.subDomains.length) {
       wrap.style.display = 'none';
       return;
@@ -811,6 +887,7 @@
   function getFilteredItems() {
     let source = [];
     if (state.view === 'skills') source = ALL_SKILLS.map((item) => ({ type: 'skill', item }));
+    else if (state.view === 'skilltoken') source = SKILL_TOKEN_ITEMS.map((item) => ({ type: 'skill', item }));
     else if (state.view === 'prompts') source = ALL_PROMPTS.map((item) => ({ type: 'prompt', item }));
     else if (state.view === 'installers') source = INSTALLER_KITS.map((item) => ({ type: 'kit', item }));
     else if (state.view === 'saved') {
@@ -826,7 +903,7 @@
     const q = state.query.trim().toLowerCase();
     const terms = q ? q.split(/\s+/).filter(Boolean) : [];
     const filtered = source.filter(({ type, item }) => {
-      if (state.domain !== 'all') {
+      if (state.view !== 'skilltoken' && state.domain !== 'all') {
         if (type === 'kit') {
           if (item.domain !== state.domain && item.domain !== 'all') return false;
         } else if (item.domain !== state.domain) {
@@ -878,6 +955,7 @@
     state.currentPageItems = slice;
 
     const viewLabel = state.view === 'skills' ? 'AI Skills'
+      : state.view === 'skilltoken' ? 'Skill Token Free'
       : state.view === 'prompts' ? 'Studio Mega-Prompts'
       : state.view === 'installers' ? 'Bộ Cài Skill 1-Click'
       : 'Mục Đã Lưu';
@@ -969,77 +1047,85 @@
     `;
   }
 
-  /* ==================== V9 3D LUXURY ARCHITECTURAL PRODUCT CARD ==================== */
+  /* ==================== V11 EDITORIAL STUDIO PRODUCT CARD (CLEAN, AIRY, HIGH-CRAFT) ==================== */
   function renderItemCard({ type, item }) {
     const isSaved = state.savedIds.has(item.id);
     const dom = DOMAINS.find((d) => d.id === item.domain) || DOMAINS[0];
     const domLabel = item.subDomainName || (state.lang === 'vi' ? item.domainNameVi : item.domainNameEn);
     const cmds = (item.commands || []).slice(0, 2);
-    const extraCmdCount = Math.max(0, (item.commands || []).length - 2);
+    const isToken = item.domain === 'skilltoken';
     const isGetAi = item.domain === 'getai';
     const isWeb = item.domain === 'webdev';
-    const isFeaturedCard = Boolean(item.isFlagship || isGetAi || isWeb);
 
-    const tierPill = isGetAi
-      ? `<span class="access-pill getai-pill">${iconSvg('bolt', 'ui-icon ui-icon-sm')}<span>GET AI • -85% TOKEN</span></span>`
-      : isWeb && item.isFlagship
-        ? `<span class="access-pill web-pill">${iconSvg('layers', 'ui-icon ui-icon-sm')}<span>WEBSITE ARCHITECT</span></span>`
-        : item.isFlagship
-          ? `<span class="access-pill flagship-pill">${iconSvg('layers', 'ui-icon ui-icon-sm')}<span>FLAGSHIP APEX</span></span>`
-          : `<span class="access-pill free">${item.tier} STUDIO</span>`;
+    const cardToneCls = isToken ? 'is-token' : isWeb ? 'is-web' : (item.isFlagship || isGetAi) ? 'is-flagship' : '';
+    const badgeHtml = isToken
+      ? `<span class="ec-badge token">SKILL TOKEN</span>`
+      : isGetAi
+        ? `<span class="ec-badge token">GET AI -85%</span>`
+        : isWeb
+          ? `<span class="ec-badge web">WEB STUDIO</span>`
+          : item.isFlagship
+            ? `<span class="ec-badge flagship">FLAGSHIP</span>`
+            : `<span class="ec-badge standard">${item.tier}</span>`;
+
+    const aiChipsHtml = isToken
+      ? `<div class="ec-chips">
+          ${(item.compat || ['Gemini', 'Antigravity', 'GPT', 'Claude', 'Grok']).slice(0, 4).map((p) => `<span class="ec-chip ai-pill">${escapeHtml(p === 'GPT' ? 'ChatGPT' : p)}</span>`).join('')}
+          ${cmds[0] ? `<span class="ec-chip">${escapeHtml(cmds[0].cmd)}</span>` : ''}
+        </div>`
+      : cmds.length
+        ? `<div class="ec-chips">
+            ${cmds.map((c) => `<span class="ec-chip">${escapeHtml(c.cmd)}</span>`).join('')}
+            ${type === 'skill' && item.hasPromptPack ? `<span class="ec-chip ai-pill">+3 Prompts</span>` : ''}
+          </div>`
+        : '';
 
     return `
-      <article class="item-card card-3d scroll-reveal ${isFeaturedCard ? 'flagship-3d' : ''}">
-        <div class="card-cover">
-          <div class="cover-top">
-            <div class="card-badges">
-              ${tierPill}
-              ${type === 'skill' && item.hasPromptPack ? `<span class="prompt-pack-pill">+3 Prompts</span>` : ''}
+      <article class="ec-card scroll-reveal ${cardToneCls}">
+        <div class="ec-head">
+          <div class="ec-brand-left">
+            <div class="ec-icon" aria-hidden="true">
+              <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24">${dom.iconSvg}</svg>
             </div>
+            <div class="ec-id-col">
+              <span class="ec-domain">${escapeHtml(domLabel)}</span>
+              <span class="ec-code">${item.id} • ${item.version}</span>
+            </div>
+          </div>
+          <div class="ec-head-right">
+            ${badgeHtml}
             <button class="bookmark-btn ${isSaved ? 'saved' : ''}" data-action="save" data-id="${item.id}" title="Lưu vào kho cá nhân">
               ${iconSvg('bookmark', 'ui-icon ui-icon-sm')}
             </button>
           </div>
-          <div class="cover-bottom">
-            <div class="cover-medallion">
-              <svg class="ui-icon" viewBox="0 0 24 24">${dom.iconSvg}</svg>
-            </div>
-            <div class="cover-domain-meta">
-              <span class="cover-domain-name">${escapeHtml(domLabel)}</span>
-              <span class="cover-sub-id">${item.id} • ${item.version}</span>
-            </div>
-          </div>
         </div>
 
-        <div class="card-body">
-          <h3 class="card-title" data-action="open-page" data-type="${type}" data-id="${item.id}">${escapeHtml(item.title)}</h3>
-          <p class="card-summary">${escapeHtml(item.summary)}</p>
+        <h3 class="ec-title" data-action="open-page" data-type="${type}" data-id="${item.id}">${escapeHtml(item.title)}</h3>
+        <p class="ec-desc">${escapeHtml(item.summary)}</p>
 
-          ${cmds.length ? `
-            <div class="cmd-strip">
-              ${cmds.map((c) => `<span class="cmd-pill">${escapeHtml(c.cmd)}</span>`).join('')}
-              ${extraCmdCount ? `<span class="cmd-pill">+${extraCmdCount} lệnh</span>` : ''}
+        ${aiChipsHtml}
+
+        <div class="ec-foot">
+          <div class="ec-meta">
+            <div class="ec-meta-left">
+              <span class="metric-grp">${iconSvg('file', 'ui-icon ui-icon-sm')}<span>${item.words.toLocaleString()} từ</span></span>
+              <span class="metric-grp star-accent">${iconSvg('star', 'ui-icon ui-icon-sm')}<span>${item.rating}</span></span>
             </div>
-          ` : ''}
-
-          <div class="card-metrics-bar">
-            <span class="metric-grp">${iconSvg('file', 'ui-icon ui-icon-sm')}<span>${item.words.toLocaleString()} từ</span></span>
-            <span class="metric-grp star-accent">${iconSvg('star', 'ui-icon ui-icon-sm')}<span>${item.rating}</span></span>
             <span class="metric-grp">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>${formatCompact(item.installs)}</span></span>
           </div>
 
-          <div class="card-actions">
-            <button class="btn-inspect btn-3d shimmer-btn" data-action="open-page" data-type="${type}" data-id="${item.id}">
+          <div class="ec-actions">
+            <button class="ec-btn-primary" data-action="open-page" data-type="${type}" data-id="${item.id}">
               <span>${type === 'skill' ? 'Xem Full Skill' : 'Mở Studio Prompt'}</span>
               ${iconSvg('arrowRight', 'ui-icon ui-icon-sm')}
             </button>
             ${type === 'skill' ? `
-              <button class="btn-card-sub btn-3d" data-action="open-install-tab" data-id="${item.id}" title="Mở trang Skill Full kèm hướng dẫn cài AI">
+              <button class="ec-btn-ghost" data-action="open-install-tab" data-id="${item.id}" title="Mở trang Skill Full kèm hướng dẫn cài AI">
                 ${iconSvg('terminal', 'ui-icon ui-icon-sm')}
                 <span>Cài AI</span>
               </button>
             ` : `
-              <button class="btn-card-sub btn-3d" data-action="copy" data-type="prompt" data-id="${item.id}" title="Copy Studio Mega-Prompt">
+              <button class="ec-btn-ghost" data-action="copy" data-type="prompt" data-id="${item.id}" title="Copy Studio Mega-Prompt">
                 ${iconSvg('copy', 'ui-icon ui-icon-sm')}
                 <span>Copy</span>
               </button>
@@ -1770,6 +1856,33 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
   });
 
   $('ctaExploreSkills').addEventListener('click', () => navigateToCatalog('skills', true));
+  if ($('ctaOpenSkillToken')) $('ctaOpenSkillToken').addEventListener('click', () => {
+    state.domain = 'all';
+    state.subDomain = 'all';
+    state.compat = 'all';
+    state.page = 1;
+    navigateToCatalog('skilltoken', false);
+  });
+  if ($('heroBentoTokenCard')) $('heroBentoTokenCard').addEventListener('click', () => {
+    state.domain = 'all';
+    state.subDomain = 'all';
+    state.compat = 'all';
+    state.page = 1;
+    navigateToCatalog('skilltoken', false);
+  });
+  if ($('heroQuickTokenBtn')) $('heroQuickTokenBtn').addEventListener('click', () => {
+    state.domain = 'all';
+    state.subDomain = 'all';
+    state.compat = 'all';
+    state.page = 1;
+    navigateToCatalog('skilltoken', false);
+  });
+  if ($('quickFilterTokenBtn')) $('quickFilterTokenBtn').addEventListener('click', () => {
+    state.domain = 'all';
+    state.subDomain = 'all';
+    state.page = 1;
+    navigateToCatalog('skilltoken', false);
+  });
   $('ctaExplorePrompts').addEventListener('click', () => navigateToCatalog('prompts', false));
   $('ctaOpenAtlas').addEventListener('click', openDomainAtlas);
   $('openAtlasFromPillarsBtn').addEventListener('click', openDomainAtlas);
@@ -2062,212 +2175,23 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
 
   window.__APEXFORGE__ = {
     getStats: () => ({
-      version: 'V10',
+      version: 'V11',
       domains: SUBDOMAINS.length,
       ecosystems: DOMAINS.length,
       skills: ALL_SKILLS.length,
+      skillTokenCount: SKILL_TOKEN_ITEMS.length,
       prompts: ALL_PROMPTS.length,
       kits: INSTALLER_KITS.length,
       flagships: FLAGSHIP_SKILLS.length
     })
   };
 
-  /* ==================== 60FPS INTERACTIVE 3D SPATIAL WIREFRAME CANVAS ==================== */
-  function initHeroSpatial3D() {
-    const canvas = $('heroSpatialCanvas');
-    const hero = $('heroSection');
-    if (!canvas || !hero) return;
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const ctx = canvas.getContext('2d');
-    if (!ctx) return;
-
-    let W = 0;
-    let H = 0;
-    let mouseX = 0;
-    let mouseY = 0;
-    let smoothX = 0;
-    let smoothY = 0;
-    let rafId = null;
-
-    // Build Golden Ratio Icosahedron vertices & edges for crisp architectural 3D geometry
-    const phi = (1 + Math.sqrt(5)) / 2;
-    const rawVerts = [
-      [-1, phi, 0], [1, phi, 0], [-1, -phi, 0], [1, -phi, 0],
-      [0, -1, phi], [0, 1, phi], [0, -1, -phi], [0, 1, -phi],
-      [phi, 0, -1], [phi, 0, 1], [-phi, 0, -1], [-phi, 0, 1]
-    ];
-    const verts = rawVerts.map(([x, y, z]) => {
-      const len = Math.hypot(x, y, z);
-      return [x / len, y / len, z / len];
-    });
-    const edges = [];
-    for (let i = 0; i < verts.length; i++) {
-      for (let j = i + 1; j < verts.length; j++) {
-        const d = Math.hypot(verts[i][0] - verts[j][0], verts[i][1] - verts[j][1], verts[i][2] - verts[j][2]);
-        if (d < 1.12) edges.push([i, j]);
-      }
-    }
-
-    // Dual orbital rings & 36 floating spatial depth nodes
-    const ringPts = [];
-    for (let k = 0; k < 44; k++) {
-      const a = (k / 44) * Math.PI * 2;
-      ringPts.push([Math.cos(a) * 1.48, Math.sin(a) * 0.42, Math.sin(a) * 1.48]);
-    }
-    const stars = [];
-    for (let i = 0; i < 36; i++) {
-      const s1 = seededRandom(i * 97 + 13);
-      const s2 = seededRandom(i * 193 + 29);
-      const s3 = seededRandom(i * 311 + 47);
-      stars.push({
-        x: (s1 - 0.5) * 4.4,
-        y: (s2 - 0.5) * 2.4,
-        z: (s3 - 0.5) * 3.0,
-        r: 1.4 + s1 * 2.2
-      });
-    }
-
-    function resize() {
-      const rect = hero.getBoundingClientRect();
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      W = Math.max(320, Math.floor(rect.width));
-      H = Math.max(320, Math.floor(rect.height));
-      canvas.width = Math.floor(W * dpr);
-      canvas.height = Math.floor(H * dpr);
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    }
-    resize();
-    window.addEventListener('resize', resize, { passive: true });
-
-    hero.addEventListener('mousemove', (e) => {
-      const rect = hero.getBoundingClientRect();
-      mouseX = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
-      mouseY = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
-    }, { passive: true });
-    hero.addEventListener('mouseleave', () => {
-      mouseX = 0;
-      mouseY = 0;
-    }, { passive: true });
-
-    function rotate3D(p, ax, ay) {
-      const cosY = Math.cos(ay);
-      const sinY = Math.sin(ay);
-      const x1 = p[0] * cosY - p[2] * sinY;
-      const z1 = p[0] * sinY + p[2] * cosY;
-      const cosX = Math.cos(ax);
-      const sinX = Math.sin(ax);
-      const y2 = p[1] * cosX - z1 * sinX;
-      const z2 = p[1] * sinX + z1 * cosX;
-      return [x1, y2, z2];
-    }
-
-    function project(p, cx, cy, scale) {
-      const fov = 4.2;
-      const dz = fov + p[2];
-      const f = fov / Math.max(0.8, dz);
-      return [cx + p[0] * scale * f, cy + p[1] * scale * f, f, p[2]];
-    }
-
-    let t = 0;
-    function frame() {
-      rafId = requestAnimationFrame(frame);
-      if (hero.style.display === 'none' || document.hidden) return;
-      const rect = hero.getBoundingClientRect();
-      if (rect.bottom < -40 || rect.top > window.innerHeight + 40) return;
-
-      t += 0.0055;
-      smoothX += (mouseX - smoothX) * 0.05;
-      smoothY += (mouseY - smoothY) * 0.05;
-
-      ctx.clearRect(0, 0, W, H);
-      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-      const cx = W * 0.54 + smoothX * 26;
-      const cy = H * 0.46 + smoothY * 18;
-      const scale = Math.min(W, H) * 0.34;
-      const ay = t + smoothX * 0.42;
-      const ax = 0.34 + Math.sin(t * 0.7) * 0.14 + smoothY * 0.3;
-
-      // 1. Floating 3D depth nodes & soft connecting constellation lines
-      const projStars = stars.map((st) => {
-        const rp = rotate3D([st.x, st.y, st.z], ax * 0.35, ay * 0.35);
-        return { p: project(rp, cx, cy, scale * 0.95), r: st.r };
-      });
-      for (let i = 0; i < projStars.length; i++) {
-        const a = projStars[i];
-        const alpha = Math.max(0.08, Math.min(0.45, (a.p[2] - 0.55) * 0.7));
-        ctx.fillStyle = isDark ? `rgba(245, 197, 24, ${alpha})` : `rgba(184, 130, 0, ${alpha * 0.95})`;
-        ctx.beginPath();
-        ctx.arc(a.p[0], a.p[1], a.r * a.p[2], 0, Math.PI * 2);
-        ctx.fill();
-      }
-
-      // 2. Tilted 3D Golden Orbital Ring
-      ctx.beginPath();
-      for (let k = 0; k <= ringPts.length; k++) {
-        const pt = ringPts[k % ringPts.length];
-        const rp = rotate3D(pt, ax * 0.8 + 0.35, ay * 1.15);
-        const pp = project(rp, cx, cy, scale);
-        if (k === 0) ctx.moveTo(pp[0], pp[1]);
-        else ctx.lineTo(pp[0], pp[1]);
-      }
-      ctx.strokeStyle = isDark ? 'rgba(245, 197, 24, 0.24)' : 'rgba(184, 130, 0, 0.22)';
-      ctx.lineWidth = 1.25;
-      ctx.stroke();
-
-      // 3. Rotating 3D Architectural Icosahedron Wireframe
-      const projVerts = verts.map((v) => project(rotate3D(v, ax, ay), cx, cy, scale));
-      edges.forEach(([i, j]) => {
-        const a = projVerts[i];
-        const b = projVerts[j];
-        const depth = ((a[2] + b[2]) * 0.5 - 0.65);
-        const alpha = Math.max(0.07, Math.min(0.32, depth * 0.55));
-        ctx.strokeStyle = isDark ? `rgba(245, 197, 24, ${alpha})` : `rgba(148, 102, 0, ${alpha})`;
-        ctx.lineWidth = 1.15;
-        ctx.beginPath();
-        ctx.moveTo(a[0], a[1]);
-        ctx.lineTo(b[0], b[1]);
-        ctx.stroke();
-      });
-
-      projVerts.forEach((v) => {
-        const alpha = Math.max(0.16, Math.min(0.55, (v[2] - 0.6) * 0.9));
-        ctx.fillStyle = isDark ? `rgba(255, 224, 102, ${alpha})` : `rgba(184, 130, 0, ${alpha})`;
-        ctx.beginPath();
-        ctx.arc(v[0], v[1], Math.max(1.8, 3.1 * v[2]), 0, Math.PI * 2);
-        ctx.fill();
-      });
-    }
-    rafId = requestAnimationFrame(frame);
-
-    // Subtle 3D interactive tilt on Hero Bento metric cards
-    const bento = $('heroBentoStage');
-    if (bento) {
-      bento.querySelectorAll('.metric-card').forEach((card) => {
-        card.addEventListener('mousemove', (e) => {
-          const r = card.getBoundingClientRect();
-          const px = (e.clientX - r.left) / r.width;
-          const py = (e.clientY - r.top) / r.height;
-          card.style.setProperty('--rx', `${((0.5 - py) * 7).toFixed(2)}deg`);
-          card.style.setProperty('--ry', `${((px - 0.5) * 7).toFixed(2)}deg`);
-          card.style.setProperty('--gx', `${(px * 100).toFixed(1)}%`);
-          card.style.setProperty('--gy', `${(py * 100).toFixed(1)}%`);
-        }, { passive: true });
-        card.addEventListener('mouseleave', () => {
-          card.style.setProperty('--rx', '0deg');
-          card.style.setProperty('--ry', '0deg');
-        }, { passive: true });
-      });
-    }
-  }
-
-  /* ==================== INIT ==================== */
+  /* ==================== INIT (CLEAN EDITORIAL STUDIO — ZERO CONNECTED-DOTS MESH) ==================== */
   applyTheme();
   updateCounters();
   renderDomainMarquee();
   syncViewChrome();
   applyLang();
-  bind3DTiltEffects(document);
-  initHeroSpatial3D();
   runPreloader();
   if (window.location.hash) handleHashChange();
 })();

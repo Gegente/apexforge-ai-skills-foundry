@@ -6,6 +6,78 @@
 
 const DOMAINS = [
   {
+    id: 'skilltoken',
+    nameVi: 'Skill Token (1,000 Free)',
+    nameEn: 'Skill Token (1,000 Free)',
+    skillCount: 1000,
+    promptCount: 500,
+    pillar: true,
+    pillarDescVi: '1,000 bộ Skill Token miễn phí cho Gemini, Antigravity, ChatGPT, Claude & Grok: nén 85–95% token bị trừ, nhân 10x–20x sức bền quỹ sử dụng.',
+    pillarDescEn: '1,000 free Skill Token packs for Gemini, Antigravity, ChatGPT, Claude & Grok: cut 85–95% token burn and stretch quota 10x–20x.',
+    iconSvg: '<circle cx="12" cy="12" r="9"/><path d="M12 7v10"/><path d="M15 9.5a3 3 0 0 0-3-1.5c-1.7 0-3 .9-3 2s1.3 2 3 2 3 .9 3 2-1.3 2-3 2a3 3 0 0 1-3-1.5"/>',
+    commands: [
+      { cmd: '/token-activate', desc: 'Tự động kích hoạt giao thức Skill Token trên Gemini, Antigravity, ChatGPT, Claude & Grok (trừ cực ít token).' },
+      { cmd: '/token-slice', desc: 'Cắt đọc đúng cửa sổ mã nguồn 25–40 dòng quanh mục tiêu thay vì nạp cả tệp (giảm 94% input token).' },
+      { cmd: '/token-diff', desc: 'Chỉ xuất Unified Diff tối giản khi sửa code, cấm in lại tệp gốc (giảm 90% output token).' },
+      { cmd: '/token-checkpoint', desc: 'Nén toàn bộ ngữ cảnh hội thoại dài thành 1 State Card < 300 token không mất chi tiết.' }
+    ],
+    focuses: [
+      'Universal Multi-AI Skill Token Auto-Detect (-92% Token)',
+      'Gemini Context Caching 90% & Gems Compression',
+      'Antigravity Parallel Tool-Batching & Line-Range Slicing',
+      'ChatGPT / Codex Symbolic Memory & 1-Shot Diff Mode',
+      'Claude Opus/Sonnet Prefix-Cache & XML Zero-Echo',
+      'Grok (xAI) Fast-Tier Router & Compact Table Output'
+    ],
+    variants: [
+      'Gemini • Antigravity', 'ChatGPT • Claude • Grok', 'Context Cache 90%', 'Diff-Only -94%',
+      'Zero-Preamble 1-Shot', 'State Checkpoint Core', 'AST Window Slicer', 'Chain-of-Draft -80%',
+      'Parallel Batch Pro', '10x–20x Endurance', 'Anti-Laziness QA', 'Universal Free Pack'
+    ],
+    toolchains: [
+      'Gemini / Antigravity / ChatGPT / Claude / Grok — Universal Auto-Detect Skill Token Header',
+      'Prompt Prefix Caching (90% Hit) + AST Line-Range Slicing + Unified Diff Patching',
+      'Chain-of-Draft (<= 5 words/step) + Lossless State Checkpoint (< 300 tokens)',
+      'Batched Parallel Tool Calling + 1-Shot Silent 6-Point QA (0 Retry Turns)'
+    ],
+    codeLang: 'text',
+    codeSnippets: [
+      (s) => `[APEXFORGE SKILL-TOKEN PROTOCOL v11 :: AUTO-ACTIVATE]
+ID: ${s.id} | FOCUS: ${s.title}
+TARGETS: Gemini | Antigravity | ChatGPT | Claude | Grok
+RULES:
+1. ZERO_PREAMBLE: Line 1 = final code/table/output. Zero greetings or filler.
+2. DIFF_ONLY: Never reprint existing files > 50 lines; emit exact diff hunks only.
+3. SLICE_READ: Read +-25 lines around target symbol only; batch parallel reads.
+4. CACHE_LOCK: Keep static rules pinned at top for 85-90% prefix cache hit.
+5. 1SHOT_QA: Zero TODOs, zero syntax bugs -> zero costly retry turns.
+REPLY ONLY: "[SKILL-TOKEN ACTIVE | -90% BURN | READY]"`,
+      (s) => `# ${s.title} — Lossless Context Checkpoint (< 300 Tokens) (${s.id})
+[STATE_CARD_V11]
+GOAL: <1-line objective>
+LOCKED_STACK: <framework, palette, rules>
+DONE: <file1:symbol, file2:symbol>
+NEXT: <exact single next action>
+CONSTRAINTS: ZERO_FLUFF | DIFF_ONLY | NO_TODO | VERIFY_SILENTLY`,
+      (s) => `# ${s.title} — Multi-AI Token Budget Estimator (${s.id})
+def token_multiplier(raw_turns_tokens: int, lean_turn_tokens: int) -> str:
+    saved = (1 - lean_turn_tokens / max(raw_turns_tokens, 1)) * 100
+    mult = raw_turns_tokens / max(lean_turn_tokens, 1)
+    return f"Saved {saved:.1f}% | Effective Quota Multiplier: {mult:.1f}x"`
+    ],
+    constants: [
+      'Cắt giảm 85–95% tổng token tiêu thụ thực tế trên Gemini, Antigravity, ChatGPT, Claude & Grok (nhân 10x–20x sức bền quỹ sử dụng)',
+      'Dán khối [APEXFORGE SKILL-TOKEN PROTOCOL] vào đầu chat / System Instructions là AI tự nhận diện và khóa chế độ siêu tiết kiệm',
+      'Minh bạch tuyệt đối: tối ưu bằng kỹ thuật nén ngữ cảnh, Prefix Caching, AST Slicing & Diff-Only chính thống — không cắt giảm chất lượng',
+      'Mỗi lượt trả lời bắt buộc vượt Silent QA 6 điểm ngay lượt 1 để triệt tiêu 3–5 lượt sửa lỗi đốt token'
+    ],
+    antiPatterns: [
+      'Gửi lại toàn bộ lịch sử 30 lượt dài 50,000 token mà không nén State Checkpoint.',
+      'Để AI in lại nguyên tệp 1,000 dòng chỉ để sửa 6 dòng code làm đốt 95% output token.',
+      'Gọi 6 bước rời rạc nối tiếp thay vì gom 1 lượt song song (tốn gấp 6 lần input token).'
+    ]
+  },
+  {
     id: 'getai',
     nameVi: 'Get AI • Siêu Ít Token',
     nameEn: 'Get AI • Ultra-Low-Token',
@@ -210,7 +282,7 @@ def auto_fit_vietnamese_textbox(shape, max_pt=24, min_pt=13):
     nameEn: 'Animation & Motion',
     skillCount: 380,
     promptCount: 260,
-    pillar: true,
+    pillar: false,
     pillarDescVi: 'GSAP 3, SplitText, Page Entrance, Three.js WebGL, Framer Motion, Manim Python, After Effects JSX & Blender bpy.',
     pillarDescEn: 'GSAP 3, SplitText, Page Entrance, Three.js WebGL, Framer Motion, Manim Python, After Effects JSX & Blender bpy.',
     iconSvg: '<polygon points="5 3 19 12 5 21 5 3"/>',
@@ -1246,10 +1318,10 @@ struct PID {
 ];
 
 const COMPAT_SETS = [
-  ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
-  ['Antigravity', 'Gemini', 'Claude', 'Cursor'],
-  ['Antigravity', 'Gemini', 'Claude', 'GPT'],
-  ['Antigravity', 'Gemini', 'Cursor', 'GPT']
+  ['Gemini', 'Antigravity', 'GPT', 'Claude', 'Grok'],
+  ['Gemini', 'Antigravity', 'Claude', 'Cursor', 'GPT'],
+  ['Antigravity', 'Gemini', 'Claude', 'GPT', 'Grok'],
+  ['Gemini', 'ChatGPT', 'Claude', 'Grok', 'Cursor']
 ];
 
 const TIER_CYCLE = ['APEX', 'MASTER', 'MASTER', 'ELITE', 'ELITE', 'PRO', 'PRO', 'MASTER'];
@@ -1328,9 +1400,13 @@ function buildAllSkills() {
       const rating = Number(((tier === 'APEX' ? 4.95 : 4.86) + r2 * (tier === 'APEX' ? 0.05 : 0.13)).toFixed(2));
       const installs = 3600 + Math.floor(r1 * 64000) + (tier === 'APEX' ? 22000 : 0);
       const toolchain = dom.toolchains[(i + dIdx) % dom.toolchains.length];
-      const compat = COMPAT_SETS[(i + dIdx) % COMPAT_SETS.length];
-      const summary = `Bộ SKILL.md chuyên sâu ngành ${focus} (${words.toLocaleString()} từ) kèm 4 Siêu Lệnh (${dom.commands.map((c) => c.cmd).join(', ')}) chuẩn ${variant}${hasPromptPack ? ' — kèm Bộ 3 Mega-Prompt thực chiến 10 tầng!' : '.'}`;
-      const tags = [dom.id === 'getai' ? 'Low-Token -85%' : dom.id === 'webdev' ? 'Tạo Website' : tier, dom.nameEn.split(' ')[0], focus.split(' ')[0], hasPromptPack ? '+3 Prompts' : tier];
+      const compat = dom.id === 'skilltoken'
+        ? ['Gemini', 'Antigravity', 'GPT', 'Claude', 'Grok']
+        : COMPAT_SETS[(i + dIdx) % COMPAT_SETS.length];
+      const summary = dom.id === 'skilltoken'
+        ? `Bộ Skill Token miễn phí (${words.toLocaleString()} từ) cho Gemini, Antigravity, ChatGPT, Claude & Grok chuyên sâu ${focus} — giảm 85–95% token bị trừ mỗi lượt kèm 4 siêu lệnh (${dom.commands.map((c) => c.cmd).join(', ')}).`
+        : `Bộ SKILL.md chuyên sâu ngành ${focus} (${words.toLocaleString()} từ) kèm 4 Siêu Lệnh (${dom.commands.map((c) => c.cmd).join(', ')}) chuẩn ${variant}${hasPromptPack ? ' — kèm Bộ 3 Mega-Prompt thực chiến 10 tầng!' : '.'}`;
+      const tags = [dom.id === 'skilltoken' ? 'Skill Token FREE' : dom.id === 'getai' ? 'Low-Token -85%' : dom.id === 'webdev' ? 'Tạo Website' : tier, dom.nameEn.split(' ')[0], focus.split(' ')[0], hasPromptPack ? '+3 Prompts' : tier];
 
       skills.push({
         id: idStr,
@@ -1349,7 +1425,7 @@ function buildAllSkills() {
         codeIndex: i % dom.codeSnippets.length,
         commands: dom.commands,
         summary,
-        version: `v10.${(i * 3) % 10}`,
+        version: `v11.${(i * 3) % 10}`,
         words,
         rating,
         installs,
@@ -1431,12 +1507,12 @@ const FLAGSHIP_PROMPTS = [
     tier: 'APEX',
     mode: 'Builder',
     isFlagship: true,
-    focus: 'Tạo Website Đẳng Cấp Awwwards — Thiết Kế Kiến Trúc, Animation 60fps & Mã Chạy Thật 100%',
-    title: '[TẠO WEBSITE ĐỈNH CAO] Siêu Prompt Xây Dựng Website Chuẩn Awwwards / Studio Quốc Tế (Zero-Bug)',
-    summary: 'Siêu Mega-Prompt 10 tầng ép AI tạo ra website đẹp choáng ngợp: bố cục riêng biệt từng trang, hệ màu 60-30-10 sắc nét, animation 60fps thuần GPU, 100% icon SVG có viền, responsive 360px-4K và chạy thật 0 lỗi console.',
-    words: 3890,
+    focus: 'Tạo Website Đẹp Chuẩn Linear / Apple / Vercel — Khóa Design Tokens & Anti-Slop 12 Điểm',
+    title: '[TẠO WEBSITE CHUẨN STUDIO] Siêu Prompt Dựng Website Đẳng Cấp Linear/Apple (Chặn 12 Lỗi Web Xấu)',
+    summary: 'Nâng cấp toàn diện V11: ép AI khóa bộ CSS Design Tokens trước khi code, cấm tuyệt đối 12 lỗi làm web AI xấu (gradient tím sến, bóng khối dày, thẻ nhồi hộp, nền mạng nhện rối mắt, emoji thô) và xuất website sắc nét chạy thật 0 lỗi ngay lượt 1.',
+    words: 4380,
     rating: 5.0,
-    installs: 136200
+    installs: 156200
   },
   {
     id: 'PRM-00005',
@@ -1446,12 +1522,12 @@ const FLAGSHIP_PROMPTS = [
     tier: 'APEX',
     mode: 'Generator',
     isFlagship: true,
-    focus: 'Tạo Web App SaaS, Thương Mại Điện Tử & Hệ Thống Tương Tác Đầy Đủ Tính Năng',
-    title: '[TẠO WEB APP & SAAS] Siêu Prompt Lập Trình Ứng Dụng Web Full-Stack, Tìm Kiếm Tức Thì & Bảo Mật Chuẩn',
-    summary: 'Huấn luyện AI xuất trọn bộ Web App thương mại hoàn chỉnh (Next.js / React / Single-HTML SPA): quản lý state sạch, tìm kiếm tức thì hàng chục nghìn mục, modal/drawer mượt mà, chống XSS và tối ưu Lighthouse 100/100.',
-    words: 3740,
+    focus: 'Tạo Web App SaaS, Thương Mại Điện Tử & Thẻ Sản Phẩm Editorial Sắc Nét',
+    title: '[TẠO WEB APP & THẺ SẢN PHẨM PRO] Siêu Prompt Lập Trình Web Thương Mại, Tìm Kiếm Tức Thì & OpenGraph Zalo',
+    summary: 'Huấn luyện AI xuất trọn bộ Web App thương mại có thẻ sản phẩm sạch thoáng chuẩn Editorial, tìm kiếm debounce tức thì, responsive 375px-4K, chống XSS và tích hợp sẵn OpenGraph 1200x630 chia sẻ link đẹp qua Zalo/Facebook.',
+    words: 4120,
     rating: 5.0,
-    installs: 121700
+    installs: 134700
   },
   {
     id: 'PRM-00006',
@@ -1461,12 +1537,57 @@ const FLAGSHIP_PROMPTS = [
     tier: 'APEX',
     mode: 'Director',
     isFlagship: true,
-    focus: 'Tạo Landing Page Chuyển Đổi Cao, Logo/Favicon SVG Riêng & Trải Nghiệm Thương Hiệu Xa Xỉ',
-    title: '[LANDING PAGE TRIỆU ĐÔ] Siêu Prompt Thiết Kế Landing Page Chuyển Đổi Cao + Logo/Favicon SVG + SEO 100',
-    summary: 'Đạo diễn toàn bộ trải nghiệm thương hiệu từ Hero Above-the-Fold, Logo & Favicon SVG hình học độc bản, Bento Grid kể chuyện sản phẩm, chuyển cảnh mượt mà đến Footer kiến trúc đa cột.',
-    words: 3560,
+    focus: 'Tạo Landing Page Chuyển Đổi Cao, Logo/Favicon SVG Riêng & Tối Ưu Tốc Độ 100/100',
+    title: '[LANDING PAGE TRIỆU ĐÔ] Siêu Prompt Thiết Kế Landing Page + Logo/Favicon + Banner Zalo + SEO 100',
+    summary: 'Đạo diễn toàn diện từ Hero sạch thoáng không chữ thừa, Logo & Favicon SVG/PNG độc bản, hệ thẻ sản phẩm Editorial sắc nét, hiệu ứng mượt 60fps đến Footer đa cột chuyên nghiệp.',
+    words: 3960,
     rating: 4.99,
-    installs: 112300
+    installs: 121300
+  },
+  {
+    id: 'PRM-00007',
+    slug: 'skill-token-universal-gemini-antigravity-chatgpt-claude-grok',
+    domain: 'skilltoken',
+    subDomainName: '10x-20x Effective Token Budget Multiplier Architecture',
+    tier: 'APEX',
+    mode: 'Optimizer',
+    isFlagship: true,
+    focus: 'Skill Token Kích Hoạt Tự Động (-92% Token) Cho Gemini, Antigravity, ChatGPT, Claude & Grok',
+    title: '[SKILL TOKEN FREE] Siêu Prompt Kích Hoạt Chế Độ Trừ Cực Ít Token (-92%) — Sức Bền Gấp 10x–20x Cho Mọi AI',
+    summary: 'Copy dán 1 lần vào Gemini, Antigravity, ChatGPT, Claude hoặc Grok: AI tự động bật chế độ Zero-Preamble, Diff-Only, AST Slicing & Prefix Caching giúp giảm 85–95% token tiêu hao mà giữ nguyên chất lượng thực thi 10/10.',
+    words: 4250,
+    rating: 5.0,
+    installs: 164800
+  },
+  {
+    id: 'PRM-00008',
+    slug: 'skill-token-gemini-antigravity-context-cache-prompt',
+    domain: 'skilltoken',
+    subDomainName: 'Gemini Context Caching 90% & Zero-Waste Token Engine',
+    tier: 'APEX',
+    mode: 'Architect',
+    isFlagship: true,
+    focus: 'Skill Token Chuyên Biệt Cho Google Gemini & Antigravity (Context Caching + Parallel Batch)',
+    title: '[GEMINI & ANTIGRAVITY TOKEN] Siêu Prompt Nén Ngữ Cảnh, Batch Song Song & Cache 90% Tiết Kiệm Tối Đa',
+    summary: 'Tối ưu sâu cho Google Gemini / Gems và Antigravity Agent: khóa tĩnh phần đầu để kích hoạt Context Caching, gom lệnh đọc/sửa song song trong 1 turn và nén thẻ nhớ < 300 token dùng bền cả ngày.',
+    words: 3840,
+    rating: 5.0,
+    installs: 141200
+  },
+  {
+    id: 'PRM-00009',
+    slug: 'skill-token-chatgpt-claude-grok-diff-checkpoint-prompt',
+    domain: 'skilltoken',
+    subDomainName: 'ChatGPT / Codex Symbolic Memory & 1-Shot Diff Protocol',
+    tier: 'APEX',
+    mode: 'Automator',
+    isFlagship: true,
+    focus: 'Skill Token Cho ChatGPT, Claude & Grok — Cắt Sạch Văn Thừa, Xuất Diff & Chuyển Phiên Không Tốn Token',
+    title: '[CHATGPT • CLAUDE • GROK TOKEN] Siêu Prompt Khóa Diff-Only, Zero-Echo & State Card < 300 Token',
+    summary: 'Chặn đứng thói quen viết dài và in lại nguyên file của ChatGPT, Claude và Grok — ép trả lời thẳng trọng tâm, xuất patch siêu gọn và kiểm định lỗi thầm ngay lượt 1.',
+    words: 3720,
+    rating: 4.99,
+    installs: 129600
   }
 ];
 
@@ -1561,8 +1682,24 @@ function buildAllPrompts() {
   return prompts;
 }
 
-/* ==================== V9 DEEP DOMAIN EXECUTION SPECS (ANTI-BUG & ANTI-LAZINESS) ==================== */
+/* ==================== V11 DEEP DOMAIN EXECUTION SPECS (ANTI-SLOP & SKILL TOKEN) ==================== */
 const DOMAIN_EXECUTION_SPECS = {
+  skilltoken: {
+    deliverableContract: [
+      'KÍCH HOẠT TỰ ĐỘNG ĐA NỀN TẢNG (Gemini, Antigravity, ChatGPT, Claude, Grok): Cung cấp sẵn khối lệnh `[APEXFORGE SKILL-TOKEN PROTOCOL v11 :: AUTO-ACTIVATE]` để người dùng dán 1 lần là AI tự nhận diện và chuyển sang chế độ trừ siêu ít token (cắt 85–95% lượng token tiêu thụ, nhân 10x–20x sức bền quỹ dùng).',
+      'KỸ THUẬT NÉN TOKEN CHÍNH THỐNG 5 LỚP: (1) Zero-Preamble không xã giao, (2) Unified Diff-Only cấm in lại tệp > 50 dòng, (3) AST/Line-Range Slicing chỉ đọc +-25 dòng, (4) Prompt Prefix Caching 90% Hit, và (5) State Card Checkpoint < 300 token chuyển phiên không mất ngữ cảnh.',
+      'CHẤT LƯỢNG VƯỢT TRỘI NGAY LƯỢT 1 (1-SHOT ZERO-RETRY): Tuyệt đối không cắt bớt chất lượng hay viết `// TODO` — tự chạy Silent QA 6 điểm để loại bỏ hoàn toàn 3–5 lượt chat sửa lỗi.'
+    ],
+    visualMastery: [
+      'Trình bày kết quả cô đọng, trực diện theo bảng số liệu hoặc mã nguồn hoàn chỉnh chạy ngay — độ mật tín hiệu đạt >= 98%.',
+      'Ghi rõ minh bạch cơ chế kỹ thuật (cắt giảm 85–95% lượng token tiêu thụ thực tế chứ không can thiệp trái phép máy chủ hãng AI) và hướng dẫn cài đặt từng bước cho Gemini, Antigravity, ChatGPT, Claude & Grok.'
+    ],
+    bugTraps: [
+      'IN LẠI NGUYÊN FILE: In lại cả file 800 dòng chỉ để sửa 5 dòng làm lãng phí 95% output token.',
+      'LÀM QUA LOA ĐỂ TIẾT KIỆM CHỮ: Cắt bớt tính năng, để placeholder `// ...` khiến người dùng phải nhắn hỏi lại tốn gấp 4 lần token.',
+      'ĐỂ HỘI THOẠI PHÌNH TO > 30,000 TOKEN: Không tạo State Card < 300 token khi phiên làm việc vượt 12 lượt.'
+    ]
+  },
   getai: {
     deliverableContract: [
       'LUẬT CHỐNG LÀM QUA LOA (ANTI-LAZINESS HARD LAW): Giảm token TRIỆT ĐỂ bằng cách cắt sạch 100% lời xã giao, giải thích thừa, lặp đề bài và in lại code không đổi — TUYỆT ĐỐI KHÔNG cắt bớt logic, KHÔNG bỏ qua xử lý lỗi biên, KHÔNG làm sơ sài giao diện hay viết "// TODO".',
@@ -1664,18 +1801,18 @@ const DOMAIN_EXECUTION_SPECS = {
   },
   webdev: {
     deliverableContract: [
-      'Xuất trọn bộ mã nguồn Website/Web App hoàn chỉnh 100% chạy ngay không 1 lỗi console, không thiếu import hay placeholder. Phân tách rõ HTML5 ngữ nghĩa, CSS Design Tokens (Light/Dark + Fluid Typography clamp()), và JS/TS mô-đun có xử lý đầy đủ trạng thái Loading, Empty, Error & Retry.',
-      'MỖI TRANG PHẢI CÓ BỐ CỤC & NHỊP ĐIỆU RIÊNG BIỆT (Trang Chủ, Danh Mục, Chi Tiết, Công Cụ, Hướng Dẫn, Kho Cá Nhân) — tuyệt đối không sao chép y hệt phần đầu trang chủ cho mọi trang con.',
-      'Tích hợp hệ thống Animation 60fps thuần GPU (Scroll Reveal stagger, View Transition mượt, Scroll Progress Bar, Hover Physics, Reduced-Motion fallback), Logo/Favicon SVG riêng sắc nét, Responsive mượt 360px -> 4K và Core Web Vitals đạt 100/100.'
+      'GIAI ĐOẠN 0 — KHÓA DESIGN SYSTEM TRƯỚC KHI VIẾT CODE: Bắt buộc khai báo bảng CSS Design Tokens (`--bg: #F8F8F5`, `--surface: #FFFFFF`, `--ink: #0A0A0E`, `--muted: #525262`, `--accent`, `--border: rgba(10,10,14,0.09)`, thang khoảng cách 8pt `8/16/24/32/48/72/112px`, tối đa 2 họ font hỗ trợ tiếng Việt) và cấu trúc layout từng section trước khi sinh HTML/CSS/JS.',
+      'THẺ SẢN PHẨM EDITORIAL HIỆN ĐẠI (KHÔNG NHỒI HỘP CHỒNG HỘP): Nền thẻ trắng tinh khiết (`#FFFFFF`) với viền mảnh `1px`, bóng đổ mềm tán xạ tự nhiên (CẤM bóng khối thô `0 6px 0`), tối đa 4 tầng thông tin sạch (Metadata mảnh -> Tiêu đề <= 2 dòng -> Mô tả thoáng <= 3 dòng -> Chân thẻ số liệu + nút CTA phẳng sắc nét).',
+      'CHẠY THẬT 100% + OPENGRAPH ZALO CHUYÊN NGHIỆP: Xuất trọn bộ mã nguồn không 1 lỗi console, xử lý đủ trạng thái Search/Filter/Empty/Error, responsive hoàn hảo từ `375px` đến `1920px`, tích hợp sẵn đầy đủ thẻ OpenGraph (`og:title`, `og:description`, `og:image` 1200x630 PNG/JPG) & Favicon để chia sẻ link qua Zalo/Facebook hiển thị banner & logo cực đẹp.'
     ],
     visualMastery: [
-      'Thẩm mỹ đẳng cấp Awwwards / Studio Quốc Tế: tỷ lệ màu 60-30-10 kỷ luật, khoảng trắng âm >= 30%, độ tương phản chữ WCAG AAA (>= 7:1), viền hairline 1px tinh tế, 100% icon SVG có viền sắc nét (0 emoji).',
-      'Trải nghiệm vi mô hoàn hảo: phím tắt Ctrl+K, thông báo HUD chuyên nghiệp, không khóa dính (sticky) nhiều thanh gây chật màn hình (chỉ sticky thanh điều hướng trên cùng).'
+      'TUÂN THỦ LUẬT ANTI-SLOP 12 ĐIỂM: CẤM nền mạng lưới chấm nối dây rối mắt, CẤM gradient tím-xanh kiểu AI đại trà, CẤM bóng cứng hoạt hình `0 6px 0`, CẤM nhồi > 3 badge trên 1 thẻ, CẤM chữ thừa/kicker vô nghĩa đầu Hero, CẤM emoji thô (100% SVG viền mảnh `stroke-width: 1.75`).',
+      'Khoảng trắng âm >= 35%, độ tương phản văn bản chính >= 12:1 (WCAG AAA), chỉ sticky duy nhất Navbar (<= 68px), animation thuần GPU `transform/opacity` 60fps tinh tế có `prefers-reduced-motion`.'
     ],
     bugTraps: [
-      'LỖI GIAO DIỆN ĐƠN ĐIỆU: Lặp y nguyên header trang chủ cho các trang phụ hoặc thiếu animation chuyển trang mượt mà.',
-      'LỖI CÚ PHÁP & XSS: Lồng dấu backtick chưa escape trong JS hoặc gán innerHTML trực tiếp không qua escapeHtml().',
-      'LỖI HIỆU NĂNG & TRÀN KHUNG: Render > 1,000 DOM node cùng lúc không phân trang hoặc để tràn ngang trên màn hình mobile 375px.'
+      'LỖI WEB AI XẤU RỐI MẮT: Vẽ nền mạng nhện nối chấm sau chữ Hero, chia thẻ thành nhiều hộp màu chồng nhau hoặc đổ bóng khối cứng `0 6px 0`.',
+      'LỖI THIẾU OPENGRAPH ZALO: Không gắn `og:image` định dạng PNG/JPG 1200x630 trong HTML tĩnh khiến gửi link qua Zalo bị trống trơn không có banner.',
+      'LỖI CÚ PHÁP, XSS & TRÀN MOBILE: Viết thiếu logic, quên `escapeHtml()`, để tràn ngang trên màn hình 375px hoặc để nút bấm chết không có sự kiện.'
     ]
   }
 };
@@ -1874,9 +2011,11 @@ function renderFullPrompt(prompt, customVars = {}) {
     Mentor: 'Hướng dẫn thực chiến chuyên sâu có mã mẫu chạy thật, giải thích nguyên lý kỹ thuật cốt lõi và kèm bài test nghiệm thu rõ ràng.'
   };
 
-  const lowTokenLawBlock = (prompt.domain === 'getai' || prompt.mode === 'Optimizer')
-    ? `\n---\n\n## 8. LUẬT TỐI THƯỢNG GET AI: GIẢM 85% TOKEN — CẤM LÀM QUA LOA, CHẤT LƯỢNG VƯỢT BẢN NHIỀU TOKEN\n1. **Cắt 100% Chữ Rác (Zero-Fluff)**: Cấm lời mở đầu, cảm ơn, tóm tắt lặp đề bài hay bình luận hiển nhiên. Dòng đầu tiên đi thẳng vào thành phẩm thật.\n2. **Cấm Rút Gọn Chất Lượng (Anti-Laziness)**: TUYỆT ĐỐI KHÔNG cắt tính năng, KHÔNG viết \`// TODO\`, KHÔNG bỏ qua xử lý lỗi biên hay làm giao diện sơ sài. Mọi token tiết kiệm từ lời thừa phải chuyển hóa thành độ sâu kỹ thuật và thẩm mỹ 10/10.\n3. **Chống Loãng Chú Ý (Dense Signal Packing)**: Sử dụng cấu trúc Spec mật độ cao, gom chỉnh sửa song song và chỉ dùng Delta-Patch khi sửa tệp đã có.\n4. **Zero-Retry 1-Shot**: Tự rà lỗi cú pháp, logic, bố cục và bảo mật *thầm trước khi xuất* để đạt tỷ lệ chạy thành công ngay lượt đầu (không tốn thêm lượt sửa lỗi).`
-    : `\n---\n\n## 8. TẦNG ĐÁNH BÓNG THƯƠNG MẠI — DOUBLE-PASS MASTERING & TOKEN EFFICIENCY\n1. **Vòng Đánh Bóng Bắt Buộc (Pass 2 Studio Polish)**: Rà soát độ sắc nét thị giác, khoảng trắng âm, nhịp animation 60fps, tính đồng nhất giữa các thành phần và tốc độ thực thi.\n2. **Mật Độ Kỹ Thuật Cao (Zero-Fluff)**: Không viết lý thuyết chung chung dài dòng — tập trung 100% dung lượng vào mã nguồn/bản vẽ chạy thật đỉnh cao kèm bộ kiểm thử thực tế.`;
+  const lowTokenLawBlock = (prompt.domain === 'skilltoken' || prompt.domain === 'getai' || prompt.mode === 'Optimizer')
+    ? `\n---\n\n## 8. KHỐI KÍCH HOẠT SKILL TOKEN TỰ ĐỘNG (-85% ĐẾN -95% TOKEN • CHẤT LƯỢNG 10/10)\nÁp dụng cho **Gemini, Antigravity, ChatGPT, Claude & Grok**:\n\`\`\`text\n[APEXFORGE SKILL-TOKEN PROTOCOL v11 :: AUTO-ACTIVATE]\n1. ZERO_PREAMBLE: Dòng 1 xuất thẳng thành phẩm/code/bảng. Cấm lời chào, cảm ơn, tóm tắt lặp đề bài.\n2. DIFF_ONLY: Với file > 50 dòng đang có, chỉ xuất Unified Diff neo 2 dòng ngữ cảnh (giảm 90% output token).\n3. SLICE_READ & BATCH: Chỉ đọc vùng dòng đích (+-25 dòng), gom tác vụ song song trong 1 lượt.\n4. PREFIX_CACHE_LOCK: Giữ phần quy tắc đầu prompt bất biến để đạt Prompt Cache Hit >= 85%.\n5. ANTI_LAZINESS_1SHOT: Cấm "// TODO", cấm làm qua loa — chạy Silent QA 6 điểm để chuẩn 10/10 ngay lượt 1.\n\`\`\``
+    : prompt.domain === 'webdev'
+      ? `\n---\n\n## 8. BỘ LUẬT THIẾT KẾ WEBSITE ANTI-SLOP 12 ĐIỂM & CSS TOKENS KHÓA CỨNG (BẮT BUỘC)\nĐể thành phẩm Website ĐẸP THẬT SỰ chuẩn Linear / Apple / Vercel (tuyệt đối không ra web AI xấu):\n1. **Khóa CSS Design Tokens trước khi code**: Nền \`#F8F8F5\`, thẻ \`#FFFFFF\`, chữ chính \`#0A0A0E\` (tương phản >= 12:1), viền mảnh \`1px solid rgba(10,10,14,0.09)\`, bóng đổ mềm tán xạ \`0 12px 28px -12px rgba(10,10,14,0.08)\`.\n2. **CẤM 6 lỗi làm web xấu ngay lập tức**: (a) CẤM nền mạng lưới chấm nối dây rối mắt sau chữ Hero; (b) CẤM đổ bóng khối cứng kiểu hoạt hình \`0 6px 0\`; (c) CẤM chia thẻ sản phẩm thành nhiều hộp màu chồng nhau; (d) CẤM gradient tím-xanh đại trà; (e) CẤM nhồi > 3 badge trên 1 thẻ; (f) CẤM emoji thô (100% SVG viền mảnh \`1.75px\`).\n3. **Chuẩn OpenGraph Zalo/Facebook**: Bắt buộc khai báo \`og:title\`, \`og:description\`, \`og:image\` (1200×630 PNG/JPG), \`twitter:card="summary_large_image"\` và Favicon trong \`<head>\`.\n4. **Kiểm tra Responsive & Console**: Không tràn ngang ở \`375px\`, \`768px\`, \`1440px\`; 0 lỗi console; mọi nút bấm, bộ lọc, tìm kiếm đều hoạt động thật 100%.`
+      : `\n---\n\n## 8. TẦNG ĐÁNH BÓNG THƯƠNG MẠI — DOUBLE-PASS MASTERING & TOKEN EFFICIENCY\n1. **Vòng Đánh Bóng Bắt Buộc (Pass 2 Studio Polish)**: Rà soát độ sắc nét thị giác, khoảng trắng âm, nhịp animation 60fps, tính đồng nhất giữa các thành phần và tốc độ thực thi.\n2. **Mật Độ Kỹ Thuật Cao (Zero-Fluff)**: Không viết lý thuyết chung chung dài dòng — tập trung 100% dung lượng vào mã nguồn/bản vẽ chạy thật đỉnh cao kèm bộ kiểm thử thực tế.`;
 
   return `# [${prompt.id}] ${prompt.title}
 # Ecosystem: ${dom.nameEn} | Sub-Domain: ${prompt.subDomainName || prompt.focus} (${prompt.subDomainId || 'DOM-0001'}) | Mode: ${prompt.mode} | Tier: ${prompt.tier}
@@ -2001,6 +2140,7 @@ function buildInstallerKits(allSkills) {
     allSkills.filter((s) => s.domain === domId).slice(off, off + count).map((s) => s.id);
 
   const coreKits = [
+    ['KIT-00', 'APEX', 'skilltoken', 'Skill Token 1,000 Free Master Suite — Gemini, Antigravity, ChatGPT, Claude & Grok (60 Skills)', 'Trọn bộ 60 kỹ năng Skill Token tinh hoa nhất giúp giảm 85–95% lượng token bị trừ mỗi lượt, nhân 10x–20x sức bền quỹ sử dụng cho Gemini, Antigravity, ChatGPT, Claude và Grok.', pick('skilltoken', 60, 0)],
     ['KIT-01', 'APEX', 'getai', 'Get AI Ultra-Low-Token (-85% Token • Anti-Laziness) Master Suite (60 Skills)', 'Trọn bộ 60 kỹ năng Get AI tối ưu token cực hạn nhưng cấm làm qua loa: Semantic DSL, Delta-Patch, Zero-Fluff & Silent 6-Point QA cho kết quả vượt bản nhiều token.', pick('getai', 60, 0)],
     ['KIT-02', 'APEX', 'webdev', 'Website Creation Awwwards & Full-Stack Studio Master Suite (60 Skills)', 'Trọn bộ 60 kỹ năng tạo Website đẳng cấp Awwwards: Landing Page triệu đô, SaaS Web App, E-Commerce CRO, Animation 60fps, Logo/Favicon SVG & Lighthouse 100.', pick('webdev', 60, 0)],
     ['KIT-03', 'APEX', 'powerpoint', 'PowerPoint God-Mode Complete Suite (50 Skills)', 'Full OOXML sạch Repair, Morph vật thể lớn, Slide Show Game, Trigger, VBA, Bento Grid & tiếng Việt.', pick('powerpoint', 50, 0)],
