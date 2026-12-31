@@ -1,74 +1,26 @@
-# APEXFORGE V8 — 6,000 Individual AI Skills & 4,000 Studio Mega-Prompts 3D Foundry
+# APEXFORGE — Spatial AI Skills & Mega-Prompts Foundry (V10)
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-APEXFORGE_V8-C89200?style=for-the-badge)](https://apexforge-foundry.vercel.app)
-[![Skills](https://img.shields.io/badge/Individual_Skills-6,000-0B0B0F?style=for-the-badge)](#25-domains-catalog)
-[![Prompts](https://img.shields.io/badge/Studio_Prompts-4,000-FFFFFF?style=for-the-badge)](#25-domains-catalog)
+**Live Website:** https://apexforge-foundry.vercel.app
 
-**Website Live (Vercel HTTPS — 3D Light Studio):** https://apexforge-foundry.vercel.app
-**Liên Hệ Zalo Chính Thức:** `0969.283.163` (https://zalo.me/0969283163)
+APEXFORGE is a standalone, ultra-fast, zero-dependency AI Skill & Mega-Prompt Foundry built with a Light Ivory / Obsidian / 24K Gold luxury architectural interface and an interactive 60fps 3D spatial Hero stage.
 
-Kho tài nguyên AI **100% Miễn Phí & Mở Tự Do** theo phong cách **3D Architectural Studio (Trắng Ngà × Đen Obsidian × Vàng Hoàng Kim)** với **6,000 bộ Skill tách riêng thành 6,000 tệp `SKILL.md` độc lập** trực tiếp trong cây thư mục `skills/<domain>/<slug>/SKILL.md`, **4,000 Siêu Mega-Prompts chuẩn Studio chống lỗi** và **60 Bộ Cài AI 1-Click** trải rộng trên **25 lĩnh vực** — dẫn đầu bởi phân khu flagship **Get AI • Siêu Ít Token (-75% đến -85% Token Burn)**.
+## V10 Highlights
+- **21,600 Distinct AI Skills** (20 distinct specialist skills per sub-domain — 2× more Skills than Prompts)
+- **10,800 Studio Mega-Prompts** (10-layer structured prompts with 6-point QA gates)
+- **1,080+ Deep Professional Sub-Domains** across **25 Macro Ecosystems**
+- **24 Handcrafted APEX Flagship Skills** (`SKL-0001` through `SKL-0024`), including 6 new V10 Flagships:
+  - `SKL-0019`: Spatial 3D WebGL, Three.js & Interactive Spline World Builder
+  - `SKL-0020`: Viral Short-Form, YouTube Retention & 0–3s Hook Director Engine
+  - `SKL-0021`: Full-Stack Mobile App Forge — Flutter & React Native 60fps Studio
+  - `SKL-0022`: Cybersecurity Defensive Audit & Zero-Trust App Hardening Suite
+  - `SKL-0023`: Cinematic Game Dev, Combat Game-Feel & Shader FX Architect
+  - `SKL-0024`: Quantitative Finance, Portfolio Risk & Valuation Modeling Engine
+- **Interactive 3D Spatial Hero Stage**: 60fps pure Canvas 2D 3D geodesic wireframe + tilted orbital ring + 36 depth nodes + mouse parallax + architectural perspective floor plane
+- **High-Contrast Snow-Ink Bento Cards**: Razor-sharp obsidian ink on pure snow-white cards in Light Mode, with deep 24K gold typography
+- **Ultra-Smooth 150s Domain Marquee**: Relaxed scroll cadence with hover-pause and feathered edges
+- **80 One-Click AI Installer Packs**: Works with Antigravity `SKILL.md`, Google Gemini / Gems, Claude Code / Opus, Cursor `.mdc`, and ChatGPT / Codex
 
----
-
-## Điểm Nâng Cấp Trọng Tâm Ở Phiên Bản V8
-1. **6,000 Skill Tách Riêng Biệt + 4,000 Studio Mega-Prompts (100% Miễn Phí)**: Không cần đăng nhập, không giới hạn, toàn bộ kho tài nguyên mở 100% để tải và cài thẳng vào Antigravity, Claude Code, Cursor IDE hoặc Google Gemini Gems.
-2. **Phân Khu Flagship Get AI • Siêu Ít Token (-85% Token)**: Tích hợp 3 siêu skill chủ lực (`SKL-0013`, `SKL-0014`, `SKL-0015`) cùng 420 skill & 280 prompt nén ngữ nghĩa Semantic DSL, Delta-Patching, Prompt Prefix Caching và Zero-Fluff Output cho thành phẩm đạt 9.9/10 ngay lượt 1.
-3. **Giao Diện 3D Architectural Studio (Sáng Mặc Định, 0 Emoji)**: Khối Lăng Trụ 3D xoay thực trực tiếp trong Hero, thẻ sản phẩm nghiêng 3D tương tác theo chuột kèm ánh specular vàng hoàng kim, nút Zalo đặt bên phải thanh điều hướng (tông Vàng × Trắng × Đen), và chân trang 4 cột chuyên nghiệp.
-
----
-
-## Tải Trọn Bộ Gói Nén 10,000 Tệp Rời (Release v8.0.0)
-- Tải trực tiếp file ZIP chứa toàn bộ **6,000 tệp `SKILL.md` + 4,000 tệp Prompt `.md` rời** tại **[Releases v8.0.0](https://github.com/Gegente/apexforge-ai-skills-foundry/releases/tag/v8.0.0)**.
-- Hoặc tự sinh cục bộ bằng PowerShell:
-  ```powershell
-  powershell -ExecutionPolicy Bypass -File .\export_github_repo.ps1
-  ```
-
----
-
-## Cấu Trúc Kho Lưu Trữ
-- `index.html` / `apexforge.html` — Web App APEXFORGE V8 3D Studio độc lập 100%
-- `skills/<domain>/<slug>/SKILL.md` — **6,000 bộ AI Skill tách riêng biệt** theo 25 lĩnh vực
-- `prompts-catalog/<domain>-prompts.md` — **4,000 Studio Mega-Prompts** chuẩn 7 tầng
-- `src/` — Mã nguồn sạch (`template.html`, `styles.css`, `data_flagship.js`, `data_catalog.js`, `app.js`)
-
----
-
-## 25 Domains Catalog
-
-| Lĩnh Vực (Domain) | Thư Mục Skills Riêng Biệt (6,000) | Kho Studio Mega-Prompts (4,000) |
-| :--- | :---: | :---: |
-| **3d** | [260 riêng biệt](skills/3d) | [170 Prompts](prompts-catalog/3d-prompts.md) |
-| **agents** | [320 riêng biệt](skills/agents) | [210 Prompts](prompts-catalog/agents-prompts.md) |
-| **animation** | [380 riêng biệt](skills/animation) | [260 Prompts](prompts-catalog/animation-prompts.md) |
-| **architecture** | [120 riêng biệt](skills/architecture) | [80 Prompts](prompts-catalog/architecture-prompts.md) |
-| **audio** | [200 riêng biệt](skills/audio) | [130 Prompts](prompts-catalog/audio-prompts.md) |
-| **business** | [130 riêng biệt](skills/business) | [90 Prompts](prompts-catalog/business-prompts.md) |
-| **creative** | [130 riêng biệt](skills/creative) | [90 Prompts](prompts-catalog/creative-prompts.md) |
-| **data** | [220 riêng biệt](skills/data) | [150 Prompts](prompts-catalog/data-prompts.md) |
-| **devops** | [170 riêng biệt](skills/devops) | [120 Prompts](prompts-catalog/devops-prompts.md) |
-| **ecommerce** | [130 riêng biệt](skills/ecommerce) | [90 Prompts](prompts-catalog/ecommerce-prompts.md) |
-| **education** | [130 riêng biệt](skills/education) | [90 Prompts](prompts-catalog/education-prompts.md) |
-| **finance** | [150 riêng biệt](skills/finance) | [95 Prompts](prompts-catalog/finance-prompts.md) |
-| **gamedev** | [260 riêng biệt](skills/gamedev) | [170 Prompts](prompts-catalog/gamedev-prompts.md) |
-| **getai** | [420 riêng biệt](skills/getai) | [280 Prompts](prompts-catalog/getai-prompts.md) |
-| **image** | [220 riêng biệt](skills/image) | [145 Prompts](prompts-catalog/image-prompts.md) |
-| **marketing** | [200 riêng biệt](skills/marketing) | [140 Prompts](prompts-catalog/marketing-prompts.md) |
-| **mobile** | [160 riêng biệt](skills/mobile) | [100 Prompts](prompts-catalog/mobile-prompts.md) |
-| **powerpoint** | [420 riêng biệt](skills/powerpoint) | [280 Prompts](prompts-catalog/powerpoint-prompts.md) |
-| **roblox** | [420 riêng biệt](skills/roblox) | [280 Prompts](prompts-catalog/roblox-prompts.md) |
-| **roblox_dev** | [320 riêng biệt](skills/roblox_dev) | [210 Prompts](prompts-catalog/roblox_dev-prompts.md) |
-| **robotics** | [120 riêng biệt](skills/robotics) | [80 Prompts](prompts-catalog/robotics-prompts.md) |
-| **security** | [160 riêng biệt](skills/security) | [100 Prompts](prompts-catalog/security-prompts.md) |
-| **uiux** | [260 riêng biệt](skills/uiux) | [170 Prompts](prompts-catalog/uiux-prompts.md) |
-| **video** | [380 riêng biệt](skills/video) | [260 Prompts](prompts-catalog/video-prompts.md) |
-| **webdev** | [320 riêng biệt](skills/webdev) | [210 Prompts](prompts-catalog/webdev-prompts.md) |
-
----
-
-## Cài Nhanh Bất Kỳ Skill Nào
-- **Antigravity (Windows)**: `C:\Users\<Ten>\.gemini\config\skills\<slug>\SKILL.md`
-- **Claude Code**: `~/.claude/skills/<slug>/SKILL.md`
-- **Cursor IDE**: `.cursor/rules/<slug>.mdc`
-- **Google Gemini / Gems**: Dán nội dung `SKILL.md` vào mục *Instructions* khi tạo Gem mới.
+## Files
+- `apexforge.html` / `index.html`: Self-contained offline/online single-file build
+- `src/`: Modular source (`template.html`, `styles.css`, `data_subdomains.js`, `data_flagship.js`, `data_catalog.js`, `app.js`)
+- `skills/`: Exported individual skill ROM library

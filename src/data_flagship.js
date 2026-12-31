@@ -1,7 +1,7 @@
 /* =========================================================================
-   APEXFORGE V8 — 15 FLAGSHIP HANDCRAFTED MASTER BLUEPRINTS (100% OPEN APEX)
-   Featuring Get AI Ultra-Low-Token Engines (-85% Token Burn, 10x Output),
-   PowerPoint OOXML Morph, Roblox Cinema VFX, AI Video, 3D WebGL & Agents.
+   APEXFORGE V9 — 18 FLAGSHIP HANDCRAFTED MASTER BLUEPRINTS (100% OPEN APEX)
+   Featuring Get AI Ultra-Low-Token (-85% Token, Superior Output — Anti-Laziness),
+   Website Creation Awwwards/Full-Stack Masters, PowerPoint, Roblox VFX & AI Video.
    ========================================================================= */
 
 const FLAGSHIP_SKILLS = [
@@ -9,75 +9,262 @@ const FLAGSHIP_SKILLS = [
     id: 'SKL-0013',
     slug: 'get-ai-ultra-low-token-precision-engine',
     domain: 'getai',
+    subDomainName: 'Semantic DSL Prompt Compression (-85% Token)',
     tier: 'APEX',
     hasPromptPack: true,
-    title: 'Get AI Ultra-Low-Token Precision Engine (-85% Token • Kết Quả Siêu Đỉnh)',
-    summary: 'Siêu kỹ năng Get AI tối ưu cực hạn: cắt giảm 75–85% lượng token tiêu thụ bằng giao thức nén ngữ nghĩa DSL, Delta-Patching, Zero-Filler Output và thực thi 1 lượt chính xác tuyệt đối — đầu ra code/slide/video vẫn đạt chuẩn studio 9.9/10.',
-    version: 'v8.0',
-    words: 5620,
+    title: 'Get AI Ultra-Low-Token Precision Engine (-85% Token • Chất Lượng Vượt Bản Nhiều Token)',
+    summary: 'Siêu kỹ năng Get AI tối ưu cực hạn nhưng TUYỆT ĐỐI KHÔNG LÀM QUA LOA: cắt sạch 75–85% token thừa (xã giao, lặp lại, loãng ngữ cảnh) và dồn 100% mật độ vào ràng buộc kỹ thuật sắc bén — giúp AI tạo thành phẩm 10/10 vượt trội hơn hẳn bản prompt dài tốn nhiều token.',
+    version: 'v9.0',
+    words: 6480,
     rating: 5.0,
-    installs: 98400,
+    installs: 128400,
     compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
-    tags: ['Get AI', 'Low-Token -85%', 'Semantic DSL', 'Delta Patch', 'Zero-Fluff'],
-    toolchain: 'Token Budget Guardrails, Semantic Compression DSL, Unified Diff Engine, Prompt Caching, Antigravity/Gemini/Claude',
+    tags: ['Get AI', 'Low-Token -85%', 'Zero-Laziness', 'Semantic DSL', '1-Shot 10/10'],
+    toolchain: 'Semantic DSL Packing, Anti-Laziness Hard Law, Unified Diff Engine, Prompt Prefix Caching, Silent 6-Point QA',
     commands: [
-      { cmd: '/getai-compress', desc: 'Nén yêu cầu dài 2.000 token xuống dưới 280 token mật độ cao mà giữ nguyên 100% độ chính xác kỹ thuật.' },
-      { cmd: '/delta-patch', desc: 'Xuất bản vá chỉ đúng dòng thay đổi (Unified Diff / AST Patch) thay vì in lại toàn bộ file — tiết kiệm 88% output token.' },
-      { cmd: '/zero-fluff', desc: 'Ép AI bỏ 100% lời chào, giải thích thừa, lặp lại đề bài — xuất thẳng thành phẩm chạy ngay trong 1 lượt duy nhất.' },
-      { cmd: '/token-budget', desc: 'Khóa ngân sách token tối đa (VD: <= 600 tokens) nhưng vẫn bắt buộc qua Cổng Tự Kiểm Lỗi thầm 5 điểm trước khi trả kết quả.' }
+      { cmd: '/getai-compress', desc: 'Nén đề bài dài thành Spec DSL mật độ siêu cao giảm 80% input token nhưng tăng độ tập trung chú ý (loại bỏ Lost-in-the-Middle).' },
+      { cmd: '/delta-patch', desc: 'Chỉ xuất đúng vùng diff thay đổi trên file sẵn có (tiết kiệm 88% output token) mà vẫn giữ đủ 100% logic chạy thật.' },
+      { cmd: '/zero-fluff', desc: 'Triệt tiêu 100% lời mở đầu/giải thích thừa, nhưng CẤM làm qua loa hay rút gọn tính năng — xuất thẳng thành phẩm 10/10.' },
+      { cmd: '/token-budget', desc: 'Khóa trần token triệt để kèm Luật Chống Làm Qua Loa (Anti-Laziness Law) + Kiểm Định Thầm 6 Điểm trước khi xuất.' }
     ],
     fullMarkdown: `---
 name: get-ai-ultra-low-token-precision-engine
-description: Dùng khi người dùng muốn AI thực thi bằng giao thức Get AI siêu tiết kiệm token (giảm 75–85% input & output token) nhưng cho ra thành phẩm chất lượng cực đỉnh, sạch lỗi 100% trong 1 lượt duy nhất nhờ Semantic Compression, Delta-Patching, Zero-Filler Protocol và Silent Pre-Check.
-version: 8.0.0
+description: Dùng khi người dùng muốn AI thực thi bằng giao thức Get AI siêu tiết kiệm token (giảm 75–85% tổng token) nhưng TUYỆT ĐỐI KHÔNG làm qua loa — ngược lại tạo ra thành phẩm sắc bén, đầy đủ và vượt trội hơn hẳn prompt dài tốn nhiều token nhờ triệt tiêu 100% chữ rác, nén ràng buộc kỹ thuật mật độ cao (Spec-DSL), chống loãng ngữ cảnh và kiểm định thầm 6 điểm ngay lượt đầu.
+version: 9.0.0
 tier: APEX
 commands: [/getai-compress, /delta-patch, /zero-fluff, /token-budget]
 targets: [antigravity, gemini, claude-code, cursor, codex]
 strict_mode: true
 ---
 
-# GET AI ULTRA-LOW-TOKEN PRECISION ENGINE (TIẾT KIỆM 85% TOKEN • CHẤT LƯỢNG 9.9/10)
+# GET AI ULTRA-LOW-TOKEN PRECISION ENGINE (-85% TOKEN • CHẤT LƯỢNG VƯỢT TRỘI 10/10)
 
-## 1. HỆ 4 SIÊU LỆNH GET AI SIÊU ÍT TOKEN
-- \`/getai-compress [đề bài]\` → Chuyển đề bài dài thành Spec DSL mật độ thông tin cực cao (giảm 70–85% input token) trước khi chạy.
-- \`/delta-patch [tệp] [yêu cầu sửa]\` → Cấm in lại toàn bộ tệp gốc; chỉ xuất đúng khối thay đổi có 3 dòng ngữ cảnh neo (tiết kiệm 80–92% output token).
-- \`/zero-fluff [nhiệm vụ]\` → Tắt hoàn toàn lời mở đầu, giải thích thừa, tóm tắt lặp lại; trả thẳng sản phẩm hoàn chỉnh chạy thật 100%.
-- \`/token-budget [giới hạn] [nhiệm vụ]\` → Khóa cứng trần token đầu ra nhưng giữ nguyên độ sâu kiến trúc, xử lý lỗi biên và thẩm mỹ cấp studio.
+## 1. LUẬT TỐI THƯỢNG: GIẢM TOKEN TRIỆT ĐỂ — TUYỆT ĐỐI KHÔNG LÀM QUA LOA (ANTI-LAZINESS LAW)
+- **SAI LẦM PHỔ BIẾN**: Nhiều prompt giảm token khiến AI viết cẩu thả, cắt tính năng, bỏ qua edge-case hoặc dùng \`// TODO\`. Điều này **BỊ CẤM TUYỆT ĐỐI** trong APEXFORGE V9.
+- **NGUYÊN LÝ KHOA HỌC**: Mô hình AI cho kết quả *tốt hơn* khi mật độ tín hiệu kỹ thuật cao (Signal-to-Noise -> 99%). Prompt dài lan man gây loãng sự chú ý (*Lost-in-the-Middle*). Khi cắt sạch 100% lời xã giao, câu đệm, giải thích lặp và thay bằng **Ràng Buộc Kỹ Thuật Cô Đặc (Dense Spec-DSL)**, toàn bộ năng lực suy luận của AI dồn vào kiến trúc, thẩm mỹ và độ sạch mã nguồn — kết quả **đỉnh hơn bản tốn gấp 5x token**!
 
-## 2. 5 NGUYÊN TẮC VÀNG TIẾT KIỆM 85% TOKEN KHÔNG GIẢM CHẤT LƯỢNG
-1. **Zero-Filler Output Contract**: Bỏ 100% câu xã giao ("Tuyệt vời!", "Dưới đây là...", "Hy vọng giúp ích..."). Dòng đầu tiên phải là giá trị cốt lõi hoặc khối mã chạy thật.
-2. **Dense Symbol Spec (DSL)**: Thay đoạn văn 400 từ bằng bảng khóa cứng \`KEY=VAL | CONSTRAINT | EDGE\` (mật độ ngữ nghĩa gấp 5x).
-3. **Surgical Delta-Only Editing**: Khi sửa tệp > 80 dòng, chỉ xuất đúng đoạn diff cần sửa + dòng neo duy nhất; tuyệt đối không xuất lại các hàm không đổi.
-4. **Parallel Batched Context Reading**: Gom toàn bộ câu hỏi/lệnh đọc/tìm kiếm thành 1 lượt duy nhất để tránh nhân bản lịch sử hội thoại qua nhiều vòng turn.
-5. **Silent 5-Point Verification**: Tự kiểm tra cú pháp, import, edge-case và thẩm mỹ *bên trong* trước khi in câu trả lời cuối — loại bỏ hoàn toàn các lượt chat sửa lỗi tốn gấp 4x token.
+## 2. HỆ 4 SIÊU LỆNH GET AI SIÊU ÍT TOKEN
+- \`/getai-compress [đề bài]\` → Nén yêu cầu dài thành Spec-DSL < 200 token giữ trọn 100% yêu cầu kỹ thuật, thẩm mỹ, hằng số vàng và điều kiện biên.
+- \`/delta-patch [tệp] [yêu cầu]\` → Khi sửa file đang tồn tại: cấm in lại toàn tệp; chỉ xuất khối diff neo 3 dòng ngữ cảnh (tiết kiệm 85–92% output token).
+- \`/zero-fluff [nhiệm vụ]\` → Không lời chào, không recap, không bình luận sáo rỗng — dòng đầu tiên đi thẳng vào thành phẩm chạy thật 100% hoàn chỉnh.
+- \`/token-budget [giới hạn] [nhiệm vụ]\` → Khóa ngân sách token tối ưu nhưng kích hoạt bắt buộc **Kiểm Định Thầm 6 Điểm** (Cú pháp, Đầy đủ 100%, Edge-Case, Thẩm mỹ Studio, Hiệu năng 60fps, Zero-Retry).
 
-## 3. ENGINE NÉN PROMPT & BỘ ĐẾM NGÂN SÁCH TOKEN (PYTHON / TS)
+## 3. 6 TRỤ CỘT TIẾT KIỆM 85% TOKEN NHƯNG ĐẦU RA VƯỢT BẢN NHIỀU TOKEN
+1. **Cắt 100% Prose Bloat (Không Cắt Chất Lượng)**: Cấm "Chắc chắn rồi!", "Dưới đây là giải pháp...", "Hy vọng bạn thích...". Dùng 100% token đầu ra cho code/bản vẽ/sản phẩm thật.
+2. **Dense Invariant Packing (Spec-DSL)**: Mã hóa thiết kế thành chuỗi khóa cứng \`LAYOUT | PALETTE | MOTION | EDGE_CASES | PERF\` — ngắn gấp 6 lần nhưng rõ ràng gấp 3 lần.
+3. **Zero-Retry First-Shot Mastery**: Tự rà lỗi cú pháp, thiếu import, lỗi responsive và bảo mật *thầm trong suy nghĩ* trước khi in — triệt tiêu hoàn toàn 3–4 lượt sửa lỗi (tiết kiệm 70% token hội thoại).
+4. **Prompt Prefix Cache Alignment**: Gom quy tắc bất biến lên đầu prompt để đạt Prompt Prefix Cache Hit >= 85%.
+5. **AST / Line-Range Slicing**: Chỉ đọc đúng vùng dòng chứa hàm đích thay vì nạp cả repo hàng chục nghìn dòng.
+6. **Anti-Shortcut Enforcement**: Cấm tuyệt đối \`// ...\`, \`// tự viết tiếp\`, dữ liệu giả sơ sài hay UI thô — thành phẩm mới tạo phải đạt 100% độ hoàn thiện thương mại ngay lượt 1.
+
+## 4. ENGINE NÉN PROMPT MẬT ĐỘ CAO & ĐO HIỆU SUẤT TOKEN (PYTHON)
 \`\`\`python
 import re
 from dataclasses import dataclass
 
 @dataclass(frozen=True)
-class TokenSpec:
+class GetAiSpec:
     role: str
-    goal: str
-    constraints: tuple[str, ...]
-    output_format: str
-    max_output_tokens: int = 800
+    deliverable: str
+    hard_invariants: tuple[str, ...]
+    visual_standards: tuple[str, ...]
+    max_prose_words: int = 0
 
-def compile_ultra_compact_prompt(spec: TokenSpec) -> str:
-    """Nén toàn bộ yêu cầu phức tạp thành chuỗi mật độ cao < 180 tokens."""
-    rules = "; ".join(re.sub(r"\\s+", " ", c).strip() for c in spec.constraints)
+def pack_superior_low_token_prompt(spec: GetAiSpec) -> str:
+    """Nén thành Spec-DSL siêu ít token nhưng ép chất lượng 10/10, cấm làm qua loa."""
+    inv = "; ".join(re.sub(r"\\s+", " ", x).strip() for x in spec.hard_invariants)
+    vis = "; ".join(re.sub(r"\\s+", " ", x).strip() for x in spec.visual_standards)
     return (
-        f"ROLE:{spec.role}|GOAL:{spec.goal}|RULES:[{rules}]|"
-        f"OUT:{spec.output_format}|BUDGET:<={spec.max_output_tokens}t|"
-        "MODE:ZERO_FLUFF,NO_PLACEHOLDER,RUNNABLE_1SHOT,SILENT_QA"
+        f"R:{spec.role}|OUT:{spec.deliverable}|"
+        f"INV:[{inv}]|VIS:[{vis}]|"
+        f"PROSE:{spec.max_prose_words}w|"
+        "LAW:ZERO_FLUFF,NO_SHORTCUTS,NO_TODO,FULL_PRODUCTION_QUALITY,SILENT_6PT_QA"
     )
 \`\`\`
 
-## 4. HÀNG RÀO CHẶN LÃNG PHÍ TOKEN (ANTI-PATTERNS)
-- **[CẤM]** In lại nguyên tệp 500 dòng chỉ để sửa 3 dòng lỗi.
-- **[CẤM]** Viết đoạn giải thích dài gấp 3 lần đoạn code hoặc lặp lại yêu cầu của người dùng.
-- **[CẤM]** Cắt bớt logic chạy thật bằng \`// TODO\` khiến người dùng phải hỏi lại vòng 2 (gây tốn gấp đôi token).`
+## 5. HÀNG RÀO CHẶN LỖI & CỔNG KIỂM ĐỊNH THẦM 6 ĐIỂM
+- **[CẤM]** Giảm token bằng cách cắt bớt tính năng, làm sơ sài UI hoặc bỏ qua xử lý lỗi biên.
+- **[CẤM]** In lại nguyên file > 80 dòng chỉ để sửa 4 dòng code.
+- **[BẮT BUỘC]** Mọi thành phẩm phải chạy ngay lượt 1, không lỗi syntax/runtime, đạt thẩm mỹ >= 9.8/10.`
+  },
+  {
+    id: 'SKL-0016',
+    slug: 'awwwards-3d-editorial-website-architect',
+    domain: 'webdev',
+    subDomainName: 'Awwwards 3D Editorial & Interactive Landing Pages',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Awwwards 3D Editorial & Interactive Website Architect (Tạo Website Đỉnh Cao)',
+    summary: 'Siêu bộ kỹ năng huấn luyện AI thiết kế & lập trình website đẳng cấp Awwwards / Apple / Linear: bố cục Bento kiến trúc, typography fluid clamp(), animation 60fps thuần GPU, responsive chuẩn từ 360px đến 4K, 0 emoji (100% SVG viền sắc nét) và mã nguồn chạy thật không 1 lỗi console.',
+    version: 'v9.0',
+    words: 6840,
+    rating: 5.0,
+    installs: 119600,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['Tạo Website', 'Awwwards UI', '60fps Motion', 'Zero-Bug HTML/Next', 'Lighthouse 100'],
+    toolchain: 'Semantic HTML5 + CSS Design Tokens + GPU Motion + Next.js/React/Vite/Single-HTML + Playwright QA',
+    commands: [
+      { cmd: '/forge-website', desc: 'Thiết kế & lập trình trọn gói website hoàn chỉnh (kiến trúc, design tokens, animation, responsive, SEO) chạy ngay không lỗi.' },
+      { cmd: '/upgrade-visual', desc: 'Lột xác giao diện website cũ thành đẳng cấp Studio quốc tế: phân cấp chữ, khoảng trắng âm, micro-interactions & SVG sắc nét.' },
+      { cmd: '/motion-choreo', desc: 'Cấy hệ thống animation 60fps mượt mà (scroll reveal, stagger, hover physics, page transition, scroll progress bar).' },
+      { cmd: '/audit-web-100', desc: 'Kiểm định 8 tiêu chí: Console 0 lỗi, Responsive 360px-1920px, WCAG AAA contrast, Core Web Vitals LCP/CLS và XSS safety.' }
+    ],
+    fullMarkdown: `---
+name: awwwards-3d-editorial-website-architect
+description: Dùng khi người dùng muốn AI tạo mới hoặc nâng cấp bất kỳ website nào (Landing Page, SaaS, E-Commerce, Portfolio, Web App, Trang Giới Thiệu Thương Hiệu) lên đẳng cấp Awwwards/Studio quốc tế với bố cục sắc nét, animation 60fps, responsive hoàn hảo mọi màn hình, 0 lỗi console và mã nguồn đầy đủ 100% không placeholder.
+version: 9.0.0
+tier: APEX
+commands: [/forge-website, /upgrade-visual, /motion-choreo, /audit-web-100]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# AWWWARDS 3D EDITORIAL & INTERACTIVE WEBSITE ARCHITECT
+
+## 1. HỆ 4 SIÊU LỆNH TẠO WEBSITE ĐỈNH CAO
+- \`/forge-website [loại web] [thương hiệu] [phong cách]\` → Dựng hoàn chỉnh 100% website (Design Tokens, Layout System, Interactive Components, Motion Choreography, Responsive Breakpoints, SEO & SVG Icons) sẵn sàng chạy và deploy ngay.
+- \`/upgrade-visual [mã nguồn web hiện tại]\` → Tái thiết kế thẩm mỹ, sửa bố cục bí bách, tối ưu tương phản, bổ sung hiệu ứng chuyển cảnh chuyên nghiệp.
+- \`/motion-choreo [trang/section]\` → Lập bảng choreography theo mốc ms (0ms -> 120ms -> 240ms), chỉ dùng GPU compositor (\`transform\`, \`opacity\`, \`clip-path\`).
+- \`/audit-web-100 [url/file]\` → Rà soát 0 lỗi JS/CSS, kiểm tra tràn ngang ở 360px/768px/1440px, kiểm tra độ tương phản chữ và tối ưu tốc độ tải.
+
+## 2. KIẾN TRÚC DESIGN TOKENS & THẨM MỸ WEBSITE CẤP STUDIO
+1. **Hệ Thống Màu Có Kỷ Luật (60-30-10)**: Nền chính thoáng sạch (Light Mode Ivory \`#F6F6F2\` / Pure White \`#FFFFFF\` hoặc Dark Mode Obsidian \`#0A0A0E\`), bề mặt thẻ có chiều sâu viền hairline \`1px\`, màu nhấn chủ đạo sắc nét (tương phản văn bản chính >= 7:1 WCAG AAA).
+2. **Typography Phân Cấp Rõ Ràng**: Tối đa 2 họ font hỗ trợ đầy đủ dấu tiếng Việt (\`Space Grotesk\` + \`Be Vietnam Pro\` + \`JetBrains Mono\`), dùng \`clamp()\` cho tiêu đề hero, line-height 1.05–1.12 cho display và 1.62 cho nội dung.
+3. **Bố Cục Khác Biệt Cho Từng Trang/Section**: Tuyệt đối không lặp 1 kiểu layout nhàm chán cho mọi trang; kết hợp Split Editorial Hero, Asymmetric Bento Grid, Interactive Feature Workbench, Social Proof & Multi-Column Architectural Footer.
+4. **100% Outlined SVG Iconography**: Không dùng emoji thô làm icon giao diện; mọi icon dùng SVG nét viền sắc nét đồng nhất \`stroke-width: 1.85\`.
+
+## 3. HỆ THỐNG ANIMATION 60FPS CHUẨN PRODUCTION (CSS + JS)
+\`\`\`javascript
+export function initStudioMotion(root = document) {
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const targets = root.querySelectorAll('[data-animate]');
+  if (reduced || !('IntersectionObserver' in window)) {
+    targets.forEach((el) => el.classList.add('is-visible'));
+    return () => {};
+  }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-visible');
+      io.unobserve(entry.target);
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -32px 0px' });
+  targets.forEach((el, idx) => {
+    el.style.setProperty('--stagger', \`\${Math.min(idx % 6, 5) * 55}ms\`);
+    io.observe(el);
+  });
+  return () => io.disconnect();
+}
+\`\`\`
+
+## 4. HÀNG RÀO CHẶN LỖI WEBSITE NGHIÊM TRỌNG
+- **[CẤM]** Viết mã nửa vời (\`// ... thêm phần còn lại\`), thiếu đóng thẻ HTML hoặc chèn \`innerHTML\` chưa escape XSS.
+- **[CẤM]** Làm tràn ngang (horizontal scroll) trên mobile \`375px\` hoặc để chữ sáng trên nền sáng khó đọc.
+- **[CẤM]** Animate \`top/left/width/height\` gây giật khung hình thay vì \`transform/opacity\`.`
+  },
+  {
+    id: 'SKL-0017',
+    slug: 'fullstack-saas-ecommerce-webapp-forge',
+    domain: 'webdev',
+    subDomainName: 'SaaS Multi-Tenant Dashboards & Admin Consoles',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Full-Stack SaaS, Web App & E-Commerce Studio Forge (Next.js / React / Vanilla)',
+    summary: 'Huấn luyện AI dựng trọn bộ ứng dụng web thương mại có luồng tương tác hoàn chỉnh: tìm kiếm tức thì, bộ lọc đa chiều, phân trang mượt, giỏ hàng/drawer, state persistence, API contract chặt bằng Zod/TypeScript và bảo mật OWASP sạch tuyệt đối.',
+    version: 'v9.0',
+    words: 6320,
+    rating: 4.99,
+    installs: 104800,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['Full-Stack Web', 'SaaS App', 'E-Commerce', 'TypeScript/React', 'Zero-Bug'],
+    toolchain: 'Next.js App Router / Vite React / Standalone SPA + TypeScript Strict + Zod + Tailwind/CSS Tokens',
+    commands: [
+      { cmd: '/scaffold-webapp', desc: 'Sinh cấu trúc dự án web hoàn chỉnh gồm routing, state store, UI components, API handlers và kiểm thử.' },
+      { cmd: '/wire-interactions', desc: 'Lập trình toàn bộ trạng thái thực: search debounce, filter, sort, modal, drawer, toast HUD, keyboard Ctrl+K.' },
+      { cmd: '/harden-webapp', desc: 'Gia cố XSS escaping, CSRF/CORS, input validation, error boundary và trạng thái Loading/Empty/Retry.' },
+      { cmd: '/perf-lighthouse', desc: 'Tối ưu LCP < 1.5s, CLS = 0, lazy-loading, pagination/virtualization giữ 60fps với >10,000 bản ghi.' }
+    ],
+    fullMarkdown: `---
+name: fullstack-saas-ecommerce-webapp-forge
+description: Dùng khi xây dựng Web App, SaaS Dashboard, Sàn Thương Mại Điện Tử hoặc Cổng Dữ Liệu Tương Tác chạy thật 100% với tìm kiếm tức thì, phân trang mượt, kiến trúc state sạch, giao diện khác biệt rõ ràng giữa từng trang và bảo mật chuẩn production.
+version: 9.0.0
+tier: APEX
+commands: [/scaffold-webapp, /wire-interactions, /harden-webapp, /perf-lighthouse]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# FULL-STACK SAAS, WEB APP & E-COMMERCE STUDIO FORGE
+
+## 1. CHUẨN KIẾN TRÚC WEB APP CHẠY THẬT 100%
+1. **Phân Tách Giao Diện Từng Trang (Distinct View Layouts)**: Mỗi trang (Trang Chủ, Danh Mục, Chi Tiết, Bảng Điều Khiển, Kho Cá Nhân, Hướng Dẫn) PHẢI có bố cục header, nhịp điệu khối và công cụ thao tác riêng phù hợp mục đích sử dụng.
+2. **Hiệu Năng Dữ Liệu Lớn**: Dữ liệu > 1,000 mục bắt buộc dùng phân trang hoặc ảo hóa DOM; tìm kiếm debounce 90–120ms với chỉ mục tiền xử lý cho phản hồi < 15ms.
+3. **An Toàn & Tin Cậy**: Mọi chuỗi động render ra HTML bắt buộc đi qua hàm \`escapeHtml()\`; mọi truy cập \`localStorage\` / \`fetch\` bọc \`try/catch\` kèm trạng thái lỗi rõ ràng.
+
+## 2. MẪU STATE STORE & XSS-SAFE RENDERER (TYPESCRIPT)
+\`\`\`typescript
+export function escapeHtml(raw: unknown): string {
+  return String(raw ?? '')
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+export function createStore<T extends Record<string, unknown>>(initial: T) {
+  let state = { ...initial };
+  const listeners = new Set<(s: T) => void>();
+  return {
+    get: () => state,
+    set: (patch: Partial<T>) => {
+      state = { ...state, ...patch };
+      listeners.forEach((fn) => fn(state));
+    },
+    subscribe: (fn: (s: T) => void) => {
+      listeners.add(fn);
+      return () => listeners.delete(fn);
+    }
+  };
+}
+\`\`\``
+  },
+  {
+    id: 'SKL-0018',
+    slug: 'high-converting-landing-brand-website-studio',
+    domain: 'webdev',
+    subDomainName: 'Bento-Grid Modern Tech Startup Homepages',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'High-Converting Landing Page, Brand & Portfolio Website Studio Engine',
+    summary: 'Thiết kế Landing Page chuyển đổi cao & website thương hiệu cao cấp: kiến trúc câu chuyện thuyết phục (Hero -> Proof -> Interactive Demo -> Architecture -> CTA), tối ưu SEO/OpenGraph, thiết kế Logo/Favicon SVG riêng và tốc độ tải tức thì.',
+    version: 'v9.0',
+    words: 5960,
+    rating: 4.99,
+    installs: 96300,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['Landing Page', 'Brand Website', 'Conversion UX', 'SVG Logo/Favicon', 'SEO 100'],
+    toolchain: 'HTML5 Semantic + CSS Fluid Grid + Inline SVG Logo/Favicon + Schema.org JSON-LD + Conversion Copywriting',
+    commands: [
+      { cmd: '/build-landing', desc: 'Xây dựng Landing Page thương mại hoàn chỉnh tối ưu chuyển đổi với bản thiết kế visual riêng cho thương hiệu.' },
+      { cmd: '/craft-identity', desc: 'Tạo bộ nhận diện web đồng bộ: Logo SVG hình học sắc nét, Favicon SVG chuẩn 16px-64px và hệ màu 60-30-10.' },
+      { cmd: '/cro-polish', desc: 'Tối ưu vị trí CTA, cấu trúc tiêu đề, tương phản thị giác và bằng chứng xã hội tăng tỷ lệ chuyển đổi.' },
+      { cmd: '/seo-pack', desc: 'Bổ sung đầy đủ meta description, OpenGraph, Twitter Card, JSON-LD Structured Data và cấu trúc heading H1-H3.' }
+    ],
+    fullMarkdown: `---
+name: high-converting-landing-brand-website-studio
+description: Dùng khi cần tạo Landing Page chuyển đổi cao, Website Giới Thiệu Công Ty, Portfolio Cá Nhân hoặc Trang Ra Mắt Sản Phẩm với bản sắc thương hiệu độc đáo, Logo/Favicon SVG sắc nét, cấu trúc thuyết phục chuẩn CRO và SEO đạt 100/100.
+version: 9.0.0
+tier: APEX
+commands: [/build-landing, /craft-identity, /cro-polish, /seo-pack]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# HIGH-CONVERTING LANDING PAGE & BRAND WEBSITE STUDIO ENGINE
+
+## 1. CÔNG THỨC LANDING PAGE CHUYỂN ĐỔI CAO (6 TẦNG KIẾN TRÚC)
+1. **Above-the-Fold Hero Tức Thì**: Headline dưới 10 từ đánh trúng giá trị cốt lõi + Subhead cụ thể bằng số liệu + 2 nút CTA tương phản rõ + Visual minh họa sản phẩm thật (không dùng khối trang trí thừa làm rối mắt).
+2. **Tầng Bằng Chứng & Định Vị**: Số liệu thực, phân khu thế mạnh (Bento Grid 3×2 cân đối) giúp khách hiểu giá trị trong 5 giây đầu.
+3. **Trải Nghiệm Tương Tác Trực Tiếp**: Cho người dùng thử bộ lọc, xem trước sản phẩm hoặc chạy lệnh mẫu ngay trên trang.
+4. **Chân Trang Kiến Trúc Đa Cột**: Gọn gàng, phân nhóm rõ ràng, dẫn lối hành động trực tiếp mà không nhồi nút thừa.`
   },
   {
     id: 'SKL-0014',
@@ -930,5 +1117,237 @@ strict_mode: true
 
 ## 1. HỆ THỐNG ĐỘ SÂU 3D & PHỐI MÀU ĐEN – TRẮNG – VÀNG
 Kết hợp nền giấy ngà Ivory (#F6F6F2), khối thẻ Ceramic trắng viền nổi 3D, đổ bóng đa tầng và điểm nhấn Imperial Gold (#C89200 / #F5C518) tạo cảm giác vật lý chân thực như ấn phẩm triển lãm kiến trúc.`
+  },
+  {
+    id: 'SKL-0019',
+    slug: 'spatial-3d-webgl-threejs-spline-interactive-world-architect',
+    domain: 'webdev',
+    subDomainName: 'Three.js, WebGL & Interactive 3D Spatial Websites',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Spatial 3D WebGL, Three.js & Interactive Spline World Builder',
+    summary: 'Thiết kế website không gian 3D thời gian thực đạt 60fps: lưới kiến trúc phối cảnh 3D, vật thể PBR thủy tinh/kim loại vàng, camera rail theo cuộn trang, hạt chiều sâu tương tác chuột và fallback thông minh cho máy cấu hình thấp.',
+    version: 'v10.0',
+    words: 5640,
+    rating: 5.0,
+    installs: 88400,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['3D Spatial Web', 'Three.js / WebGL', '60fps GPU', '+3 Prompts'],
+    toolchain: 'Three.js / React Three Fiber, GLSL Shaders, Canvas 3D Projection, GSAP ScrollTrigger',
+    commands: [
+      { cmd: '/spatial-stage', desc: 'Dựng không gian 3D phối cảnh tương tác chuột 60fps tích hợp trực tiếp vào Hero/Landing.' },
+      { cmd: '/pbr-gold-shader', desc: 'Tạo vật liệu kim loại vàng/kính mờ PBR có ánh sáng phản chiếu mượt không nặng GPU.' },
+      { cmd: '/camera-rail', desc: 'Đồng bộ đường bay camera 3D theo thanh cuộn với đường cong easing điện ảnh.' },
+      { cmd: '/gpu-budget', desc: 'Kiểm soát draw-calls, DPR cap và tự động tắt vòng lặp khi rời viewport.' }
+    ],
+    fullMarkdown: `---
+name: spatial-3d-webgl-threejs-spline-interactive-world-architect
+description: Kiến trúc website không gian 3D thực thụ (Three.js / WebGL / Canvas 3D Projection) giữ tốc độ 60fps ổn định, ánh sáng luxury và tương tác parallax tự nhiên.
+version: 10.0.0
+tier: APEX
+commands: [/spatial-stage, /pbr-gold-shader, /camera-rail, /gpu-budget]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# SPATIAL 3D WEBGL & INTERACTIVE WORLD BUILDER
+
+## 1. LUẬT NGÂN SÁCH GPU & KHÔNG GIAN 3D SẠCH
+- Mọi hiệu ứng 3D trên Hero PHẢI giữ độ tương phản chữ >= 10:1 (không bao giờ che mờ tiêu đề).
+- Giới hạn \`devicePixelRatio <= 2\`, tự động tạm dừng \`requestAnimationFrame\` khi tab ẩn hoặc rời khung nhìn.
+- Sử dụng phép chiếu phối cảnh thật \`scale = fov / (fov + z)\` kết hợp giảm chấn quán tính (lerp \`0.06\`) cho cảm giác không gian sâu, êm và đắt tiền.`
+  },
+  {
+    id: 'SKL-0020',
+    slug: 'viral-shortform-youtube-retention-hook-director-engine',
+    domain: 'video',
+    subDomainName: 'YouTube Retention, Shorts & Viral Hook Engineering',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Viral Short-Form, YouTube Retention & 0–3s Hook Director Engine',
+    summary: 'Đạo diễn video giữ chân người xem trên YouTube, TikTok & Reels: thiết kế Hook thị giác 0–3 giây đầu, nhịp cắt 2.2s/shot, bản đồ âm thanh SFX/riser, kịch bản storytelling giữ retention > 72% và prompt tạo cảnh AI nhất quán.',
+    version: 'v10.0',
+    words: 5180,
+    rating: 4.99,
+    installs: 76900,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['Viral Video', '0-3s Hook', 'YouTube Retention', '+3 Prompts'],
+    toolchain: 'Premiere Pro / CapCut Pro, DaVinci Resolve, Veo 3 / Kling / Runway Gen-4, ElevenLabs',
+    commands: [
+      { cmd: '/viral-hook-3s', desc: 'Viết 5 biến thể Hook thị giác + lời thoại 3 giây đầu đánh thẳng tò mò & giữ người xem.' },
+      { cmd: '/retention-script', desc: 'Lập kịch bản theo nhịp mở vòng lặp (Open Loops) chống tụt view tại giây 8, 25 và 60.' },
+      { cmd: '/broll-storyboard', desc: 'Xuất bảng phân cảnh B-Roll, góc máy, hiệu ứng chữ động và prompt AI video đồng bộ.' },
+      { cmd: '/sfx-cue-sheet', desc: 'Gắn chi tiết timeline âm thanh: whoosh, bass hit, riser, nhịp nghỉ cảm xúc.' }
+    ],
+    fullMarkdown: `---
+name: viral-shortform-youtube-retention-hook-director-engine
+description: Hệ thống đạo diễn nội dung video ngắn và YouTube tối ưu tỷ lệ giữ chân bằng kiến trúc Hook 0-3s, Open Loops và bảng phân cảnh chuẩn studio.
+version: 10.0.0
+tier: APEX
+commands: [/viral-hook-3s, /retention-script, /broll-storyboard, /sfx-cue-sheet]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# VIRAL SHORT-FORM & YOUTUBE RETENTION DIRECTOR
+
+## 1. CÔNG THỨC 0–3 GIÂY ĐẦU KHÔNG BỎ QUA
+1. **Visual Pattern Interrupt**: Chuyển động khung hình rõ ràng ngay khung hình 0.0s (zoom nhanh, vật thể tương phản hoặc kết quả cuối gây choáng).
+2. **Curiosity Gap 1 Câu**: Nêu thẳng kết quả bất ngờ hoặc sai lầm đắt giá trong <= 11 từ.
+3. **Micro-Payoff mỗi 12 giây**: Không giải thích dài dòng; cứ mỗi 12–15 giây phải có một ví dụ trực quan hoặc chuyển cảnh mới.`
+  },
+  {
+    id: 'SKL-0021',
+    slug: 'fullstack-mobile-app-flutter-react-native-60fps-forge',
+    domain: 'mobile',
+    subDomainName: 'Flutter & React Native 60fps Production Apps',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Full-Stack Mobile App Forge (Flutter & React Native 60fps Studio)',
+    summary: 'Xây dựng ứng dụng iOS & Android mượt 60/120fps chuẩn App Store/Play Store: kiến trúc Clean Feature-First, điều hướng spring mượt, đồng bộ offline-first SQLite/MMKV, push notification và tối ưu pin/RAM triệt để.',
+    version: 'v10.0',
+    words: 5410,
+    rating: 4.99,
+    installs: 69300,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['Flutter / RN', '60fps Mobile', 'Offline-First', '+3 Prompts'],
+    toolchain: 'Flutter 3.27 / Dart, React Native New Arch / Expo, Reanimated 3, SQLite / Supabase',
+    commands: [
+      { cmd: '/mobile-arch', desc: 'Sinh kiến trúc thư mục Clean Feature-First, state management và router an toàn kiểu.' },
+      { cmd: '/spring-motion', desc: 'Tạo chuyển màn hình vật lý lò xo 60/120fps và cử chỉ vuốt tự nhiên trên iOS & Android.' },
+      { cmd: '/offline-sync', desc: 'Thiết kế kho lưu cục bộ offline-first kèm hàng đợi đồng bộ lại khi có mạng.' },
+      { cmd: '/store-audit', desc: 'Kiểm tra checklist duyệt App Store & Google Play (quyền truy cập, ảnh chụp, hiệu năng).' }
+    ],
+    fullMarkdown: `---
+name: fullstack-mobile-app-flutter-react-native-60fps-forge
+description: Kiến tạo ứng dụng di động iOS/Android chuẩn thương mại bằng Flutter hoặc React Native New Architecture với hoạt ảnh 60/120fps và đồng bộ offline-first.
+version: 10.0.0
+tier: APEX
+commands: [/mobile-arch, /spring-motion, /offline-sync, /store-audit]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# FULL-STACK MOBILE APP 60FPS STUDIO
+
+## 1. NGUYÊN TẮC 0 RỚT KHUNG HÌNH TRÊN DI ĐỘNG
+- Mọi hoạt ảnh chạy trên UI thread (Reanimated worklets / Flutter Impeller GPU), tuyệt đối không chạy logic nặng trên luồng render.
+- Danh sách dài luôn dùng virtualized recycling list (\`FlashList\` / \`ListView.builder\`) và cache ảnh theo kích thước thực tế.`
+  },
+  {
+    id: 'SKL-0022',
+    slug: 'cybersecurity-redteam-defense-zerotrust-hardening-suite',
+    domain: 'security',
+    subDomainName: 'OWASP AppSec, Zero-Trust & Defensive Code Auditing',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Cybersecurity Defensive Audit & Zero-Trust App Hardening Suite',
+    summary: 'Kiểm toán bảo mật phòng thủ cấp chuyên gia cho Web, API & Cloud: rà soát chuẩn OWASP Top 10, khóa chặt xác thực JWT/OAuth2/RBAC, chặn SQLi/XSS/SSRF/CSRF, thiết lập CSP/HSTS nghiêm ngặt và quản trị secrets an toàn.',
+    version: 'v10.0',
+    words: 5520,
+    rating: 5.0,
+    installs: 64200,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['Zero-Trust', 'OWASP Defense', 'AppSec Audit', '+3 Prompts'],
+    toolchain: 'OWASP ASVS, Semgrep, CSP Level 3, OAuth2/OIDC, TLS 1.3, Rate Limiter & WAF',
+    commands: [
+      { cmd: '/owasp-audit', desc: 'Rà soát toàn bộ bề mặt tấn công API/Web theo OWASP ASVS và xếp hạng rủi ro kèm bản vá.' },
+      { cmd: '/auth-harden', desc: 'Củng cố đăng nhập, phiên làm việc HttpOnly/SameSite, xoay vòng token và phân quyền RBAC.' },
+      { cmd: '/csp-shield', desc: 'Tạo cấu hình Content-Security-Policy, HSTS, CORS chặt và lọc đầu vào chống XSS/SQLi.' },
+      { cmd: '/secret-guard', desc: 'Thiết lập quy trình rà quét khóa bí mật, biến môi trường và nhật ký kiểm toán an toàn.' }
+    ],
+    fullMarkdown: `---
+name: cybersecurity-redteam-defense-zerotrust-hardening-suite
+description: Bộ kỹ năng kiểm toán bảo mật phòng thủ và gia cố kiến trúc Zero-Trust cho hệ thống Web, API và Cloud tuân thủ chuẩn OWASP ASVS.
+version: 10.0.0
+tier: APEX
+commands: [/owasp-audit, /auth-harden, /csp-shield, /secret-guard]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# CYBERSECURITY DEFENSIVE AUDIT & ZERO-TRUST SUITE
+
+## 1. PHÒNG THỦ CHIỀU SÂU (DEFENSE-IN-DEPTH)
+- Luôn xác thực quyền ở tầng máy chủ trên từng tài nguyên (chống IDOR/BOLA).
+- Mọi truy vấn CSDL bắt buộc dùng parameterized queries / ORM an toàn; mọi dữ liệu hiển thị HTML phải escape ngữ cảnh.
+- Không bao giờ ghi log mật khẩu, JWT hoặc API key ra console/telemetry.`
+  },
+  {
+    id: 'SKL-0023',
+    slug: 'cinematic-gamedev-unreal5-unity-shader-gamefeel-architect',
+    domain: 'gamedev',
+    subDomainName: 'Unreal 5, Unity & Combat Game-Feel Engineering',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Cinematic Game Dev, Combat Game-Feel & Shader FX Architect',
+    summary: 'Thiết kế hệ thống gameplay mượt như game AAA trên Unreal 5, Unity & Godot: máy trạng thái chiến đấu, cảm giác đánh (hit-stop, camera shake, squash-stretch), shader HLSL/GLSL ánh sáng điện ảnh và tối ưu 120fps không giật.',
+    version: 'v10.0',
+    words: 5490,
+    rating: 4.99,
+    installs: 71800,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['Unreal 5 / Unity', 'Combat Feel', 'HLSL Shaders', '+3 Prompts'],
+    toolchain: 'Unreal Engine 5 (C++/Blueprints), Unity 6 (C#/URP/HDRP), Godot 4, HLSL/GLSL',
+    commands: [
+      { cmd: '/combat-feel', desc: 'Thiết kế hệ chiến đấu có input buffering, coyote time, hit-stop 55ms và phản hồi âm-hình.' },
+      { cmd: '/shader-fx', desc: 'Viết shader hiệu ứng chém kiếm, hào quang năng lượng, nước và kính vỡ chạy siêu nhẹ.' },
+      { cmd: '/state-machine', desc: 'Dựng Hierarchical Finite State Machine sạch cho nhân vật, AI boss và hoạt ảnh.' },
+      { cmd: '/frame-profile', desc: 'Tối ưu object pooling, LOD, batching và triệt tiêu GC spike trong vòng lặp game.' }
+    ],
+    fullMarkdown: `---
+name: cinematic-gamedev-unreal5-unity-shader-gamefeel-architect
+description: Kiến trúc hệ thống gameplay AAA, cảm giác điều khiển (Game Feel), Shader FX và tối ưu khung hình 60-120fps cho Unreal Engine 5, Unity và Godot.
+version: 10.0.0
+tier: APEX
+commands: [/combat-feel, /shader-fx, /state-machine, /frame-profile]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# CINEMATIC GAME DEV & SHADER FX ARCHITECT
+
+## 1. BỘ 4 YẾU TỐ TẠO CẢM GIÁC ĐÁNH AAA (GAME FEEL)
+1. **Input Buffering (120ms)** & **Coyote Time (100ms)** giúp điều khiển nhạy tức thì.
+2. **Anticipation -> Impact -> Follow-Through** kết hợp **Hit-Stop (40–70ms)** khi trúng đòn chí mạng.
+3. **Zero-GC Update Loop**: Dùng Object Pool cho toàn bộ đạn, hạt VFX và số sát thương.`
+  },
+  {
+    id: 'SKL-0024',
+    slug: 'quant-finance-valuation-risk-modeling-ai-strategist',
+    domain: 'finance',
+    subDomainName: 'Quantitative Risk Modeling & Financial Analytics',
+    tier: 'APEX',
+    hasPromptPack: true,
+    title: 'Quantitative Finance, Portfolio Risk & Valuation Modeling Engine',
+    summary: 'Phân tích tài chính định lượng và định giá doanh nghiệp chuẩn quỹ đầu tư: mô hình DCF 3 kịch bản, phân tích báo cáo tài chính, kiểm thử Monte Carlo, tối ưu danh mục Markowitz/Sharpe và bảng điều khiển quản trị rủi ro.',
+    version: 'v10.0',
+    words: 5120,
+    rating: 4.98,
+    installs: 58400,
+    compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+    tags: ['Quant Finance', 'DCF Valuation', 'Monte Carlo', '+3 Prompts'],
+    toolchain: 'Python (NumPy/Pandas/SciPy), Excel Financial Modeling, SQL Analytics, Risk VaR/CVaR',
+    commands: [
+      { cmd: '/dcf-model', desc: 'Xây dựng mô hình định giá DCF 3 kịch bản (Base/Bull/Bear) kèm bảng độ nhạy WACC.' },
+      { cmd: '/risk-montecarlo', desc: 'Chạy mô phỏng Monte Carlo 10,000 kịch bản tính VaR, CVaR và Max Drawdown.' },
+      { cmd: '/fin-forensics', desc: 'Đọc sâu BCTC (P&L, Balance Sheet, Cashflow) phát hiện điểm nghẽn dòng tiền và biên lợi nhuận.' },
+      { cmd: '/portfolio-opt', desc: 'Tối ưu tỷ trọng tài sản theo Sharpe Ratio và cân bằng rủi ro đa chu kỳ.' }
+    ],
+    fullMarkdown: `---
+name: quant-finance-valuation-risk-modeling-ai-strategist
+description: Hệ thống phân tích tài chính định lượng, mô hình hóa định giá DCF và quản trị rủi ro danh mục chuẩn phân tích đầu tư chuyên nghiệp.
+version: 10.0.0
+tier: APEX
+commands: [/dcf-model, /risk-montecarlo, /fin-forensics, /portfolio-opt]
+targets: [antigravity, gemini, claude-code, cursor, codex]
+strict_mode: true
+---
+
+# QUANTITATIVE FINANCE & VALUATION ENGINE
+
+## 1. KỶ LUẬT MÔ HÌNH HÓA TÀI CHÍNH
+- Tách bạch hoàn toàn bảng Giả Định (Assumptions), Bảng Tính (Engine) và Đầu Ra (Outputs/Sensitivity).
+- Luôn báo cáo kèm khoảng tin cậy, độ nhạy WACC/Terminal Growth và kiểm tra cân đối dòng tiền tự do (FCF).`
   }
 ];

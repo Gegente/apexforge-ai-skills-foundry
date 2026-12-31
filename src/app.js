@@ -1,6 +1,6 @@
 /* =========================================================================
-   APEXFORGE V8 — 3D ARCHITECTURAL STUDIO ENGINE, 100% OPEN ACCESS,
-   6,000 AI SKILLS • 4,000 MEGA-PROMPTS • GET AI ULTRA-LOW-TOKEN ENGINE
+   APEXFORGE V9 — 1,080+ PROFESSIONAL DOMAINS • 10,800 SKILLS • 10,800 PROMPTS
+   DISTINCT PER-PAGE ARCHITECTURAL UI • WEBSITE CREATION & GET AI -85% TOKEN
    OUTLINED SVG ICONS ONLY (0 EMOJIS) • LIGHT MODE DEFAULT
    ========================================================================= */
 
@@ -13,6 +13,7 @@
   const SKILL_MAP = new Map(ALL_SKILLS.map((s) => [s.id, s]));
   const PROMPT_MAP = new Map(ALL_PROMPTS.map((p) => [p.id, p]));
   const KIT_MAP = new Map(INSTALLER_KITS.map((k) => [k.id, k]));
+  const SUBDOMAIN_BY_ID = new Map(SUBDOMAINS.map((sd) => [sd.id, sd]));
 
   /* ==================== 100% OUTLINED SVG ICON SYSTEM (ZERO EMOJIS) ==================== */
   const ICON_PATHS = {
@@ -41,46 +42,42 @@
 
   const I18N = {
     vi: {
-      brandSub: '3D AI Skill & Prompt Foundry',
       tabSkills: 'Thư Viện Skills',
       tabPrompts: 'Siêu Prompts',
       tabInstallers: 'Bộ Cài',
       tabGuide: 'Hướng Dẫn',
       tabSaved: 'Đã Lưu',
-      heroBadge: 'APEXFORGE V8.0 • 3D ARCHITECTURAL STUDIO & GET AI ENGINE',
-      heroDesc: `Mở khóa 100% miễn phí kho <strong>${ALL_SKILLS.length.toLocaleString()}+ bộ Skill thực chiến</strong> &amp; <strong>${ALL_PROMPTS.length.toLocaleString()}+ Studio Mega-Prompts</strong> chuẩn sản xuất không lỗi — nổi bật với công nghệ <strong>Get AI cắt giảm 85% token</strong> nhưng cho ra thành phẩm 9.9/10 trên <strong>Antigravity, Gemini, Claude Code &amp; Cursor</strong>.`,
+      heroBadge: `${SUBDOMAINS.length.toLocaleString()}+ LĨNH VỰC CHUYÊN SÂU • ${ALL_SKILLS.length.toLocaleString()} SKILLS • ${ALL_PROMPTS.length.toLocaleString()} PROMPTS`,
+      heroDesc: `Mở khóa 100% miễn phí <strong>${ALL_SKILLS.length.toLocaleString()} bộ Skill tách rời</strong> &amp; <strong>${ALL_PROMPTS.length.toLocaleString()} Mega-Prompts 10 tầng siêu chi tiết</strong> trải rộng trên <strong>${SUBDOMAINS.length.toLocaleString()} lĩnh vực chuyên nghiệp</strong> — nổi bật với hệ <strong>Tạo Website Đẳng Cấp Awwwards</strong> và công nghệ <strong>Get AI giảm 85% token nhưng chất lượng vượt trội bản nhiều token</strong>.`,
       ctaSkills: `Khám Phá ${ALL_SKILLS.length.toLocaleString()} Skills`,
       ctaPrompts: `Mở ${ALL_PROMPTS.length.toLocaleString()} Prompts`,
-      compatLabel: 'Cài tự động & dùng ngay trên:',
+      compatLabel: 'Cài tự động & chạy chuẩn trên:',
+      mDomainsLbl: 'Lĩnh Vực Chuyên Sâu',
       mSkillsLbl: 'Bộ Skill Tách Rời',
-      mSkillsSub: 'Mở khóa 100% • 4 Siêu Lệnh',
       mPromptsLbl: 'Studio Mega-Prompts',
-      mPromptsSub: 'Chuẩn 8 tầng không lỗi',
-      mCoreLbl: `${DOMAINS.length} Lĩnh Vực Toàn Diện • ${INSTALLER_KITS.length} Bộ Cài Tự Động 1-Click`,
-      pillarHeading: 'Chọn Nhanh 5 Hệ Skill Trọng Tâm Siêu Chuyên Sâu',
-      showAllDomains: `Xem Tất Cả ${DOMAINS.length} Lĩnh Vực (${ALL_SKILLS.length.toLocaleString()} Skills)`,
-      footerCopy: `Hệ sinh thái mở hoàn toàn miễn phí gồm ${ALL_SKILLS.length.toLocaleString()}+ AI Skills chuẩn SKILL.md tách rời, ${ALL_PROMPTS.length.toLocaleString()}+ Studio Mega-Prompts 8 tầng chống lỗi và công nghệ Get AI tiết kiệm 85% token cho chất lượng đầu ra đỉnh cao.`
+      mCoreLbl: `${SUBDOMAINS.length.toLocaleString()} Lĩnh Vực Toàn Diện • ${INSTALLER_KITS.length} Bộ Cài Tự Động 1-Click`,
+      pillarHeading: 'Chọn Nhanh 6 Hệ Sinh Thái Trọng Tâm Siêu Chuyên Sâu',
+      showAllDomains: `Tất Cả ${SUBDOMAINS.length.toLocaleString()} Lĩnh Vực`,
+      footerCopy: `Hệ sinh thái mở 100% miễn phí gồm ${SUBDOMAINS.length.toLocaleString()}+ lĩnh vực chuyên nghiệp, ${ALL_SKILLS.length.toLocaleString()} AI Skills chuẩn SKILL.md, ${ALL_PROMPTS.length.toLocaleString()} Studio Mega-Prompts 10 tầng, hệ Tạo Website Đỉnh Cao và công nghệ Get AI tiết kiệm 85% token vượt trội bản nhiều token.`
     },
     en: {
-      brandSub: '3D AI Skill & Prompt Foundry',
       tabSkills: 'Skill Library',
       tabPrompts: 'Super Prompts',
       tabInstallers: 'Installers',
       tabGuide: 'Guide',
       tabSaved: 'Saved',
-      heroBadge: 'APEXFORGE V8.0 • 3D ARCHITECTURAL STUDIO & GET AI ENGINE',
-      heroDesc: `100% free & open access to <strong>${ALL_SKILLS.length.toLocaleString()}+ executable AI Skills</strong> and <strong>${ALL_PROMPTS.length.toLocaleString()}+ Studio Mega-Prompts</strong> — featuring our flagship <strong>Get AI Ultra-Low-Token Engine (-85% token burn)</strong> engineered for 9.9/10 studio outputs across <strong>Antigravity, Gemini, Claude Code &amp; Cursor</strong>.`,
+      heroBadge: `${SUBDOMAINS.length.toLocaleString()}+ SPECIALIZED DOMAINS • ${ALL_SKILLS.length.toLocaleString()} SKILLS • ${ALL_PROMPTS.length.toLocaleString()} PROMPTS`,
+      heroDesc: `100% free & open access to <strong>${ALL_SKILLS.length.toLocaleString()} executable AI Skills</strong> and <strong>${ALL_PROMPTS.length.toLocaleString()} 10-layer Studio Mega-Prompts</strong> across <strong>${SUBDOMAINS.length.toLocaleString()} professional domains</strong> — featuring <strong>Awwwards Website Creation</strong> &amp; <strong>Get AI -85% Token Anti-Laziness Engine</strong>.`,
       ctaSkills: `Explore ${ALL_SKILLS.length.toLocaleString()} Skills`,
       ctaPrompts: `Browse ${ALL_PROMPTS.length.toLocaleString()} Prompts`,
       compatLabel: 'Auto-install & ready for:',
+      mDomainsLbl: 'Professional Domains',
       mSkillsLbl: 'Standalone AI Skills',
-      mSkillsSub: '100% Open • 4 Super-Commands',
       mPromptsLbl: 'Studio Mega-Prompts',
-      mPromptsSub: '8-layer zero-error blueprints',
-      mCoreLbl: `${DOMAINS.length} Full Domains • ${INSTALLER_KITS.length} 1-Click Installer Kits`,
-      pillarHeading: 'Jump Into Our 5 Flagship 3D Mastery Pillars',
-      showAllDomains: `View All ${DOMAINS.length} Domains (${ALL_SKILLS.length.toLocaleString()} Skills)`,
-      footerCopy: `100% free & open ecosystem with ${ALL_SKILLS.length.toLocaleString()}+ standalone SKILL.md files, ${ALL_PROMPTS.length.toLocaleString()}+ 8-layer Studio Mega-Prompts and Get AI 85% token-saving engineering.`
+      mCoreLbl: `${SUBDOMAINS.length.toLocaleString()} Full Domains • ${INSTALLER_KITS.length} 1-Click Installer Kits`,
+      pillarHeading: 'Jump Into Our 6 Flagship Mastery Ecosystems',
+      showAllDomains: `All ${SUBDOMAINS.length.toLocaleString()} Domains`,
+      footerCopy: `100% free & open ecosystem with ${SUBDOMAINS.length.toLocaleString()}+ professional domains, ${ALL_SKILLS.length.toLocaleString()} standalone SKILL.md files, ${ALL_PROMPTS.length.toLocaleString()} 10-layer Studio Mega-Prompts and Get AI 85% token-saving engineering.`
     }
   };
 
@@ -107,6 +104,8 @@
     view: 'skills',
     route: { type: 'catalog', id: null, tab: 'formatted' },
     domain: 'all',
+    subDomain: 'all',
+    savedFilter: 'all',
     tier: 'all',
     compat: 'all',
     sort: 'featured',
@@ -117,8 +116,8 @@
     theme: 'light',
     stackPlatform: 'antigravity',
     installPageTarget: 'antigravity',
-    savedIds: safeLoadSet('apexforge_saved_v8', ['SKL-0013', 'SKL-0001', 'SKL-0008', 'PRM-0001']),
-    stackIds: safeLoadSet('apexforge_stack_v8', ['SKL-0013', 'SKL-0014', 'SKL-0001', 'SKL-0004', 'SKL-0008', 'SKL-0009']),
+    savedIds: safeLoadSet('apexforge_saved_v9', ['SKL-0013', 'SKL-0016', 'SKL-0001', 'PRM-00001', 'PRM-00004']),
+    stackIds: safeLoadSet('apexforge_stack_v9', ['SKL-0013', 'SKL-0016', 'SKL-0017', 'SKL-0001', 'SKL-0008', 'SKL-0009']),
     currentPageItems: [],
     promptVars: {}
   };
@@ -230,10 +229,10 @@
 
   function bind3DTiltEffects(scope = document) {
     if (prefersReducedMotion) return;
-    scope.querySelectorAll('.item-card, .pillar-card, .kit-card, .prism-showcase-card').forEach((card) => {
+    scope.querySelectorAll('.item-card, .prompt-bp-card, .pillar-card, .kit-card').forEach((card) => {
       if (card.dataset.tiltBound === '1') return;
       card.dataset.tiltBound = '1';
-      const maxDeg = card.classList.contains('prism-showcase-card') ? 6 : 4.5;
+      const maxDeg = 4.2;
 
       card.addEventListener('pointermove', (e) => {
         if (e.pointerType === 'touch') return;
@@ -286,7 +285,7 @@
     const step = () => {
       pct = Math.min(100, pct + 25);
       fill.style.width = pct + '%';
-      meta.textContent = `INITIALIZING ${ALL_SKILLS.length.toLocaleString()} SKILLS • ${ALL_PROMPTS.length.toLocaleString()} PROMPTS • V8 3D • ${pct}%`;
+      meta.textContent = `INITIALIZING ${SUBDOMAINS.length.toLocaleString()} DOMAINS • ${ALL_SKILLS.length.toLocaleString()} SKILLS • ${ALL_PROMPTS.length.toLocaleString()} PROMPTS • ${pct}%`;
       if (pct < 100) {
         setTimeout(step, 55);
       } else {
@@ -317,6 +316,12 @@
   window.addEventListener('scroll', () => {
     const nav = $('mainNavbar');
     if (nav) nav.classList.toggle('scrolled', window.scrollY > 24);
+    const bar = $('scrollProgressBar');
+    if (bar) {
+      const doc = document.documentElement;
+      const maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight);
+      bar.style.width = `${Math.min(100, Math.max(0, (window.scrollY / maxScroll) * 100)).toFixed(2)}%`;
+    }
   }, { passive: true });
 
   let revealObserver = null;
@@ -346,6 +351,11 @@
     $('navPromptCount').textContent = ALL_PROMPTS.length.toLocaleString();
     $('navKitCount').textContent = INSTALLER_KITS.length.toLocaleString();
     $('navSavedCount').textContent = state.savedIds.size;
+    const domStat = $('heroDomainStat');
+    if (domStat) {
+      domStat.dataset.target = String(SUBDOMAINS.length);
+      if (document.body.classList.contains('page-ready')) domStat.textContent = SUBDOMAINS.length.toLocaleString();
+    }
     $('heroSkillStat').dataset.target = String(ALL_SKILLS.length);
     $('heroPromptStat').dataset.target = String(ALL_PROMPTS.length);
     if (document.body.classList.contains('page-ready')) {
@@ -392,14 +402,200 @@
     $('catalogShell').style.display = '';
     $('dedicatedPageShell').style.display = 'none';
     syncNavTabs(view);
-    renderPillars();
+    syncViewChrome();
+    if (view === 'skills') renderPillars();
     renderCategoryRail();
+    renderSubDomainRail();
     renderCatalog();
     if (scrollToControls) {
       $('catalogControls').scrollIntoView({ behavior: 'smooth', block: 'start' });
     } else {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
+  }
+
+  /* ==================== DISTINCT PER-PAGE HEADERS & CHROME ==================== */
+  function syncViewChrome() {
+    const isHome = state.view === 'skills';
+    $('heroSection').style.display = isHome ? '' : 'none';
+    $('domainMarqueeStrip').style.display = isHome ? '' : 'none';
+    $('pillarsSection').style.display = isHome ? '' : 'none';
+
+    const host = $('viewBannerHost');
+    if (isHome) {
+      host.style.display = 'none';
+      host.innerHTML = '';
+      return;
+    }
+
+    host.style.display = 'block';
+    if (state.view === 'prompts') {
+      host.innerHTML = `
+        <div class="container view-enter">
+          <div class="banner-prompts">
+            <div>
+              <div class="banner-kicker">${iconSvg('bolt', 'ui-icon ui-icon-sm')}<span>PROMPT ENGINEERING LAB • ${ALL_PROMPTS.length.toLocaleString()} BLUEPRINTS</span></div>
+              <h1>Phòng Lab <span>${ALL_PROMPTS.length.toLocaleString()} Siêu Mega-Prompts</span> Chuẩn 10 Tầng</h1>
+              <p>Từng Mega-Prompt đều tích hợp Khế Ước Thành Phẩm, Tiêu Chuẩn Thẩm Mỹ, Neo Mã Nguồn Chạy Thật, Luật <strong>Get AI Giảm 85% Token Không Làm Qua Loa</strong> và Cổng Tự Kiểm Định 6 Điểm — trải rộng trên <strong>${SUBDOMAINS.length.toLocaleString()} lĩnh vực chuyên sâu</strong>.</p>
+              <div class="banner-prompts-chips">
+                <button type="button" class="prompt-lab-chip ${state.domain === 'getai' ? 'active' : ''}" data-banner-dom="getai">${iconSvg('bolt', 'ui-icon ui-icon-sm')}<span>Get AI -85% Token (440)</span></button>
+                <button type="button" class="prompt-lab-chip ${state.domain === 'webdev' ? 'active' : ''}" data-banner-dom="webdev">${iconSvg('layers', 'ui-icon ui-icon-sm')}<span>Tạo Website Đỉnh Cao (440)</span></button>
+                <button type="button" class="prompt-lab-chip ${state.domain === 'powerpoint' ? 'active' : ''}" data-banner-dom="powerpoint"><span>PowerPoint Morph (440)</span></button>
+                <button type="button" class="prompt-lab-chip ${state.domain === 'roblox' ? 'active' : ''}" data-banner-dom="roblox"><span>Roblox VFX (440)</span></button>
+                <button type="button" class="prompt-lab-chip" data-banner-atlas><span>Mở 1,080 Lĩnh Vực</span></button>
+              </div>
+            </div>
+            <div class="prompt-syntax-card">
+              <div class="prompt-syntax-head">
+                <span>GET AI ANTI-LAZINESS SPEC-DSL</span>
+                <span class="syn-ok">TOKEN -85% • QA 10/10</span>
+              </div>
+              <div><span class="syn-key">MODE:</span> <span class="syn-val">ZERO_FLUFF | NO_SHORTCUTS | 1_SHOT</span></div>
+              <div><span class="syn-key">SCOPE:</span> <span class="syn-val">${SUBDOMAINS.length.toLocaleString()} Professional Domains × 10 Layers</span></div>
+              <div><span class="syn-key">RULES:</span> <span class="syn-val">Zero TODO, Full Runnable Code, WCAG AAA</span></div>
+              <div><span class="syn-key">VERIFY:</span> <span class="syn-ok">[6/6] Syntax • Edge • Visual • Speed • Secure</span></div>
+            </div>
+          </div>
+        </div>
+      `;
+    } else if (state.view === 'installers') {
+      const plat = state.stackPlatform || 'antigravity';
+      const cmdPreview = plat === 'gemini'
+        ? 'Copy Payload -> Google Gemini Gems Instructions -> Enter (Instant Activation)'
+        : `powershell -ExecutionPolicy Bypass -File ./apexforge-kit-01.ps1  # Target: ${getPlatformPath(plat, 'ps1')}`;
+      host.innerHTML = `
+        <div class="container view-enter">
+          <div class="banner-installers">
+            <div>
+              <div class="section-kicker" style="margin-bottom:8px;">DEPLOYMENT WORKBENCH • ${INSTALLER_KITS.length} BỘ CÀI 1-CLICK</div>
+              <h1>Trung Tâm Triển Khai &amp; Đóng Gói <span>${INSTALLER_KITS.length} Bộ Cài AI</span></h1>
+              <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.65; margin-bottom:16px;">Cài hàng chục kỹ năng chuẩn <code>SKILL.md</code> chỉ bằng 1 lệnh duy nhất cho <strong>Antigravity, Claude Code, Cursor IDE &amp; Google Gemini</strong> — bao gồm gói chủ lực <strong>Get AI -85% Token</strong> và <strong>Tạo Website Awwwards</strong>.</p>
+              <div style="display:flex; flex-wrap:wrap; gap:10px;">
+                <button type="button" class="btn-primary btn-3d shimmer-btn" id="wbDownloadTopWebBtn">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Tải Bộ Tạo Website (60 Skills .ps1)</span></button>
+                <button type="button" class="btn-contrast btn-3d" id="wbDownloadTopGetAiBtn">${iconSvg('bolt', 'ui-icon ui-icon-sm')}<span>Tải Bộ Get AI -85% Token (.ps1)</span></button>
+              </div>
+            </div>
+            <div class="wb-terminal">
+              <div class="wb-term-head">
+                <div class="wb-term-dots"><span></span><span></span><span></span></div>
+                <span style="font-family:var(--font-mono); font-size:0.7rem; color:#F5C518; font-weight:700;">TARGET PLATFORM SELECTOR</span>
+              </div>
+              <div class="wb-plat-switch">
+                ${['antigravity', 'claude', 'cursor', 'gemini'].map((p) => `
+                  <button type="button" class="wb-plat-btn ${plat === p ? 'active' : ''}" data-wb-plat="${p}">${p.toUpperCase()}</button>
+                `).join('')}
+              </div>
+              <div class="wb-cmd-box">$ ${escapeHtml(cmdPreview)}</div>
+            </div>
+          </div>
+        </div>
+      `;
+    } else if (state.view === 'saved') {
+      let savedSkills = 0;
+      let savedPrompts = 0;
+      state.savedIds.forEach((id) => {
+        if (SKILL_MAP.has(id)) savedSkills++;
+        else if (PROMPT_MAP.has(id)) savedPrompts++;
+      });
+      host.innerHTML = `
+        <div class="container view-enter">
+          <div class="banner-saved">
+            <div style="max-width:600px;">
+              <div class="section-kicker" style="margin-bottom:6px;">PERSONAL STUDIO VAULT • KHO LƯU TRỮ CÁ NHÂN</div>
+              <h1 style="font-family:var(--font-display); font-size:clamp(1.6rem,2.6vw,2.2rem); margin-bottom:8px;">Kho Tài Nguyên Đã Lưu Của Bạn</h1>
+              <p style="font-size:0.9rem; color:var(--text-secondary); line-height:1.6;">Quản lý nhanh các bộ Skill &amp; Siêu Prompt yêu thích bạn đã đánh dấu để tải gộp hoặc cài tức thì cho AI bất kỳ lúc nào.</p>
+              <div class="vault-filter-bar">
+                <button type="button" class="vault-tab-btn ${state.savedFilter === 'all' ? 'active' : ''}" data-vault-filter="all">Tất Cả (${savedSkills + savedPrompts})</button>
+                <button type="button" class="vault-tab-btn ${state.savedFilter === 'skill' ? 'active' : ''}" data-vault-filter="skill">Chỉ Skills (${savedSkills})</button>
+                <button type="button" class="vault-tab-btn ${state.savedFilter === 'prompt' ? 'active' : ''}" data-vault-filter="prompt">Chỉ Prompts (${savedPrompts})</button>
+                <button type="button" class="mini-btn mini-btn-gold" id="vaultExportAllBtn">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>Xuất Toàn Bộ Kho Đã Lưu (.md)</span></button>
+              </div>
+            </div>
+            <div class="vault-stats-row">
+              <div class="vault-stat-pill"><strong>${savedSkills}</strong><span>Skills Đã Lưu</span></div>
+              <div class="vault-stat-pill"><strong>${savedPrompts}</strong><span>Prompts Đã Lưu</span></div>
+              <div class="vault-stat-pill"><strong>${state.stackIds.size}</strong><span>Trong Bộ Cài</span></div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    host.querySelectorAll('[data-banner-dom]').forEach((btn) => {
+      btn.onclick = () => {
+        state.domain = state.domain === btn.dataset.bannerDom ? 'all' : btn.dataset.bannerDom;
+        state.subDomain = 'all';
+        state.page = 1;
+        syncViewChrome();
+        renderCategoryRail();
+        renderSubDomainRail();
+        renderCatalog();
+      };
+    });
+    const bAtlas = host.querySelector('[data-banner-atlas]');
+    if (bAtlas) bAtlas.onclick = openDomainAtlas;
+
+    host.querySelectorAll('[data-wb-plat]').forEach((btn) => {
+      btn.onclick = () => {
+        state.stackPlatform = btn.dataset.wbPlat;
+        syncViewChrome();
+        showProNotification({ kicker: 'TARGET SWITCHED', title: `Đã chuyển nền tảng đích sang ${btn.dataset.wbPlat.toUpperCase()}`, icon: 'terminal' });
+      };
+    });
+    const wbWeb = $('wbDownloadTopWebBtn');
+    if (wbWeb) wbWeb.onclick = () => {
+      const kit = KIT_MAP.get('KIT-02');
+      if (kit) {
+        const sks = kit.skillIds.map((id) => SKILL_MAP.get(id)).filter(Boolean);
+        downloadFile('apexforge-website-creation-60-skills.ps1', buildInstallerScript(sks, state.stackPlatform === 'gemini' ? 'antigravity' : state.stackPlatform, 'ps1'), 'text/plain;charset=utf-8', '60 Skills Tạo Website Awwwards');
+      }
+    };
+    const wbGetAi = $('wbDownloadTopGetAiBtn');
+    if (wbGetAi) wbGetAi.onclick = () => {
+      const kit = KIT_MAP.get('KIT-01');
+      if (kit) {
+        const sks = kit.skillIds.map((id) => SKILL_MAP.get(id)).filter(Boolean);
+        downloadFile('apexforge-getai-low-token-60-skills.ps1', buildInstallerScript(sks, state.stackPlatform === 'gemini' ? 'antigravity' : state.stackPlatform, 'ps1'), 'text/plain;charset=utf-8', '60 Skills Get AI -85% Token');
+      }
+    };
+
+    host.querySelectorAll('[data-vault-filter]').forEach((btn) => {
+      btn.onclick = () => {
+        state.savedFilter = btn.dataset.vaultFilter;
+        state.page = 1;
+        syncViewChrome();
+        renderCatalog();
+      };
+    });
+    const vExp = $('vaultExportAllBtn');
+    if (vExp) vExp.onclick = () => {
+      const chunks = [];
+      state.savedIds.forEach((id) => {
+        if (SKILL_MAP.has(id)) chunks.push(renderFullSkillMarkdown(SKILL_MAP.get(id)));
+        else if (PROMPT_MAP.has(id)) chunks.push(renderFullPrompt(PROMPT_MAP.get(id)));
+      });
+      if (!chunks.length) return showProNotification({ kicker: 'VAULT EMPTY', title: 'Kho đã lưu đang trống!', icon: 'bookmark' });
+      downloadFile(`apexforge-saved-vault-${chunks.length}-items.md`, chunks.join('\n\n====================\n\n'), 'text/markdown;charset=utf-8', `Xuất trọn bộ ${chunks.length} mục đã lưu`);
+    };
+  }
+
+  /* ==================== KINETIC 1,080-DOMAIN MARQUEE ==================== */
+  function renderDomainMarquee() {
+    const track = $('domainMarqueeTrack');
+    if (!track) return;
+    const sample = [];
+    DOMAINS.forEach((d) => {
+      if (d.subDomains && d.subDomains.length >= 2) {
+        sample.push(d.subDomains[0], d.subDomains[1]);
+      }
+    });
+    const doubled = [...sample, ...sample];
+    track.innerHTML = doubled.map((sd) => `
+      <button type="button" class="marquee-chip" data-marquee-sub="${sd.id}" data-marquee-macro="${sd.macroId}">
+        <span class="marquee-dot"></span>
+        <span>${escapeHtml(sd.name)}</span>
+      </button>
+    `).join('');
   }
 
   function navigateToSkillPage(skillId, tab = 'formatted') {
@@ -471,20 +667,21 @@
   }
   window.addEventListener('hashchange', handleHashChange);
 
-  /* ==================== RENDER 5 PILLARS & 25-DOMAIN MAP ==================== */
+  /* ==================== RENDER 6 PILLARS, 25 ECOSYSTEMS & 1,080 SUB-DOMAINS ==================== */
   function renderPillars() {
     const pillars = DOMAINS.filter((d) => d.pillar);
     $('pillarsGrid').innerHTML = pillars.map((p) => {
       const isActive = state.domain === p.id;
       const title = state.lang === 'vi' ? p.nameVi : p.nameEn;
       const desc = state.lang === 'vi' ? p.pillarDescVi : p.pillarDescEn;
+      const extraCls = p.id === 'getai' ? 'pillar-getai' : p.id === 'webdev' ? 'pillar-webdev' : '';
       return `
-        <button class="pillar-card scroll-reveal ${isActive ? 'active' : ''} ${p.id === 'getai' ? 'pillar-getai' : ''}" data-pillar="${p.id}">
+        <button class="pillar-card scroll-reveal ${isActive ? 'active' : ''} ${extraCls}" data-pillar="${p.id}">
           <div class="pillar-top">
             <div class="pillar-icon">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${p.iconSvg}</svg>
             </div>
-            <span class="pillar-stat">${p.skillCount} • ${p.promptCount}</span>
+            <span class="pillar-stat">${p.subDomainCount} ngành • ${p.skillCount}</span>
           </div>
           <h3>${escapeHtml(title)}</h3>
           <p>${escapeHtml(desc)}</p>
@@ -502,7 +699,7 @@
 
     let html = `
       <button class="cat-chip ${state.domain === 'all' ? 'active' : ''}" data-cat="all">
-        <span>${state.lang === 'vi' ? `Tất Cả ${DOMAINS.length} Lĩnh Vực` : `All ${DOMAINS.length} Domains`}</span>
+        <span>${state.lang === 'vi' ? `Tất Cả ${SUBDOMAINS.length.toLocaleString()} Lĩnh Vực` : `All ${SUBDOMAINS.length.toLocaleString()} Domains`}</span>
         <span class="cat-cnt">${totalCount.toLocaleString()}</span>
       </button>
     `;
@@ -514,7 +711,7 @@
           ? INSTALLER_KITS.filter((k) => k.domain === d.id || k.domain === 'all').length
           : d.skillCount;
       html += `
-        <button class="cat-chip ${state.domain === d.id ? 'active' : ''} ${d.id === 'getai' ? 'cat-highlight' : ''}" data-cat="${d.id}">
+        <button class="cat-chip ${state.domain === d.id ? 'active' : ''} ${(d.id === 'getai' || d.id === 'webdev') ? 'cat-highlight' : ''}" data-cat="${d.id}">
           <span>${escapeHtml(state.lang === 'vi' ? d.nameVi : d.nameEn)}</span>
           <span class="cat-cnt">${cnt}</span>
         </button>
@@ -522,6 +719,92 @@
     });
 
     $('categoryRail').innerHTML = html;
+  }
+
+  function renderSubDomainRail() {
+    const wrap = $('subDomainRailWrap');
+    if (!wrap) return;
+    if (state.domain === 'all' || state.view === 'installers') {
+      wrap.style.display = 'none';
+      wrap.innerHTML = '';
+      return;
+    }
+    const dom = DOMAINS.find((d) => d.id === state.domain);
+    if (!dom || !dom.subDomains || !dom.subDomains.length) {
+      wrap.style.display = 'none';
+      return;
+    }
+    wrap.style.display = 'block';
+    wrap.innerHTML = `
+      <div class="subdomain-rail-head">
+        <span>Chuyên Ngành Sâu Trong <strong>${escapeHtml(dom.nameVi)}</strong> (${dom.subDomains.length} lĩnh vực chuyên biệt):</span>
+        <button type="button" class="mini-btn" data-sub-cat="all">Tất Cả ${dom.subDomains.length} Ngành</button>
+      </div>
+      <div class="subdomain-rail-chips">
+        ${dom.subDomains.map((sd) => `
+          <button type="button" class="sub-chip ${state.subDomain === sd.id ? 'active' : ''}" data-sub-cat="${sd.id}">${escapeHtml(sd.name)}</button>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  /* ==================== 1,080-DOMAIN INTERACTIVE ATLAS MODAL ==================== */
+  function openDomainAtlas() {
+    const sel = $('atlasMacroSelect');
+    if (sel && sel.options.length <= 1) {
+      DOMAINS.forEach((d) => {
+        const opt = document.createElement('option');
+        opt.value = d.id;
+        opt.textContent = `${d.nameVi} (${d.subDomainCount} lĩnh vực • ${d.skillCount} skills)`;
+        sel.appendChild(opt);
+      });
+    }
+    if (sel) sel.value = state.domain === 'all' ? 'all' : state.domain;
+    if ($('atlasSearchInput')) $('atlasSearchInput').value = '';
+    renderAtlasGrid();
+    $('domainAtlasModal').classList.add('open');
+    document.body.style.overflow = 'hidden';
+    setTimeout(() => { if ($('atlasSearchInput')) $('atlasSearchInput').focus(); }, 60);
+  }
+
+  function closeDomainAtlas() {
+    $('domainAtlasModal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  function renderAtlasGrid() {
+    const q = ($('atlasSearchInput')?.value || '').trim().toLowerCase();
+    const macro = $('atlasMacroSelect')?.value || 'all';
+    const matches = SUBDOMAINS.filter((sd) => {
+      if (macro !== 'all' && sd.macroId !== macro) return false;
+      if (!q) return true;
+      return sd.name.toLowerCase().includes(q) || sd.id.toLowerCase().includes(q) || sd.macroId.includes(q);
+    });
+
+    const shown = matches.slice(0, 180);
+    $('atlasMetaBar').innerHTML = `
+      <span>Tìm thấy <strong>${matches.length.toLocaleString()}</strong> / <strong>${SUBDOMAINS.length.toLocaleString()}</strong> lĩnh vực chuyên nghiệp ${matches.length > 180 ? '(nhập từ khóa để lọc sâu hơn — đang hiển thị 180 ngành đầu)' : ''}</span>
+      ${state.subDomain !== 'all' ? `<button type="button" class="mini-btn" id="atlasClearSubBtn">Bỏ Lọc Chuyên Ngành Đang Chọn</button>` : ''}
+    `;
+    const clr = $('atlasClearSubBtn');
+    if (clr) clr.onclick = () => {
+      state.subDomain = 'all';
+      closeDomainAtlas();
+      renderSubDomainRail();
+      renderCatalog();
+    };
+
+    const domMap = new Map(DOMAINS.map((d) => [d.id, d.nameVi]));
+    $('atlasGrid').innerHTML = shown.map((sd) => `
+      <button type="button" class="atlas-card ${state.subDomain === sd.id ? 'active' : ''}" data-atlas-sub="${sd.id}" data-atlas-macro="${sd.macroId}">
+        <div class="atlas-card-top">
+          <span>${sd.id}</span>
+          <span>20 Skills • 10 Prompts</span>
+        </div>
+        <div class="atlas-card-name">${escapeHtml(sd.name)}</div>
+        <div class="atlas-card-meta">${escapeHtml(domMap.get(sd.macroId) || sd.macroId)}</div>
+      </button>
+    `).join('');
   }
 
   /* ==================== FILTERING & CATALOG RENDER ==================== */
@@ -532,12 +815,16 @@
     else if (state.view === 'installers') source = INSTALLER_KITS.map((item) => ({ type: 'kit', item }));
     else if (state.view === 'saved') {
       state.savedIds.forEach((id) => {
-        if (SKILL_MAP.has(id)) source.push({ type: 'skill', item: SKILL_MAP.get(id) });
-        else if (PROMPT_MAP.has(id)) source.push({ type: 'prompt', item: PROMPT_MAP.get(id) });
+        if (SKILL_MAP.has(id) && (state.savedFilter === 'all' || state.savedFilter === 'skill')) {
+          source.push({ type: 'skill', item: SKILL_MAP.get(id) });
+        } else if (PROMPT_MAP.has(id) && (state.savedFilter === 'all' || state.savedFilter === 'prompt')) {
+          source.push({ type: 'prompt', item: PROMPT_MAP.get(id) });
+        }
       });
     }
 
     const q = state.query.trim().toLowerCase();
+    const terms = q ? q.split(/\s+/).filter(Boolean) : [];
     const filtered = source.filter(({ type, item }) => {
       if (state.domain !== 'all') {
         if (type === 'kit') {
@@ -546,19 +833,16 @@
           return false;
         }
       }
+      if (state.subDomain !== 'all' && type !== 'kit' && item.subDomainId !== state.subDomain) {
+        return false;
+      }
       if (state.tier !== 'all' && item.tier !== state.tier) return false;
       if (state.compat !== 'all' && item.compat && !item.compat.includes(state.compat)) return false;
 
-      if (q) {
-        const cmdText = (item.commands || []).map((c) => c.cmd).join(' ');
-        const hay = [
-          item.id, item.title, item.summary || item.desc || '',
-          item.domainNameVi || '', item.domainNameEn || '',
-          item.toolchain || '', cmdText, (item.tags || []).join(' ')
-        ].join(' ').toLowerCase();
-        const terms = q.split(/\s+/).filter(Boolean);
-        for (const t of terms) {
-          if (!hay.includes(t)) return false;
+      if (terms.length) {
+        const hay = item._search || `${item.id} ${item.title} ${item.summary || item.desc || ''}`.toLowerCase();
+        for (let i = 0; i < terms.length; i++) {
+          if (!hay.includes(terms[i])) return false;
         }
       }
       return true;
@@ -598,16 +882,20 @@
       : state.view === 'installers' ? 'Bộ Cài Skill 1-Click'
       : 'Mục Đã Lưu';
 
+    const subBadge = state.subDomain !== 'all' && SUBDOMAIN_BY_ID.has(state.subDomain)
+      ? ` • Ngành: <strong style="color:var(--gold);">${escapeHtml(SUBDOMAIN_BY_ID.get(state.subDomain).name)}</strong>`
+      : '';
+
     $('resultsSummary').innerHTML = state.lang === 'vi'
-      ? `Hiển thị <strong>${slice.length}</strong> / <strong>${total.toLocaleString()}</strong> ${viewLabel} (Trang <strong>${state.page}/${totalPages}</strong>)`
-      : `Showing <strong>${slice.length}</strong> of <strong>${total.toLocaleString()}</strong> ${viewLabel} (Page <strong>${state.page}/${totalPages}</strong>)`;
+      ? `Hiển thị <strong>${slice.length}</strong> / <strong>${total.toLocaleString()}</strong> ${viewLabel} (Trang <strong>${state.page}/${totalPages}</strong>)${subBadge}`
+      : `Showing <strong>${slice.length}</strong> of <strong>${total.toLocaleString()}</strong> ${viewLabel} (Page <strong>${state.page}/${totalPages}</strong>)${subBadge}`;
 
     const container = $('catalogContainer');
     if (slice.length === 0) {
       container.innerHTML = `
         <div class="empty-state">
           <h3>Không tìm thấy kết quả phù hợp</h3>
-          <p>Thử từ khóa khác (VD: "Get AI", "ít token", "PowerPoint", "Roblox", "/delta-patch", "VFX", "Veo") hoặc đặt lại bộ lọc.</p>
+          <p>Thử từ khóa khác (VD: "Tạo Website", "Get AI", "ít token", "Awwwards", "PowerPoint", "Roblox") hoặc đặt lại bộ lọc.</p>
           <button class="btn-primary btn-3d" id="emptyResetBtn">Đặt Lại Toàn Bộ Bộ Lọc</button>
         </div>
       `;
@@ -618,30 +906,87 @@
     }
 
     if (state.view === 'installers') {
-      container.innerHTML = `<div class="kits-grid">${slice.map(({ item }) => renderKitCard(item)).join('')}</div>`;
+      container.innerHTML = `<div class="kits-grid view-enter">${slice.map(({ item }) => renderKitCard(item)).join('')}</div>`;
+    } else if (state.view === 'prompts') {
+      container.innerHTML = `<div class="prompts-editorial-grid view-enter">${slice.map(({ item }) => renderPromptBlueprintCard(item)).join('')}</div>`;
     } else {
-      container.innerHTML = `<div class="cards-grid">${slice.map((entry) => renderItemCard(entry)).join('')}</div>`;
+      container.innerHTML = `<div class="cards-grid view-enter">${slice.map((entry) => renderItemCard(entry)).join('')}</div>`;
     }
     renderPagination(totalPages);
     observeScrollReveals();
     bind3DTiltEffects(container);
   }
 
-  /* ==================== V8 3D LUXURY ARCHITECTURAL PRODUCT CARD ==================== */
+  /* ==================== DISTINCT 2-COLUMN EDITORIAL PROMPT BLUEPRINT CARD ==================== */
+  function renderPromptBlueprintCard(item) {
+    const isSaved = state.savedIds.has(item.id);
+    const isGetAi = item.domain === 'getai';
+    const isWeb = item.domain === 'webdev';
+    const tierPill = isGetAi
+      ? `<span class="access-pill getai-pill">${iconSvg('bolt', 'ui-icon ui-icon-sm')}<span>GET AI • -85% TOKEN</span></span>`
+      : isWeb
+        ? `<span class="access-pill web-pill">${iconSvg('layers', 'ui-icon ui-icon-sm')}<span>TẠO WEBSITE ĐỈNH CAO</span></span>`
+        : `<span class="access-pill free">${item.tier} • 10-LAYER</span>`;
+
+    return `
+      <article class="prompt-bp-card scroll-reveal ${item.isFlagship ? 'flagship-bp' : ''}">
+        <div class="prompt-bp-top">
+          <div style="display:flex; align-items:center; gap:7px; flex-wrap:wrap;">
+            ${tierPill}
+            <span class="prompt-mode-tag">${escapeHtml(item.mode)}</span>
+            <span class="id-badge">${item.id}</span>
+          </div>
+          <button class="bookmark-btn ${isSaved ? 'saved' : ''}" data-action="save" data-id="${item.id}" title="Lưu Prompt này">
+            ${iconSvg('bookmark', 'ui-icon ui-icon-sm')}
+          </button>
+        </div>
+
+        <div class="prompt-subdomain-line">${escapeHtml(item.subDomainId || 'DOM-0001')} • ${escapeHtml(item.subDomainName || item.domainNameVi)}</div>
+        <h3 class="card-title" data-action="open-page" data-type="prompt" data-id="${item.id}" style="font-size:1.05rem;">${escapeHtml(item.title)}</h3>
+        <p class="card-summary">${escapeHtml(item.summary)}</p>
+
+        <div class="prompt-vars-strip">
+          ${(item.variables || []).slice(0, 4).map((v) => `<span class="prompt-var-pill">{{${escapeHtml(v.key)}}}</span>`).join('')}
+        </div>
+
+        <div class="card-metrics-bar">
+          <span class="metric-grp">${iconSvg('file', 'ui-icon ui-icon-sm')}<span>${item.words.toLocaleString()} từ • 10 tầng</span></span>
+          <span class="metric-grp star-accent">${iconSvg('star', 'ui-icon ui-icon-sm')}<span>${item.rating}</span></span>
+          <span class="metric-grp">${iconSvg('download', 'ui-icon ui-icon-sm')}<span>${formatCompact(item.installs)}</span></span>
+        </div>
+
+        <div class="card-actions">
+          <button class="btn-inspect btn-3d shimmer-btn" data-action="open-page" data-type="prompt" data-id="${item.id}">
+            <span>Mở Phòng Lab Prompt</span>
+            ${iconSvg('arrowRight', 'ui-icon ui-icon-sm')}
+          </button>
+          <button class="btn-card-sub btn-3d" data-action="copy" data-type="prompt" data-id="${item.id}" title="Copy trọn bộ Mega-Prompt 10 tầng">
+            ${iconSvg('copy', 'ui-icon ui-icon-sm')}
+            <span>Copy Ngay</span>
+          </button>
+        </div>
+      </article>
+    `;
+  }
+
+  /* ==================== V9 3D LUXURY ARCHITECTURAL PRODUCT CARD ==================== */
   function renderItemCard({ type, item }) {
     const isSaved = state.savedIds.has(item.id);
     const dom = DOMAINS.find((d) => d.id === item.domain) || DOMAINS[0];
-    const domLabel = state.lang === 'vi' ? item.domainNameVi : item.domainNameEn;
+    const domLabel = item.subDomainName || (state.lang === 'vi' ? item.domainNameVi : item.domainNameEn);
     const cmds = (item.commands || []).slice(0, 2);
     const extraCmdCount = Math.max(0, (item.commands || []).length - 2);
     const isGetAi = item.domain === 'getai';
-    const isFeaturedCard = Boolean(item.isFlagship || isGetAi);
+    const isWeb = item.domain === 'webdev';
+    const isFeaturedCard = Boolean(item.isFlagship || isGetAi || isWeb);
 
     const tierPill = isGetAi
       ? `<span class="access-pill getai-pill">${iconSvg('bolt', 'ui-icon ui-icon-sm')}<span>GET AI • -85% TOKEN</span></span>`
-      : item.isFlagship
-        ? `<span class="access-pill flagship-pill">${iconSvg('layers', 'ui-icon ui-icon-sm')}<span>FLAGSHIP APEX</span></span>`
-        : `<span class="access-pill free">${item.tier} STUDIO</span>`;
+      : isWeb && item.isFlagship
+        ? `<span class="access-pill web-pill">${iconSvg('layers', 'ui-icon ui-icon-sm')}<span>WEBSITE ARCHITECT</span></span>`
+        : item.isFlagship
+          ? `<span class="access-pill flagship-pill">${iconSvg('layers', 'ui-icon ui-icon-sm')}<span>FLAGSHIP APEX</span></span>`
+          : `<span class="access-pill free">${item.tier} STUDIO</span>`;
 
     return `
       <article class="item-card card-3d scroll-reveal ${isFeaturedCard ? 'flagship-3d' : ''}">
@@ -1155,83 +1500,87 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
 3. Thực thi ngay siêu lệnh đầu tiên trên một bài toán thật, xuất code/sản phẩm hoàn chỉnh 100% không placeholder để tôi kiểm chứng.`;
 
       shell.innerHTML = `
-        <div class="container page-enter">
+        <div class="container view-enter">
           <div class="breadcrumb-bar">
             <div class="breadcrumb-trail">
               <span class="breadcrumb-link" id="guideBackLink" style="display:inline-flex; align-items:center; gap:6px;">${iconSvg('arrowLeft', 'ui-icon ui-icon-sm')}<span>Trang Chủ APEXFORGE</span></span>
               <span>/</span>
-              <span style="color:var(--gold); font-weight:700;">HƯỚNG DẪN CÀI ĐẶT &amp; KIỂM CHỨNG AI</span>
+              <span style="color:var(--gold); font-weight:700;">HỌC VIỆN CÀI ĐẶT &amp; KIỂM CHỨNG AI</span>
             </div>
             <button class="mini-btn" id="guideBackBtn">${iconSvg('arrowLeft', 'ui-icon ui-icon-sm')}<span>Quay Lại Thư Viện</span></button>
           </div>
 
-          <div class="detail-hero-card card-3d-elev">
-            <div class="card-badges">
-              <span class="tier-badge tier-APEX">OFFICIAL SETUP MANUAL</span>
-              <span class="id-badge" style="color:var(--gold);">Antigravity • Gemini • Claude • Cursor • ChatGPT</span>
+          <div class="guide-academy-hero">
+            <div>
+              <div class="banner-kicker" style="display:inline-flex; align-items:center; gap:7px; padding:5px 12px; border-radius:999px; background:rgba(245,197,24,0.16); border:1px solid rgba(245,197,24,0.4); color:#F5C518; font-family:var(--font-mono); font-size:0.72rem; font-weight:700;">OFFICIAL SETUP ACADEMY • 4-STEP PLAYBOOK</div>
+              <h1>Học Viện Cài Đặt Skill Tự Động &amp; Kiểm Chứng AI</h1>
+              <p>Làm đúng 4 bước theo lộ trình bên dưới để AI nạp vĩnh viễn tệp <code>SKILL.md</code> từ kho <strong>${SUBDOMAINS.length.toLocaleString()} lĩnh vực</strong>, kích hoạt 4 Siêu Lệnh và chạy <strong>Prompt Test</strong> xác nhận chất lượng thật 100%.</p>
             </div>
-            <h1 class="detail-title">Hướng Dẫn Cài Skill Tự Động &amp; Viết Prompt Cho Từng AI</h1>
-            <p class="detail-summary">Làm đúng hướng dẫn dưới đây để AI nạp vĩnh viễn tệp <code>SKILL.md</code> vào hệ thống, tự kích hoạt khi bạn ra lệnh và kiểm chứng 100% chất lượng thực thi bằng <strong>Prompt Test</strong>.</p>
+            <div class="guide-academy-checklist">
+              <div>${iconSvg('check', 'ui-icon ui-icon-sm')}<span>Hỗ trợ Antigravity, Gemini Gems, Claude Code, Cursor</span></div>
+              <div>${iconSvg('check', 'ui-icon ui-icon-sm')}<span>Cài 1-Click bằng script PowerShell (.ps1) &amp; Bash (.sh)</span></div>
+              <div>${iconSvg('check', 'ui-icon ui-icon-sm')}<span>Kèm giao thức Get AI -85% Token không làm qua loa</span></div>
+              <div>${iconSvg('check', 'ui-icon ui-icon-sm')}<span>Có Prompt Kiểm Chứng xác thực AI đã học thật</span></div>
+            </div>
           </div>
 
-          <div class="guide-grid">
-            <div class="guide-card featured-guide">
-              <div style="display:flex; align-items:center; justify-content:space-between;">
-                <span class="step-num-badge">01</span>
-                <span class="tier-badge tier-APEX">ANTIGRAVITY (KHUYÊN DÙNG)</span>
+          <div class="guide-timeline">
+            <div class="guide-step-row">
+              <div class="guide-step-dot">01</div>
+              <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+                <h3 style="font-family:var(--font-display); font-size:1.22rem;">Cài Tự Động Vào Antigravity (Khuyên Dùng)</h3>
+                <span class="tier-badge tier-APEX">ANTIGRAVITY NATIVE</span>
               </div>
-              <h3 style="font-family:var(--font-display); font-size:1.22rem;">Cài Tự Động Vào Antigravity</h3>
-              <p style="font-size:0.86rem; color:var(--text-secondary);"><strong>Cách A — Ngay trong trang Skill:</strong> Bấm nút <strong>Cài AI</strong> trên thẻ Skill → chuyển thẳng tới tab <em>Cài Đặt AI &amp; Hướng Dẫn</em> → Copy lệnh tự động → Dán vào Antigravity để AI tự ghi <code>C:\\Users\\&lt;Tên&gt;\\.gemini\\config\\skills\\&lt;slug&gt;\\SKILL.md</code>.</p>
-              <p style="font-size:0.86rem; color:var(--text-secondary);"><strong>Cách B — Chạy <code>.ps1</code> 1-Click trên Windows:</strong></p>
+              <p style="font-size:0.87rem; color:var(--text-secondary);"><strong>Cách A — Ngay trong trang Skill:</strong> Bấm <strong>Cài AI</strong> trên thẻ Skill → mở tab <em>Cài Đặt AI &amp; Hướng Dẫn</em> → Copy lệnh → Dán vào Antigravity để AI tự ghi <code>C:\\Users\\&lt;Tên&gt;\\.gemini\\config\\skills\\&lt;slug&gt;\\SKILL.md</code>.</p>
+              <p style="font-size:0.87rem; color:var(--text-secondary);"><strong>Cách B — Chạy file <code>.ps1</code> 1-Click trên Windows:</strong></p>
               <pre class="spec-viewer" style="padding:12px 14px;">powershell -ExecutionPolicy Bypass -File .\\install-skill.ps1</pre>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">
+              <div style="display:flex; justify-content:space-between; align-items:center;">
                 <strong style="font-size:0.82rem; color:var(--gold);">Prompt mẫu ra lệnh cho Antigravity tự cài:</strong>
                 <button class="mini-btn" id="copyGuideAgy">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Prompt</span></button>
               </div>
               <pre class="spec-viewer" style="padding:12px 14px; font-size:0.76rem;">${escapeHtml(antigravityCmdPrompt)}</pre>
             </div>
 
-            <div class="guide-card featured-guide">
-              <div style="display:flex; align-items:center; justify-content:space-between;">
-                <span class="step-num-badge">02</span>
-                <span class="tier-badge tier-MASTER">GOOGLE GEMINI / GEMS</span>
+            <div class="guide-step-row">
+              <div class="guide-step-dot">02</div>
+              <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+                <h3 style="font-family:var(--font-display); font-size:1.22rem;">Cài Vĩnh Viễn Vào Google Gemini / Gems</h3>
+                <span class="tier-badge tier-MASTER">GOOGLE GEMINI</span>
               </div>
-              <h3 style="font-family:var(--font-display); font-size:1.22rem;">Cài Vào Google Gemini (Web &amp; Gems)</h3>
-              <p style="font-size:0.86rem; color:var(--text-secondary);"><strong>Dùng vĩnh viễn:</strong> Mở <a href="https://gemini.google.com/gems/create" target="_blank" rel="noopener" style="color:var(--gold); text-decoration:underline;">Gemini Gem Manager</a> → Tạo Gem mới → Dán toàn bộ nội dung <code>SKILL.md</code> vào ô <strong>Instructions</strong> → Lưu lại.</p>
-              <p style="font-size:0.86rem; color:var(--text-secondary);"><strong>Nạp tức thì 1 giây:</strong> Chọn tab <em>GEMINI</em> trong trang Skill → bấm <strong>Copy Lệnh Nạp &amp; Mở Google Gemini</strong> rồi nhấn <code>Ctrl + V → Enter</code>.</p>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">
+              <p style="font-size:0.87rem; color:var(--text-secondary);">Mở <a href="https://gemini.google.com/gems/create" target="_blank" rel="noopener" style="color:var(--gold); text-decoration:underline;">Gemini Gem Manager</a> → Tạo Gem mới → Dán toàn bộ nội dung <code>SKILL.md</code> vào ô <strong>Instructions</strong> → Lưu lại để dùng mãi mãi. Hoặc bấm <strong>Copy &amp; Mở Google Gemini</strong> trong trang Skill để nạp tức thì.</p>
+              <div style="display:flex; justify-content:space-between; align-items:center;">
                 <strong style="font-size:0.82rem; color:var(--gold);">Prompt mẫu nạp Skill vào Gemini:</strong>
                 <button class="mini-btn" id="copyGuideGemini">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Prompt</span></button>
               </div>
               <pre class="spec-viewer" style="padding:12px 14px; font-size:0.76rem;">${escapeHtml(geminiGemPrompt)}</pre>
             </div>
 
-            <div class="guide-card">
-              <div style="display:flex; align-items:center; justify-content:space-between;">
-                <span class="step-num-badge">03</span>
-                <span class="tier-badge tier-ELITE">CLAUDE CODE &amp; CURSOR IDE</span>
+            <div class="guide-step-row">
+              <div class="guide-step-dot">03</div>
+              <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+                <h3 style="font-family:var(--font-display); font-size:1.22rem;">Cài Cho Claude Code, Cursor IDE &amp; ChatGPT</h3>
+                <span class="tier-badge tier-ELITE">MULTI-PLATFORM</span>
               </div>
-              <h3 style="font-family:var(--font-display); font-size:1.18rem;">Cài Cho Claude Code, Cursor IDE &amp; ChatGPT</h3>
-              <ul style="padding-left:18px; font-size:0.86rem; color:var(--text-secondary); display:flex; flex-direction:column; gap:6px;">
-                <li><strong>Claude Code:</strong> Đặt vào <code>~/.claude/skills/&lt;slug&gt;/SKILL.md</code> (hoặc chọn target <em>Claude Code</em> để xuất <code>.ps1</code> / <code>.sh</code> đúng đường dẫn).</li>
-                <li><strong>Cursor IDE:</strong> Đặt vào <code>.cursor/rules/&lt;slug&gt;.mdc</code> trong thư mục dự án của bạn.</li>
-                <li><strong>ChatGPT (Projects / Custom GPT):</strong> Tải file <code>SKILL.md</code> rồi upload vào <em>Project Files / Knowledge</em>.</li>
+              <ul style="padding-left:18px; font-size:0.87rem; color:var(--text-secondary); display:flex; flex-direction:column; gap:6px;">
+                <li><strong>Claude Code:</strong> Ghi vào <code>~/.claude/skills/&lt;slug&gt;/SKILL.md</code> (hoặc chọn target <em>CLAUDE</em> trong trang Bộ Cài để tải <code>.ps1</code> / <code>.sh</code>).</li>
+                <li><strong>Cursor IDE:</strong> Ghi vào <code>.cursor/rules/&lt;slug&gt;.mdc</code> trong thư mục gốc dự án.</li>
+                <li><strong>ChatGPT Projects / Custom GPT:</strong> Tải tệp <code>SKILL.md</code> rồi tải lên mục <em>Project Files / Knowledge</em>.</li>
               </ul>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">
+              <div style="display:flex; justify-content:space-between; align-items:center;">
                 <strong style="font-size:0.82rem; color:var(--gold);">Prompt ra lệnh Claude / Cursor tự ghi file:</strong>
                 <button class="mini-btn" id="copyGuideClaude">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Prompt</span></button>
               </div>
               <pre class="spec-viewer" style="padding:12px 14px; font-size:0.76rem;">${escapeHtml(claudeCursorPrompt)}</pre>
             </div>
 
-            <div class="guide-card">
-              <div style="display:flex; align-items:center; justify-content:space-between;">
-                <span class="step-num-badge">04</span>
-                <span class="tier-badge tier-APEX">XÁC THỰC 100% CHẠY THẬT</span>
+            <div class="guide-step-row">
+              <div class="guide-step-dot">04</div>
+              <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+                <h3 style="font-family:var(--font-display); font-size:1.22rem;">Kiểm Chứng AI Đã Học Skill Thật 100%</h3>
+                <span class="tier-badge tier-APEX">VERIFICATION GATE</span>
               </div>
-              <h3 style="font-family:var(--font-display); font-size:1.18rem;">Cách Test Chứng Minh AI Đã Học Skill Thật</h3>
-              <p style="font-size:0.86rem; color:var(--text-secondary);">Sau khi cài xong, dán chính xác <strong>Prompt Kiểm Chứng</strong> bên dưới — AI phải trích đúng tên, phiên bản, 4 Siêu Lệnh và chạy ra code thật không placeholder:</p>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">
+              <p style="font-size:0.87rem; color:var(--text-secondary);">Dán chính xác <strong>Prompt Kiểm Chứng</strong> bên dưới sau khi cài — AI bắt buộc đọc đúng tên, 4 Siêu Lệnh và xuất thành phẩm chạy thật không <code>// TODO</code>:</p>
+              <div style="display:flex; justify-content:space-between; align-items:center;">
                 <strong style="font-size:0.82rem; color:var(--gold);">Prompt Kiểm Chứng Skill (Verification Test):</strong>
                 <button class="mini-btn" id="copyGuideProof">${iconSvg('copy', 'ui-icon ui-icon-sm')}<span>Copy Test Prompt</span></button>
               </div>
@@ -1342,9 +1691,12 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
       state.stackIds.add(skillId);
       showProNotification({ kicker: 'INSTALLER STACK UPDATED', title: `Đã thêm ${skillId} vào Bộ Cài Của Tôi`, meta: `Tổng cộng ${state.stackIds.size} skills sẵn sàng xuất`, icon: 'bolt' });
     }
-    safeSaveSet('apexforge_stack_v8', state.stackIds);
+    safeSaveSet('apexforge_stack_v9', state.stackIds);
     updateCounters();
-    if (state.route.type === 'catalog') renderCatalog();
+    if (state.route.type === 'catalog') {
+      if (state.view === 'saved') syncViewChrome();
+      renderCatalog();
+    }
     renderDrawer();
   }
 
@@ -1356,9 +1708,12 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
       state.savedIds.add(id);
       showProNotification({ kicker: 'SAVED TO VAULT', title: `Đã lưu ${id} vào kho cá nhân`, icon: 'bookmark' });
     }
-    safeSaveSet('apexforge_saved_v8', state.savedIds);
+    safeSaveSet('apexforge_saved_v9', state.savedIds);
     updateCounters();
-    if (state.route.type === 'catalog') renderCatalog();
+    if (state.route.type === 'catalog') {
+      if (state.view === 'saved') syncViewChrome();
+      renderCatalog();
+    }
   }
 
   function renderDrawer() {
@@ -1385,6 +1740,8 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
 
   function resetAllFilters() {
     state.domain = 'all';
+    state.subDomain = 'all';
+    state.savedFilter = 'all';
     state.tier = 'all';
     state.compat = 'all';
     state.sort = 'featured';
@@ -1394,8 +1751,10 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
     $('tierFilter').value = 'all';
     $('compatFilter').value = 'all';
     $('sortFilter').value = 'featured';
-    renderPillars();
+    syncViewChrome();
+    if (state.view === 'skills') renderPillars();
     renderCategoryRail();
+    renderSubDomainRail();
     renderCatalog();
   }
 
@@ -1411,19 +1770,63 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
   });
 
   $('ctaExploreSkills').addEventListener('click', () => navigateToCatalog('skills', true));
-  $('ctaExplorePrompts').addEventListener('click', () => navigateToCatalog('prompts', true));
-  $('ctaGetAiLowToken').addEventListener('click', () => {
-    state.domain = 'getai';
+  $('ctaExplorePrompts').addEventListener('click', () => navigateToCatalog('prompts', false));
+  $('ctaOpenAtlas').addEventListener('click', openDomainAtlas);
+  $('openAtlasFromPillarsBtn').addEventListener('click', openDomainAtlas);
+  $('openAtlasToolbarBtn').addEventListener('click', openDomainAtlas);
+  $('footerOpenAtlasBtn').addEventListener('click', openDomainAtlas);
+  $('heroOpenAtlasTag').addEventListener('click', openDomainAtlas);
+
+  $('heroQuickWebBtn').addEventListener('click', () => {
+    state.domain = 'webdev';
+    state.subDomain = 'all';
     state.page = 1;
     navigateToCatalog('skills', true);
+  });
+  $('heroQuickGetAiBtn').addEventListener('click', () => {
+    state.domain = 'getai';
+    state.subDomain = 'all';
+    state.page = 1;
+    navigateToCatalog('skills', true);
+  });
+  document.querySelectorAll('[data-hero-dom]').forEach((b) => {
+    b.addEventListener('click', () => {
+      state.domain = b.dataset.heroDom;
+      state.subDomain = 'all';
+      state.page = 1;
+      navigateToCatalog('skills', true);
+    });
+  });
+
+  $('quickFilterWebBtn').addEventListener('click', () => {
+    state.domain = state.domain === 'webdev' ? 'all' : 'webdev';
+    state.subDomain = 'all';
+    state.page = 1;
+    syncViewChrome();
+    if (state.view === 'skills') renderPillars();
+    renderCategoryRail();
+    renderSubDomainRail();
+    renderCatalog();
   });
 
   $('quickFilterGetAiBtn').addEventListener('click', () => {
     state.domain = state.domain === 'getai' ? 'all' : 'getai';
+    state.subDomain = 'all';
     state.page = 1;
-    renderPillars();
+    syncViewChrome();
+    if (state.view === 'skills') renderPillars();
     renderCategoryRail();
+    renderSubDomainRail();
     renderCatalog();
+  });
+
+  $('domainMarqueeTrack').addEventListener('click', (e) => {
+    const chip = e.target.closest('[data-marquee-sub]');
+    if (!chip) return;
+    state.domain = chip.dataset.marqueeMacro;
+    state.subDomain = chip.dataset.marqueeSub;
+    state.page = 1;
+    navigateToCatalog('skills', true);
   });
 
   $('pillarsGrid').addEventListener('click', (e) => {
@@ -1431,6 +1834,7 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
     if (!card) return;
     const domId = card.dataset.pillar;
     state.domain = state.domain === domId ? 'all' : domId;
+    state.subDomain = 'all';
     state.page = 1;
     navigateToCatalog(state.view === 'saved' || state.view === 'guide' ? 'skills' : state.view, true);
   });
@@ -1439,10 +1843,38 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
     const chip = e.target.closest('[data-cat]');
     if (!chip) return;
     state.domain = chip.dataset.cat;
+    state.subDomain = 'all';
     state.page = 1;
-    renderPillars();
+    syncViewChrome();
+    if (state.view === 'skills') renderPillars();
     renderCategoryRail();
+    renderSubDomainRail();
     renderCatalog();
+  });
+
+  $('subDomainRailWrap').addEventListener('click', (e) => {
+    const chip = e.target.closest('[data-sub-cat]');
+    if (!chip) return;
+    state.subDomain = chip.dataset.subCat;
+    state.page = 1;
+    renderSubDomainRail();
+    renderCatalog();
+  });
+
+  // 1,080-Domain Atlas Modal Events
+  $('closeAtlasModalBtn').addEventListener('click', closeDomainAtlas);
+  $('domainAtlasModal').addEventListener('click', (e) => { if (e.target === $('domainAtlasModal')) closeDomainAtlas(); });
+  $('atlasSearchInput').addEventListener('input', renderAtlasGrid);
+  $('atlasMacroSelect').addEventListener('change', renderAtlasGrid);
+  $('atlasGrid').addEventListener('click', (e) => {
+    const card = e.target.closest('[data-atlas-sub]');
+    if (!card) return;
+    state.domain = card.dataset.atlasMacro;
+    state.subDomain = card.dataset.atlasSub;
+    state.page = 1;
+    closeDomainAtlas();
+    const targetView = state.view === 'prompts' ? 'prompts' : 'skills';
+    navigateToCatalog(targetView, true);
   });
 
   $('resetFiltersTopBtn').addEventListener('click', () => {
@@ -1545,10 +1977,13 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
   });
   $('clearStackBtn').addEventListener('click', () => {
     state.stackIds.clear();
-    safeSaveSet('apexforge_stack_v8', state.stackIds);
+    safeSaveSet('apexforge_stack_v9', state.stackIds);
     updateCounters();
     renderDrawer();
-    if (state.route.type === 'catalog') renderCatalog();
+    if (state.route.type === 'catalog') {
+      if (state.view === 'saved') syncViewChrome();
+      renderCatalog();
+    }
     showProNotification({ kicker: 'STACK CLEARED', title: 'Đã làm sạch Bộ Cài Của Tôi', icon: 'check' });
   });
 
@@ -1558,7 +1993,7 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
       if (type === 'skill') { state.stackIds.add(item.id); added++; }
     });
     if (!added) return showProNotification({ kicker: 'NOTICE', title: 'Chuyển sang tab Thư Viện Skills để thêm hàng loạt vào Bộ Cài!', icon: 'bolt' });
-    safeSaveSet('apexforge_stack_v8', state.stackIds);
+    safeSaveSet('apexforge_stack_v9', state.stackIds);
     updateCounters();
     renderCatalog();
     showProNotification({ kicker: 'BATCH ADDED', title: `Đã thêm ${added} skills trên trang này vào Bộ Cài`, meta: `Tổng cộng ${state.stackIds.size} skills`, icon: 'bolt' });
@@ -1566,19 +2001,22 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
 
   $('exportCatalogJsonBtn').addEventListener('click', () => {
     const payload = {
-      brand: 'APEXFORGE V8',
+      brand: 'APEXFORGE',
+      version: 'V9',
       exportedAt: new Date().toISOString(),
-      totals: { skills: ALL_SKILLS.length, prompts: ALL_PROMPTS.length, installerKits: INSTALLER_KITS.length, domains: DOMAINS.length },
-      skills: ALL_SKILLS.map(({ id, slug, domain, tier, title, version, words, hasPromptPack }) => ({ id, slug, domain, tier, title, version, words, hasPromptPack })),
-      prompts: ALL_PROMPTS.map(({ id, slug, domain, tier, mode, title, words }) => ({ id, slug, domain, tier, mode, title, words }))
+      totals: { domains: SUBDOMAINS.length, ecosystems: DOMAINS.length, skills: ALL_SKILLS.length, prompts: ALL_PROMPTS.length, installerKits: INSTALLER_KITS.length },
+      domains: SUBDOMAINS.map(({ id, macroId, name }) => ({ id, macroId, name })),
+      skills: ALL_SKILLS.map(({ id, slug, domain, subDomainId, tier, title, version, words, hasPromptPack }) => ({ id, slug, domain, subDomainId, tier, title, version, words, hasPromptPack })),
+      prompts: ALL_PROMPTS.map(({ id, slug, domain, subDomainId, tier, mode, title, words }) => ({ id, slug, domain, subDomainId, tier, mode, title, words }))
     };
-    downloadFile('apexforge-v8-full-index.json', JSON.stringify(payload, null, 2), 'application/json;charset=utf-8', `Toàn bộ mục lục ${ALL_SKILLS.length.toLocaleString()} Skills & ${ALL_PROMPTS.length.toLocaleString()} Prompts`);
+    downloadFile('apexforge-v9-full-index.json', JSON.stringify(payload, null, 2), 'application/json;charset=utf-8', `Toàn bộ mục lục ${SUBDOMAINS.length.toLocaleString()} Lĩnh Vực • ${ALL_SKILLS.length.toLocaleString()} Skills & ${ALL_PROMPTS.length.toLocaleString()} Prompts`);
   });
 
   // Professional Footer Interactive Links
   document.querySelectorAll('[data-footer-domain]').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.domain = btn.dataset.footerDomain;
+      state.subDomain = 'all';
       state.page = 1;
       navigateToCatalog('skills', true);
     });
@@ -1586,15 +2024,16 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
   document.querySelectorAll('[data-footer-view]').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.domain = 'all';
+      state.subDomain = 'all';
       state.page = 1;
-      navigateToCatalog(btn.dataset.footerView, true);
+      navigateToCatalog(btn.dataset.footerView, false);
     });
   });
 
   $('footerGuideBtn').addEventListener('click', navigateToGuide);
   $('footerDownloadStarterBtn').addEventListener('click', () => {
     const starter = ALL_SKILLS.filter((s) => s.tier === 'APEX').slice(0, 30);
-    downloadFile('apexforge-v8-starter-30-apex-skills.ps1', buildInstallerScript(starter, state.stackPlatform, 'ps1'), 'text/plain;charset=utf-8', '30 APEX Skills tinh hoa kèm Get AI Ít Token');
+    downloadFile('apexforge-v9-starter-30-apex-skills.ps1', buildInstallerScript(starter, state.stackPlatform === 'gemini' ? 'antigravity' : state.stackPlatform, 'ps1'), 'text/plain;charset=utf-8', '30 APEX Skills tinh hoa kèm Get AI & Tạo Website');
   });
 
   $('langToggleBtn').addEventListener('click', () => {
@@ -1615,6 +2054,7 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
       if (state.route.type !== 'catalog') navigateToCatalog('skills', true);
       setTimeout(() => { $('searchInput').focus(); $('searchInput').select(); }, 80);
     } else if (e.key === 'Escape') {
+      if ($('domainAtlasModal').classList.contains('open')) closeDomainAtlas();
       if ($('autoInstallModal').classList.contains('open')) closeAutoInstallModal();
       if ($('stackDrawer').classList.contains('open')) $('stackDrawer').classList.remove('open');
     }
@@ -1622,20 +2062,212 @@ Sau khi ghi xong, xác nhận đường dẫn tệp và chạy thử 1 ví dụ 
 
   window.__APEXFORGE__ = {
     getStats: () => ({
-      version: 'V8',
+      version: 'V10',
+      domains: SUBDOMAINS.length,
+      ecosystems: DOMAINS.length,
       skills: ALL_SKILLS.length,
       prompts: ALL_PROMPTS.length,
       kits: INSTALLER_KITS.length,
-      domains: DOMAINS.length,
       flagships: FLAGSHIP_SKILLS.length
     })
   };
 
+  /* ==================== 60FPS INTERACTIVE 3D SPATIAL WIREFRAME CANVAS ==================== */
+  function initHeroSpatial3D() {
+    const canvas = $('heroSpatialCanvas');
+    const hero = $('heroSection');
+    if (!canvas || !hero) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    let W = 0;
+    let H = 0;
+    let mouseX = 0;
+    let mouseY = 0;
+    let smoothX = 0;
+    let smoothY = 0;
+    let rafId = null;
+
+    // Build Golden Ratio Icosahedron vertices & edges for crisp architectural 3D geometry
+    const phi = (1 + Math.sqrt(5)) / 2;
+    const rawVerts = [
+      [-1, phi, 0], [1, phi, 0], [-1, -phi, 0], [1, -phi, 0],
+      [0, -1, phi], [0, 1, phi], [0, -1, -phi], [0, 1, -phi],
+      [phi, 0, -1], [phi, 0, 1], [-phi, 0, -1], [-phi, 0, 1]
+    ];
+    const verts = rawVerts.map(([x, y, z]) => {
+      const len = Math.hypot(x, y, z);
+      return [x / len, y / len, z / len];
+    });
+    const edges = [];
+    for (let i = 0; i < verts.length; i++) {
+      for (let j = i + 1; j < verts.length; j++) {
+        const d = Math.hypot(verts[i][0] - verts[j][0], verts[i][1] - verts[j][1], verts[i][2] - verts[j][2]);
+        if (d < 1.12) edges.push([i, j]);
+      }
+    }
+
+    // Dual orbital rings & 36 floating spatial depth nodes
+    const ringPts = [];
+    for (let k = 0; k < 44; k++) {
+      const a = (k / 44) * Math.PI * 2;
+      ringPts.push([Math.cos(a) * 1.48, Math.sin(a) * 0.42, Math.sin(a) * 1.48]);
+    }
+    const stars = [];
+    for (let i = 0; i < 36; i++) {
+      const s1 = seededRandom(i * 97 + 13);
+      const s2 = seededRandom(i * 193 + 29);
+      const s3 = seededRandom(i * 311 + 47);
+      stars.push({
+        x: (s1 - 0.5) * 4.4,
+        y: (s2 - 0.5) * 2.4,
+        z: (s3 - 0.5) * 3.0,
+        r: 1.4 + s1 * 2.2
+      });
+    }
+
+    function resize() {
+      const rect = hero.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = Math.max(320, Math.floor(rect.width));
+      H = Math.max(320, Math.floor(rect.height));
+      canvas.width = Math.floor(W * dpr);
+      canvas.height = Math.floor(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    resize();
+    window.addEventListener('resize', resize, { passive: true });
+
+    hero.addEventListener('mousemove', (e) => {
+      const rect = hero.getBoundingClientRect();
+      mouseX = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
+      mouseY = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
+    }, { passive: true });
+    hero.addEventListener('mouseleave', () => {
+      mouseX = 0;
+      mouseY = 0;
+    }, { passive: true });
+
+    function rotate3D(p, ax, ay) {
+      const cosY = Math.cos(ay);
+      const sinY = Math.sin(ay);
+      const x1 = p[0] * cosY - p[2] * sinY;
+      const z1 = p[0] * sinY + p[2] * cosY;
+      const cosX = Math.cos(ax);
+      const sinX = Math.sin(ax);
+      const y2 = p[1] * cosX - z1 * sinX;
+      const z2 = p[1] * sinX + z1 * cosX;
+      return [x1, y2, z2];
+    }
+
+    function project(p, cx, cy, scale) {
+      const fov = 4.2;
+      const dz = fov + p[2];
+      const f = fov / Math.max(0.8, dz);
+      return [cx + p[0] * scale * f, cy + p[1] * scale * f, f, p[2]];
+    }
+
+    let t = 0;
+    function frame() {
+      rafId = requestAnimationFrame(frame);
+      if (hero.style.display === 'none' || document.hidden) return;
+      const rect = hero.getBoundingClientRect();
+      if (rect.bottom < -40 || rect.top > window.innerHeight + 40) return;
+
+      t += 0.0055;
+      smoothX += (mouseX - smoothX) * 0.05;
+      smoothY += (mouseY - smoothY) * 0.05;
+
+      ctx.clearRect(0, 0, W, H);
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      const cx = W * 0.54 + smoothX * 26;
+      const cy = H * 0.46 + smoothY * 18;
+      const scale = Math.min(W, H) * 0.34;
+      const ay = t + smoothX * 0.42;
+      const ax = 0.34 + Math.sin(t * 0.7) * 0.14 + smoothY * 0.3;
+
+      // 1. Floating 3D depth nodes & soft connecting constellation lines
+      const projStars = stars.map((st) => {
+        const rp = rotate3D([st.x, st.y, st.z], ax * 0.35, ay * 0.35);
+        return { p: project(rp, cx, cy, scale * 0.95), r: st.r };
+      });
+      for (let i = 0; i < projStars.length; i++) {
+        const a = projStars[i];
+        const alpha = Math.max(0.08, Math.min(0.45, (a.p[2] - 0.55) * 0.7));
+        ctx.fillStyle = isDark ? `rgba(245, 197, 24, ${alpha})` : `rgba(184, 130, 0, ${alpha * 0.95})`;
+        ctx.beginPath();
+        ctx.arc(a.p[0], a.p[1], a.r * a.p[2], 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // 2. Tilted 3D Golden Orbital Ring
+      ctx.beginPath();
+      for (let k = 0; k <= ringPts.length; k++) {
+        const pt = ringPts[k % ringPts.length];
+        const rp = rotate3D(pt, ax * 0.8 + 0.35, ay * 1.15);
+        const pp = project(rp, cx, cy, scale);
+        if (k === 0) ctx.moveTo(pp[0], pp[1]);
+        else ctx.lineTo(pp[0], pp[1]);
+      }
+      ctx.strokeStyle = isDark ? 'rgba(245, 197, 24, 0.24)' : 'rgba(184, 130, 0, 0.22)';
+      ctx.lineWidth = 1.25;
+      ctx.stroke();
+
+      // 3. Rotating 3D Architectural Icosahedron Wireframe
+      const projVerts = verts.map((v) => project(rotate3D(v, ax, ay), cx, cy, scale));
+      edges.forEach(([i, j]) => {
+        const a = projVerts[i];
+        const b = projVerts[j];
+        const depth = ((a[2] + b[2]) * 0.5 - 0.65);
+        const alpha = Math.max(0.07, Math.min(0.32, depth * 0.55));
+        ctx.strokeStyle = isDark ? `rgba(245, 197, 24, ${alpha})` : `rgba(148, 102, 0, ${alpha})`;
+        ctx.lineWidth = 1.15;
+        ctx.beginPath();
+        ctx.moveTo(a[0], a[1]);
+        ctx.lineTo(b[0], b[1]);
+        ctx.stroke();
+      });
+
+      projVerts.forEach((v) => {
+        const alpha = Math.max(0.16, Math.min(0.55, (v[2] - 0.6) * 0.9));
+        ctx.fillStyle = isDark ? `rgba(255, 224, 102, ${alpha})` : `rgba(184, 130, 0, ${alpha})`;
+        ctx.beginPath();
+        ctx.arc(v[0], v[1], Math.max(1.8, 3.1 * v[2]), 0, Math.PI * 2);
+        ctx.fill();
+      });
+    }
+    rafId = requestAnimationFrame(frame);
+
+    // Subtle 3D interactive tilt on Hero Bento metric cards
+    const bento = $('heroBentoStage');
+    if (bento) {
+      bento.querySelectorAll('.metric-card').forEach((card) => {
+        card.addEventListener('mousemove', (e) => {
+          const r = card.getBoundingClientRect();
+          const px = (e.clientX - r.left) / r.width;
+          const py = (e.clientY - r.top) / r.height;
+          card.style.setProperty('--rx', `${((0.5 - py) * 7).toFixed(2)}deg`);
+          card.style.setProperty('--ry', `${((px - 0.5) * 7).toFixed(2)}deg`);
+          card.style.setProperty('--gx', `${(px * 100).toFixed(1)}%`);
+          card.style.setProperty('--gy', `${(py * 100).toFixed(1)}%`);
+        }, { passive: true });
+        card.addEventListener('mouseleave', () => {
+          card.style.setProperty('--rx', '0deg');
+          card.style.setProperty('--ry', '0deg');
+        }, { passive: true });
+      });
+    }
+  }
+
   /* ==================== INIT ==================== */
   applyTheme();
   updateCounters();
+  renderDomainMarquee();
+  syncViewChrome();
   applyLang();
   bind3DTiltEffects(document);
+  initHeroSpatial3D();
   runPreloader();
   if (window.location.hash) handleHashChange();
 })();

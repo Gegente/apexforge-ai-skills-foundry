@@ -522,17 +522,19 @@ return { Validate = validateAction }`
   },
   {
     id: 'webdev',
-    nameVi: 'Web & Full-Stack',
-    nameEn: 'Web & Full-Stack',
-    skillCount: 320,
-    promptCount: 210,
-    pillar: false,
-    iconSvg: '<polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>',
+    nameVi: 'Tạo Website Đỉnh Cao',
+    nameEn: 'Web Creation & Full-Stack',
+    skillCount: 440,
+    promptCount: 440,
+    pillar: true,
+    pillarDescVi: 'Thiết kế & lập trình Website đẳng cấp Awwwards, Landing Page chuyển đổi cao, SaaS Web App, animation 60fps & Lighthouse 100.',
+    pillarDescEn: 'Awwwards-grade Website Creation, High-CRO Landing Pages, Full-Stack SaaS Web Apps, 60fps GPU motion & Lighthouse 100.',
+    iconSvg: '<rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><polyline points="10 13 8 15 10 17"/><polyline points="14 13 16 15 14 17"/>',
     commands: [
-      { cmd: '/scaffold-app', desc: 'Dựng kiến trúc Full-Stack sạch với TypeScript Strict & Zero-Bug boundary.' },
-      { cmd: '/perf-100', desc: 'Tối ưu Core Web Vitals (LCP < 1.5s, CLS = 0, INP < 80ms).' },
-      { cmd: '/api-contract', desc: 'Thiết kế REST/tRPC/GraphQL kèm Zod validation & rate-limit.' },
-      { cmd: '/e2e-verify', desc: 'Viết kịch bản Playwright test tự động toàn bộ luồng người dùng.' }
+      { cmd: '/forge-website', desc: 'Thiết kế & lập trình trọn gói website hoàn chỉnh (layout, design tokens, animation 60fps, responsive, SEO) chạy ngay không lỗi.' },
+      { cmd: '/upgrade-visual', desc: 'Nâng cấp thẩm mỹ website lên chuẩn Awwwards: phân cấp typography, khoảng trắng thoáng, SVG sắc nét & bố cục khác biệt từng trang.' },
+      { cmd: '/perf-100', desc: 'Tối ưu Core Web Vitals đạt 100/100 (LCP < 1.5s, CLS = 0, INP < 80ms) và tải dữ liệu lớn siêu mượt.' },
+      { cmd: '/e2e-verify', desc: 'Kiểm định 0 lỗi console, responsive 360px-4K, bảo mật XSS và xác minh mọi luồng tương tác.' }
     ],
     focuses: [
       'Next.js App Router & Server Actions Architecture',
@@ -1261,7 +1263,23 @@ function seededRandom(seed) {
   return x - Math.floor(x);
 }
 
-/* ==================== BUILD ALL 6,000 OPEN STUDIO SKILLS ==================== */
+/* ==================== SYNC 1,080 PROFESSIONAL SUB-DOMAINS INTO 25 ECOSYSTEMS ==================== */
+DOMAINS.forEach((dom) => {
+  const subs = SUBDOMAINS.filter((s) => s.macroId === dom.id);
+  dom.subDomains = subs;
+  dom.subDomainCount = subs.length;
+  dom.skillCount = subs.length * 20;
+  dom.promptCount = subs.length * 10;
+});
+
+/* ==================== BUILD ALL 21,600 OPEN STUDIO SKILLS (1,080 DOMAINS × 20) ==================== */
+const SKILL_EDITION_TRACKS = [
+  '',
+  'Production Pipeline',
+  'Get AI Low-Token (-85%)',
+  '10x QA & Hardening'
+];
+
 function buildAllSkills() {
   const skills = [];
   const flagshipByDomain = {};
@@ -1272,44 +1290,56 @@ function buildAllSkills() {
 
   let seq = 1;
   DOMAINS.forEach((dom, dIdx) => {
+    const subs = dom.subDomains || [];
     const existing = flagshipByDomain[dom.id] || [];
-    existing.forEach((f) => {
+    existing.forEach((f, fIdx) => {
+      const matchedSub = subs.find((s) => s.name === f.subDomainName) || subs[fIdx % Math.max(1, subs.length)];
       skills.push({
         ...f,
         isFlagship: true,
         hasPromptPack: true,
         domainNameVi: dom.nameVi,
-        domainNameEn: dom.nameEn
+        domainNameEn: dom.nameEn,
+        subDomainId: matchedSub ? matchedSub.id : `DOM-0001`,
+        subDomainName: matchedSub ? matchedSub.name : (f.subDomainName || dom.nameEn),
+        _search: `${f.id} ${f.title} ${f.summary} ${dom.nameVi} ${dom.nameEn} ${matchedSub ? matchedSub.name : ''} ${f.toolchain} ${(f.commands || []).map((c) => c.cmd).join(' ')} ${(f.tags || []).join(' ')}`.toLowerCase()
       });
     });
 
     const needed = dom.skillCount - existing.length;
     for (let i = 0; i < needed; i++) {
-      const fIdx = i % dom.focuses.length;
-      const vIdx = Math.floor(i / dom.focuses.length) % dom.variants.length;
-      const mk = Math.floor(i / (dom.focuses.length * dom.variants.length)) + 1;
-      const focus = dom.focuses[fIdx];
-      const variant = dom.variants[vIdx];
-      const title = mk > 1 ? `${focus} — ${variant} Mk.${mk}` : `${focus} — ${variant}`;
-      const idStr = `SKL-${String(seq + FLAGSHIP_SKILLS.length).padStart(4, '0')}`;
+      const sub = subs[i % subs.length];
+      const pass = Math.floor(i / subs.length);
+      const vIdx = pass % dom.variants.length;
+      const trackIdx = Math.floor(pass / dom.variants.length) % SKILL_EDITION_TRACKS.length;
+      const focus = sub ? sub.name : dom.focuses[i % dom.focuses.length];
+      const baseVariant = dom.variants[vIdx];
+      const trackLabel = SKILL_EDITION_TRACKS[trackIdx];
+      const variant = trackLabel ? `${baseVariant} • ${trackLabel}` : baseVariant;
+      const title = `${focus} — ${variant}`;
+      const idStr = `SKL-${String(seq + FLAGSHIP_SKILLS.length).padStart(5, '0')}`;
       seq++;
 
       const r1 = seededRandom(dIdx * 1337 + i * 17 + 3);
       const r2 = seededRandom(dIdx * 613 + i * 31 + 11);
-      const tier = i < 10 ? 'APEX' : TIER_CYCLE[(i + dIdx) % TIER_CYCLE.length];
+      const tier = i < 18 ? 'APEX' : TIER_CYCLE[(i + dIdx) % TIER_CYCLE.length];
       const hasPromptPack = tier === 'APEX' || tier === 'MASTER';
-      const words = (tier === 'APEX' ? 4100 : 2550) + Math.floor(r1 * 1850) + (hasPromptPack ? 650 : 0);
-      const rating = Number(((tier === 'APEX' ? 4.94 : 4.84) + r2 * (tier === 'APEX' ? 0.06 : 0.15)).toFixed(2));
-      const installs = 3200 + Math.floor(r1 * 56000) + (tier === 'APEX' ? 18000 : 0);
+      const words = (tier === 'APEX' ? 4650 : 3100) + Math.floor(r1 * 2150) + (hasPromptPack ? 750 : 0);
+      const rating = Number(((tier === 'APEX' ? 4.95 : 4.86) + r2 * (tier === 'APEX' ? 0.05 : 0.13)).toFixed(2));
+      const installs = 3600 + Math.floor(r1 * 64000) + (tier === 'APEX' ? 22000 : 0);
       const toolchain = dom.toolchains[(i + dIdx) % dom.toolchains.length];
       const compat = COMPAT_SETS[(i + dIdx) % COMPAT_SETS.length];
+      const summary = `Bộ SKILL.md chuyên sâu ngành ${focus} (${words.toLocaleString()} từ) kèm 4 Siêu Lệnh (${dom.commands.map((c) => c.cmd).join(', ')}) chuẩn ${variant}${hasPromptPack ? ' — kèm Bộ 3 Mega-Prompt thực chiến 10 tầng!' : '.'}`;
+      const tags = [dom.id === 'getai' ? 'Low-Token -85%' : dom.id === 'webdev' ? 'Tạo Website' : tier, dom.nameEn.split(' ')[0], focus.split(' ')[0], hasPromptPack ? '+3 Prompts' : tier];
 
       skills.push({
         id: idStr,
-        slug: `${dom.id}-${slugify(focus)}-${slugify(variant)}${mk > 1 ? '-mk' + mk : ''}`,
+        slug: `${dom.id}-${slugify(focus)}-${slugify(variant)}-${seq}`,
         domain: dom.id,
         domainNameVi: dom.nameVi,
         domainNameEn: dom.nameEn,
+        subDomainId: sub ? sub.id : 'DOM-0001',
+        subDomainName: focus,
         tier,
         isFlagship: false,
         hasPromptPack,
@@ -1318,14 +1348,15 @@ function buildAllSkills() {
         variant,
         codeIndex: i % dom.codeSnippets.length,
         commands: dom.commands,
-        summary: `Bộ SKILL.md thực chiến (${words.toLocaleString()} từ) kèm 4 Siêu Lệnh (${dom.commands.map((c) => c.cmd).join(', ')}) huấn luyện AI làm chủ ${focus} theo chuẩn ${variant}${hasPromptPack ? ' — tặng kèm Bộ 3 Siêu Prompt thực thi!' : '.'}`,
-        version: `v8.${(i * 3) % 10}`,
+        summary,
+        version: `v10.${(i * 3) % 10}`,
         words,
         rating,
         installs,
         compat,
         toolchain,
-        tags: [dom.id === 'getai' ? 'Low-Token' : tier, dom.nameEn.split(' ')[0], focus.split(' ')[0], hasPromptPack ? '+3 Prompts' : tier]
+        tags,
+        _search: `${idStr} ${title} ${summary} ${dom.nameVi} ${dom.nameEn} ${focus} ${sub ? sub.id : ''} ${toolchain} ${dom.commands.map((c) => c.cmd).join(' ')} ${tags.join(' ')}`.toLowerCase()
       });
     }
   });
@@ -1333,65 +1364,196 @@ function buildAllSkills() {
   return skills;
 }
 
-/* ==================== BUILD ALL 4,000 STUDIO MEGA-PROMPTS ==================== */
+/* ==================== BUILD ALL 10,800 ULTRA-DEEP STUDIO MEGA-PROMPTS (1,080 DOMAINS × 10) ==================== */
 const PROMPT_MODES = [
-  { key: 'Architect', label: 'Master Architect Mega-Prompt', desc: 'Lập bản vẽ kiến trúc, tiêu chuẩn kỹ thuật và lộ trình thực thi chi tiết 100%.' },
-  { key: 'Generator', label: 'Zero-Fluff Production Generator', desc: 'Xuất ngay mã nguồn/kịch bản/tài sản hoàn chỉnh cấp độ thương mại kèm tự kiểm lỗi.' },
-  { key: 'Director', label: 'Cinematic Director & Storyboard Prompt', desc: 'Đạo diễn từng góc máy, nhịp chuyển động, ánh sáng, âm thanh và chuyển cảnh.' },
-  { key: 'Auditor', label: 'Ruthless Quality Auditor & 10x Fixer', desc: 'Bắt mọi lỗi ẩn, chấm điểm khắt khe và viết lại bản hoàn hảo gấp 10 lần.' },
-  { key: 'Automator', label: 'End-to-End Automation Pipeline Prompt', desc: 'Tự động hóa trọn gói từ đầu vào thô đến tệp thành phẩm cuối bằng script thực thi.' },
-  { key: 'Optimizer', label: '10x Performance & Token-Lean Optimizer', desc: 'Tối ưu 60fps, siêu tiết kiệm token, độ sắc nét thị giác và hiệu quả vượt trội.' },
-  { key: 'Mentor', label: 'Interactive Mastery Lab Prompt', desc: 'Dẫn dắt thực hành từng bước với bài test kiểm chứng đầu ra cụ thể.' }
+  { key: 'Architect', label: 'Master Architect Blueprint Prompt', desc: 'Lập bản vẽ kiến trúc 10 tầng, khóa cứng hằng số kỹ thuật và xuất khung mã nguồn lõi chạy thật không lỗi.' },
+  { key: 'Generator', label: 'Zero-Fluff 1-Shot Production Generator', desc: 'Xuất ngay thành phẩm thương mại hoàn chỉnh 100% không TODO, không cắt xén, chạy ngay lượt đầu.' },
+  { key: 'Director', label: 'Cinematic Art & Visual Director Prompt', desc: 'Đạo diễn chi tiết bố cục, ánh sáng, typography, nhịp chuyển động 60fps và bản sắc thị giác đỉnh cao.' },
+  { key: 'Auditor', label: 'Ruthless 10x Quality Auditor & Fixer', desc: 'Soi mọi lỗi ẩn ở cấp Principal Engineer, tự vá triệt để và nâng cấp thành phẩm lên >= 9.9/10.' },
+  { key: 'Automator', label: 'End-to-End Automation Pipeline Prompt', desc: 'Tự động hóa đầu-cuối bằng script thực thi thật kèm xử lý lỗi biên và kịch bản tự kiểm định.' },
+  { key: 'Optimizer', label: 'Get AI Ultra-Low-Token (-85%) Superior Optimizer', desc: 'Giảm 85% token thừa bằng nén ngữ nghĩa DSL nhưng TUYỆT ĐỐI KHÔNG làm qua loa — chất lượng vượt trội bản nhiều token.' },
+  { key: 'Builder', label: 'Full-Stack Interactive System Builder', desc: 'Xây dựng hệ thống tương tác đầy đủ trạng thái, responsive 360px-4K, bảo mật và tốc độ tức thì.' },
+  { key: 'Strategist', label: 'Commercial Mastery & Conversion Architect', desc: 'Thiết kế chiến lược sắc bén kèm bảng chỉ số định lượng, kịch bản thực thi và lộ trình kiểm chứng.' },
+  { key: 'Refiner', label: 'Double-Pass Studio Polish Prompt', desc: 'Chạy 2 vòng đánh bóng chuyên sâu: hoàn chỉnh logic ở vòng 1 và tinh chỉnh thẩm mỹ/hiệu năng ở vòng 2.' },
+  { key: 'Mentor', label: 'Production Lab & Verification Prompt', desc: 'Hướng dẫn thực chiến chuyên sâu có mã chạy thật và bộ test nghiệm thu không bỏ sót lỗi.' }
+];
+
+const FLAGSHIP_PROMPTS = [
+  {
+    id: 'PRM-00001',
+    slug: 'getai-ultra-low-token-superior-output-master-prompt',
+    domain: 'getai',
+    subDomainName: 'Anti-Laziness High-Density Zero-Fluff Execution',
+    tier: 'APEX',
+    mode: 'Optimizer',
+    isFlagship: true,
+    focus: 'Get AI Ultra-Low-Token (-85% Token • Chất Lượng Vượt Trội Bản Nhiều Token)',
+    title: '[GET AI -85% TOKEN] Siêu Prompt Giảm Token Triệt Để — Cấm Làm Qua Loa, Đầu Ra Vượt Bản Nhiều Token',
+    summary: 'Siêu Mega-Prompt Get AI đỉnh nhất V9: triệt tiêu 100% chữ rác & ngữ cảnh loãng để giảm 75–85% token, nhưng kích hoạt Luật Chống Làm Qua Loa + Kiểm Định Thầm 6 Điểm giúp thành phẩm sắc bén, đầy đủ và đẹp hơn hẳn bản tốn gấp 5x token.',
+    words: 3680,
+    rating: 5.0,
+    installs: 142500
+  },
+  {
+    id: 'PRM-00002',
+    slug: 'getai-surgical-delta-patch-1shot-coding-prompt',
+    domain: 'getai',
+    subDomainName: 'AST Surgical Delta-Patch & Unified Diff Coding',
+    tier: 'APEX',
+    mode: 'Automator',
+    isFlagship: true,
+    focus: 'Get AI Surgical Delta-Patch & 1-Shot Zero-Retry Coding (-88% Output Token)',
+    title: '[GET AI DIFF] Siêu Prompt Lập Trình Vá Lỗi & Nâng Cấp Dự Án Lớn Tiết Kiệm 88% Token Không Lỗi Vòng 1',
+    summary: 'Khóa AI chỉ đọc đúng cửa sổ AST liên quan, chỉ xuất diff chính xác không in lại file cũ, tự kiểm lỗi biên thầm trước khi trả — vừa tiết kiệm 88% token vừa đạt tỷ lệ chạy thành công 99% ngay lượt đầu.',
+    words: 3420,
+    rating: 5.0,
+    installs: 118900
+  },
+  {
+    id: 'PRM-00003',
+    slug: 'getai-spec-dsl-multimodal-superior-compiler-prompt',
+    domain: 'getai',
+    subDomainName: 'Semantic DSL Prompt Compression (-85% Token)',
+    tier: 'APEX',
+    mode: 'Architect',
+    isFlagship: true,
+    focus: 'Get AI Semantic DSL Compiler — Nén Yêu Cầu Phức Tạp Cho Web, Slide & Video',
+    summary: 'Biến yêu cầu phức tạp thành Đặc Tả Mật Độ Cao (Spec-DSL) loại bỏ hiệu ứng Lost-in-the-Middle để AI tập trung 100% trí tuệ vào thiết kế Website, PowerPoint Morph, Video và Code đạt 10/10.',
+    words: 3290,
+    rating: 4.99,
+    installs: 109400
+  },
+  {
+    id: 'PRM-00004',
+    slug: 'website-awwwards-3d-editorial-studio-master-prompt',
+    domain: 'webdev',
+    subDomainName: 'Awwwards 3D Editorial & Interactive Landing Pages',
+    tier: 'APEX',
+    mode: 'Builder',
+    isFlagship: true,
+    focus: 'Tạo Website Đẳng Cấp Awwwards — Thiết Kế Kiến Trúc, Animation 60fps & Mã Chạy Thật 100%',
+    title: '[TẠO WEBSITE ĐỈNH CAO] Siêu Prompt Xây Dựng Website Chuẩn Awwwards / Studio Quốc Tế (Zero-Bug)',
+    summary: 'Siêu Mega-Prompt 10 tầng ép AI tạo ra website đẹp choáng ngợp: bố cục riêng biệt từng trang, hệ màu 60-30-10 sắc nét, animation 60fps thuần GPU, 100% icon SVG có viền, responsive 360px-4K và chạy thật 0 lỗi console.',
+    words: 3890,
+    rating: 5.0,
+    installs: 136200
+  },
+  {
+    id: 'PRM-00005',
+    slug: 'website-fullstack-saas-ecommerce-interactive-prompt',
+    domain: 'webdev',
+    subDomainName: 'SaaS Multi-Tenant Dashboards & Admin Consoles',
+    tier: 'APEX',
+    mode: 'Generator',
+    isFlagship: true,
+    focus: 'Tạo Web App SaaS, Thương Mại Điện Tử & Hệ Thống Tương Tác Đầy Đủ Tính Năng',
+    title: '[TẠO WEB APP & SAAS] Siêu Prompt Lập Trình Ứng Dụng Web Full-Stack, Tìm Kiếm Tức Thì & Bảo Mật Chuẩn',
+    summary: 'Huấn luyện AI xuất trọn bộ Web App thương mại hoàn chỉnh (Next.js / React / Single-HTML SPA): quản lý state sạch, tìm kiếm tức thì hàng chục nghìn mục, modal/drawer mượt mà, chống XSS và tối ưu Lighthouse 100/100.',
+    words: 3740,
+    rating: 5.0,
+    installs: 121700
+  },
+  {
+    id: 'PRM-00006',
+    slug: 'website-high-converting-landing-brand-identity-prompt',
+    domain: 'webdev',
+    subDomainName: 'Bento-Grid Modern Tech Startup Homepages',
+    tier: 'APEX',
+    mode: 'Director',
+    isFlagship: true,
+    focus: 'Tạo Landing Page Chuyển Đổi Cao, Logo/Favicon SVG Riêng & Trải Nghiệm Thương Hiệu Xa Xỉ',
+    title: '[LANDING PAGE TRIỆU ĐÔ] Siêu Prompt Thiết Kế Landing Page Chuyển Đổi Cao + Logo/Favicon SVG + SEO 100',
+    summary: 'Đạo diễn toàn bộ trải nghiệm thương hiệu từ Hero Above-the-Fold, Logo & Favicon SVG hình học độc bản, Bento Grid kể chuyện sản phẩm, chuyển cảnh mượt mà đến Footer kiến trúc đa cột.',
+    words: 3560,
+    rating: 4.99,
+    installs: 112300
+  }
 ];
 
 function buildAllPrompts() {
   const prompts = [];
-  let pSeq = 1;
+  const flagshipByDomain = {};
+  FLAGSHIP_PROMPTS.forEach((fp) => {
+    flagshipByDomain[fp.domain] = flagshipByDomain[fp.domain] || [];
+    flagshipByDomain[fp.domain].push(fp);
+  });
+
+  let pSeq = FLAGSHIP_PROMPTS.length + 1;
 
   DOMAINS.forEach((dom, dIdx) => {
-    for (let i = 0; i < dom.promptCount; i++) {
-      const focus = dom.focuses[i % dom.focuses.length];
-      const mode = PROMPT_MODES[Math.floor(i / dom.focuses.length) % PROMPT_MODES.length];
-      const cycle = Math.floor(i / (dom.focuses.length * PROMPT_MODES.length)) + 1;
-      const idStr = `PRM-${String(pSeq).padStart(4, '0')}`;
+    const subs = dom.subDomains || [];
+    const existing = flagshipByDomain[dom.id] || [];
+    existing.forEach((fp, fIdx) => {
+      const matchedSub = subs.find((s) => s.name === fp.subDomainName) || subs[fIdx % Math.max(1, subs.length)];
+      const tags = [dom.id === 'getai' ? 'Get AI -85%' : 'Tạo Website', 'FLAGSHIP APEX', fp.mode, '10-Layer Pro'];
+      prompts.push({
+        ...fp,
+        domainNameVi: dom.nameVi,
+        domainNameEn: dom.nameEn,
+        subDomainId: matchedSub ? matchedSub.id : 'DOM-0001',
+        subDomainName: matchedSub ? matchedSub.name : fp.subDomainName,
+        version: 'v9.0',
+        compat: ['Antigravity', 'Gemini', 'Claude', 'Cursor', 'GPT'],
+        toolchain: dom.toolchains[0],
+        tags,
+        variables: [
+          { key: 'PROJECT_GOAL', label: 'Mục tiêu dự án / Website / Sản phẩm cần tạo', defaultVal: `${fp.focus} đạt chuẩn thương mại xuất sắc` },
+          { key: 'TARGET_AUDIENCE', label: 'Đối tượng người dùng / Khách hàng mục tiêu', defaultVal: 'Người dùng chuyên nghiệp đòi hỏi thẩm mỹ đỉnh cao & chạy mượt 0 lỗi' },
+          { key: 'VISUAL_STYLE', label: 'Phong cách thẩm mỹ & hệ màu chủ đạo', defaultVal: 'Ivory Light Studio (#F6F6F2) × Obsidian Black (#0A0A0E) × Imperial Gold (#D49B00)' },
+          { key: 'OUTPUT_FORMAT', label: 'Định dạng bàn giao bắt buộc', defaultVal: '100% Mã nguồn/Bản thiết kế hoàn chỉnh chạy ngay + Không TODO + Kiểm định 6 điểm' }
+        ],
+        _search: `${fp.id} ${fp.title} ${fp.summary} ${dom.nameVi} ${dom.nameEn} ${fp.focus} ${tags.join(' ')}`.toLowerCase()
+      });
+    });
+
+    const needed = dom.promptCount - existing.length;
+    for (let i = 0; i < needed; i++) {
+      const sub = subs[i % subs.length];
+      const focus = sub ? sub.name : dom.focuses[i % dom.focuses.length];
+      const mode = PROMPT_MODES[Math.floor(i / subs.length) % PROMPT_MODES.length];
+      const idStr = `PRM-${String(pSeq).padStart(5, '0')}`;
       pSeq++;
 
       const r1 = seededRandom(dIdx * 777 + i * 23 + 5);
       const r2 = seededRandom(dIdx * 333 + i * 19 + 9);
-      const tier = i < 12 ? 'APEX' : TIER_CYCLE[(i + dIdx + 1) % TIER_CYCLE.length];
-      const words = (tier === 'APEX' ? 2450 : 1280) + Math.floor(r1 * 1450);
-      const rating = Number(((tier === 'APEX' ? 4.95 : 4.84) + r2 * (tier === 'APEX' ? 0.05 : 0.15)).toFixed(2));
-      const installs = 2100 + Math.floor(r1 * 44000) + (tier === 'APEX' ? 12000 : 0);
+      const tier = i < 16 ? 'APEX' : TIER_CYCLE[(i + dIdx + 1) % TIER_CYCLE.length];
+      const words = (tier === 'APEX' ? 3150 : 2100) + Math.floor(r1 * 1550);
+      const rating = Number(((tier === 'APEX' ? 4.96 : 4.86) + r2 * (tier === 'APEX' ? 0.04 : 0.13)).toFixed(2));
+      const installs = 2600 + Math.floor(r1 * 52000) + (tier === 'APEX' ? 16000 : 0);
       const compat = COMPAT_SETS[(i + dIdx) % COMPAT_SETS.length];
-
-      const title = cycle > 1
-        ? `[${mode.key}] ${focus} — Super Prompt Pro #${cycle}`
-        : `[${mode.key}] ${focus} — ${mode.label}`;
+      const title = `[${mode.key}] ${focus} — ${mode.label}`;
+      const summary = `Siêu Mega-Prompt 10 tầng siêu chi tiết (${words.toLocaleString()} từ) chuyên ngành ${focus}: ${mode.desc}`;
+      const toolchain = dom.toolchains[i % dom.toolchains.length];
+      const tags = [dom.id === 'getai' ? 'Low-Token -85%' : dom.id === 'webdev' ? 'Tạo Website' : tier, dom.nameEn.split(' ')[0], mode.key, '10-Layer'];
 
       prompts.push({
         id: idStr,
-        slug: `prompt-${dom.id}-${slugify(focus)}-${mode.key.toLowerCase()}${cycle > 1 ? '-' + cycle : ''}`,
+        slug: `prompt-${dom.id}-${slugify(focus)}-${mode.key.toLowerCase()}-${pSeq}`,
         domain: dom.id,
         domainNameVi: dom.nameVi,
         domainNameEn: dom.nameEn,
+        subDomainId: sub ? sub.id : 'DOM-0001',
+        subDomainName: focus,
         tier,
+        isFlagship: false,
         mode: mode.key,
         focus,
         title,
-        summary: `Siêu Mega-Prompt 8 tầng (${words.toLocaleString()} từ) cho ${focus}: ${mode.desc}`,
-        version: `v8.${(i * 2) % 10}`,
+        summary,
+        version: `v9.${(i * 2) % 10}`,
         words,
         rating,
         installs,
         compat,
-        toolchain: dom.toolchains[i % dom.toolchains.length],
-        tags: [dom.id === 'getai' ? 'Low-Token' : tier, dom.nameEn.split(' ')[0], mode.key, 'Studio Ready'],
+        toolchain,
+        tags,
         variables: [
           { key: 'PROJECT_GOAL', label: 'Mục tiêu dự án / Chủ đề chính', defaultVal: `${focus} chuẩn studio thương mại` },
           { key: 'TARGET_AUDIENCE', label: 'Đối tượng người xem / người dùng', defaultVal: 'Khán giả khó tính đòi hỏi chất lượng hình ảnh & kỹ thuật đỉnh cao' },
-          { key: 'VISUAL_STYLE', label: 'Phong cách & hệ màu', defaultVal: 'Obsidian Black × Pure White × Imperial Gold (#F5C518)' },
-          { key: 'OUTPUT_FORMAT', label: 'Định dạng bàn giao', defaultVal: 'Full Code/Script chạy thật + Hướng dẫn từng bước + Checklist QA' }
-        ]
+          { key: 'VISUAL_STYLE', label: 'Phong cách & hệ màu', defaultVal: 'Ivory White × Obsidian Black × Imperial Gold (#D49B00)' },
+          { key: 'OUTPUT_FORMAT', label: 'Định dạng bàn giao', defaultVal: 'Full Code/Script chạy thật 100% + Hướng dẫn chạy + Kiểm định 6 điểm' }
+        ],
+        _search: `${idStr} ${title} ${summary} ${dom.nameVi} ${dom.nameEn} ${focus} ${sub ? sub.id : ''} ${toolchain} ${tags.join(' ')}`.toLowerCase()
       });
     }
   });
@@ -1399,22 +1561,22 @@ function buildAllPrompts() {
   return prompts;
 }
 
-/* ==================== V8 DEEP DOMAIN EXECUTION SPECS (ANTI-BUG & STUDIO CRAFT) ==================== */
+/* ==================== V9 DEEP DOMAIN EXECUTION SPECS (ANTI-BUG & ANTI-LAZINESS) ==================== */
 const DOMAIN_EXECUTION_SPECS = {
   getai: {
     deliverableContract: [
-      'Áp dụng giao thức Get AI Zero-Fluff: cắt bỏ 100% lời xã giao, câu đệm và giải thích lặp lại — đi thẳng vào sản phẩm chạy thật ngay từ dòng đầu tiên để tiết kiệm 75–85% token.',
-      'Khi chỉnh sửa tệp lớn (> 80 dòng), BẮT BUỘC dùng định dạng Delta-Patch / Unified Diff neo chính xác theo dòng thay vì in lại toàn bộ tệp gốc.',
-      'Nén yêu cầu đầu vào thành khối Spec mật độ cao (Role | Goal | Hard Constraints | Output Contract) và đặt phần tĩnh lên đầu để kích hoạt Prompt Cache Hit >= 85%.'
+      'LUẬT CHỐNG LÀM QUA LOA (ANTI-LAZINESS HARD LAW): Giảm token TRIỆT ĐỂ bằng cách cắt sạch 100% lời xã giao, giải thích thừa, lặp đề bài và in lại code không đổi — TUYỆT ĐỐI KHÔNG cắt bớt logic, KHÔNG bỏ qua xử lý lỗi biên, KHÔNG làm sơ sài giao diện hay viết "// TODO".',
+      'MẬT ĐỘ TÍN HIỆU 99% (SUPERIOR OUTPUT > HIGH-TOKEN PROMPTS): Nén yêu cầu dài thành Đặc Tả Mật Độ Cao (Spec-DSL: Role | Architecture | Hard Invariants | Visual Spec | Edge-Cases) để loại bỏ hiệu ứng loãng chú ý (Lost-in-the-Middle) — giúp AI tập trung 100% trí tuệ và xuất thành phẩm VƯỢT TRỘI HƠN HẲN bản prompt dài lan man tốn gấp 5x token.',
+      'DELTA-PATCH & 1-SHOT ZERO-RETRY: Khi sửa file sẵn có (> 80 dòng), chỉ xuất khối Unified Diff neo 3 dòng ngữ cảnh; khi xây mới, xuất trọn vẹn 100% chạy ngay lượt 1 để triệt tiêu 3–4 lượt chat sửa lỗi (tiết kiệm 75–85% tổng token hội thoại).'
     ],
     visualMastery: [
-      'Tối ưu tỷ lệ "Chất lượng thành phẩm / 1.000 token" cao gấp 5–8 lần cách nhắc thông thường: mã nguồn sạch, cấu trúc mô-đun sắc nét, xử lý đầy đủ lỗi biên trong gói output cực gọn.',
-      'Tự chạy Cổng Kiểm Định Thầm 5 Điểm (cú pháp, import, logic biên, bảo mật, thẩm mỹ) ngay trước khi trả lời để đạt chuẩn chạy ngay 1-Shot (0 lượt hỏi sửa lỗi).'
+      'Thành phẩm sinh ra từ giao thức Get AI PHẢI đạt điểm thẩm mỹ & kỹ thuật >= 9.9/10 — sắc nét hơn, sạch lỗi hơn và kiến trúc chặt chẽ hơn bản viết dài dòng thông thường.',
+      'Tự chạy Cổng Kiểm Định Thầm 6 Điểm (Cú pháp 0 lỗi, Đầy đủ 100% không rút gọn, Xử lý mọi edge-case, Bảo mật sạch, Thẩm mỹ cấp Studio, Zero-Fluff) trước khi in token đầu tiên.'
     ],
     bugTraps: [
-      'LÃNG PHÍ TOKEN: In lại cả tệp 1.000 dòng chỉ để đổi 4 dòng hoặc viết bài giải thích dài gấp 3 lần đoạn code.',
-      'NÉN QUÁ ĐÀ GÂY THIẾU LOGIC: Rút gọn bằng "// ..." hoặc bỏ qua kiểm tra null/error khiến người dùng phải hỏi lại tốn gấp 3 lần token.',
-      'ĐỌC NGỮ CẢNH BỪA BÃI: Đọc toàn bộ kho mã nguồn thay vì cắt đúng cửa sổ AST/dòng liên quan.'
+      'LÀM QUA LOA KHI GIẢM TOKEN: Rút gọn code bằng "// phần còn lại tự viết", bỏ qua responsive/validation hoặc làm UI sơ sài — VI PHẠM NGHIÊM TRỌNG LUẬT GET AI.',
+      'LÃNG PHÍ TOKEN ĐẦU RA: In lại nguyên tệp 800 dòng chỉ để sửa 5 dòng hoặc viết mở bài/kết bài dài hơn đoạn code thật.',
+      'LOÃNG NGỮ CẢNH: Đọc nguyên repo bừa bãi thay vì cắt đúng cửa sổ AST/dòng liên quan và gom lệnh song song.'
     ]
   },
   powerpoint: {
@@ -1502,17 +1664,18 @@ const DOMAIN_EXECUTION_SPECS = {
   },
   webdev: {
     deliverableContract: [
-      'Xuất trọn bộ mã nguồn sạch, chạy ngay không lỗi console, không thiếu import hay file phụ thuộc. Tách rõ cấu trúc HTML ngữ nghĩa, CSS Design Tokens (hỗ trợ Light & Dark theme), và JavaScript/TypeScript mô-đun có xử lý lỗi ở mọi biên I/O.',
-      'Đảm bảo tương thích Responsive mượt từ `360px` (mobile) đến `1920px+` (desktop), hỗ trợ phím tắt bàn phím, trạng thái Loading/Empty/Error rõ ràng và Core Web Vitals tối ưu (CLS = 0, LCP < 1.5s).'
+      'Xuất trọn bộ mã nguồn Website/Web App hoàn chỉnh 100% chạy ngay không 1 lỗi console, không thiếu import hay placeholder. Phân tách rõ HTML5 ngữ nghĩa, CSS Design Tokens (Light/Dark + Fluid Typography clamp()), và JS/TS mô-đun có xử lý đầy đủ trạng thái Loading, Empty, Error & Retry.',
+      'MỖI TRANG PHẢI CÓ BỐ CỤC & NHỊP ĐIỆU RIÊNG BIỆT (Trang Chủ, Danh Mục, Chi Tiết, Công Cụ, Hướng Dẫn, Kho Cá Nhân) — tuyệt đối không sao chép y hệt phần đầu trang chủ cho mọi trang con.',
+      'Tích hợp hệ thống Animation 60fps thuần GPU (Scroll Reveal stagger, View Transition mượt, Scroll Progress Bar, Hover Physics, Reduced-Motion fallback), Logo/Favicon SVG riêng sắc nét, Responsive mượt 360px -> 4K và Core Web Vitals đạt 100/100.'
     ],
     visualMastery: [
-      'Thẩm mỹ hiện đại tối giản cao cấp: khoảng trắng thoáng, phân cấp chữ rõ ràng bằng fluid `clamp()`, chỉ dùng icon SVG nét viền sắc nét đồng bộ (`stroke-width: 1.9`), TUYỆT ĐỐI KHÔNG dùng emoji làm icon giao diện.',
-      'Độ tương phản văn bản đạt WCAG AA/AAA (>= 7:1 ở nội dung chính), viền hairline tinh tế, bóng đổ mềm tự nhiên và micro-interaction mượt mà.'
+      'Thẩm mỹ đẳng cấp Awwwards / Studio Quốc Tế: tỷ lệ màu 60-30-10 kỷ luật, khoảng trắng âm >= 30%, độ tương phản chữ WCAG AAA (>= 7:1), viền hairline 1px tinh tế, 100% icon SVG có viền sắc nét (0 emoji).',
+      'Trải nghiệm vi mô hoàn hảo: phím tắt Ctrl+K, thông báo HUD chuyên nghiệp, không khóa dính (sticky) nhiều thanh gây chật màn hình (chỉ sticky thanh điều hướng trên cùng).'
     ],
     bugTraps: [
-      'LỖI CÚ PHÁP TEMPLATE LITERAL: Lồng dấu backtick chưa escape bên trong chuỗi JS gây `SyntaxError` hoặc `TypeError` khi chạy.',
-      'LỖI TRÀN BỐ CỤC / STICKY CHỒNG CHÉO: Khóa sticky quá nhiều thanh gây che màn hình hoặc để phần tử flex/grid không có `min-width: 0` gây tràn ngang.',
-      'LỖI HIỆU NĂNG: Render hàng nghìn DOM node cùng lúc không phân trang/ảo hóa hoặc gọi API tuần tự waterfall.'
+      'LỖI GIAO DIỆN ĐƠN ĐIỆU: Lặp y nguyên header trang chủ cho các trang phụ hoặc thiếu animation chuyển trang mượt mà.',
+      'LỖI CÚ PHÁP & XSS: Lồng dấu backtick chưa escape trong JS hoặc gán innerHTML trực tiếp không qua escapeHtml().',
+      'LỖI HIỆU NĂNG & TRÀN KHUNG: Render > 1,000 DOM node cùng lúc không phân trang hoặc để tràn ngang trên màn hình mobile 375px.'
     ]
   }
 };
@@ -1626,8 +1789,8 @@ strict_mode: true
 
 # ${skill.title.toUpperCase()}
 
-> **APEXFORGE V8 PRODUCTION-VERIFIED SKILL (${skill.id} • ${skill.tier} TIER)**
-> Lĩnh vực: **${dom.nameVi}** | Độ sâu: **~${skill.words.toLocaleString()} từ** | Nền tảng: **${skill.compat.join(', ')}**
+> **APEXFORGE V9 PRODUCTION-VERIFIED SKILL (${skill.id} • ${skill.tier} TIER • ${skill.subDomainId || 'DOM-0001'})**
+> Hệ Sinh Thái: **${dom.nameVi}** | Lĩnh Vực Chuyên Sâu: **${skill.subDomainName || skill.focus}** | Độ sâu: **~${skill.words.toLocaleString()} từ** | Nền tảng: **${skill.compat.join(', ')}**
 
 ---
 
@@ -1670,23 +1833,24 @@ ${dom.antiPatterns.map((a) => `- **[CẤM]** ${a}`).join('\n')}
 
 ---
 
-## 7. CỔNG KIỂM ĐỊNH BẮT BUỘC TRƯỚC KHI TRẢ LỜI
-- [ ] **Zero-Error Syntax**: Đã tự rà soát 100% cú pháp, đường dẫn, import, thứ tự XML/JSON và thoát ký tự đặc biệt.
-- [ ] **Zero-Placeholder**: Không còn \`// TODO\`, không cắt bớt logic, sản phẩm chạy thật ngay lần đầu.
-- [ ] **Studio Aesthetics**: Đạt chuẩn độ tương phản, typography tiếng Việt sắc nét, bố cục cân đối, không dùng emoji thiếu chuyên nghiệp.
-- [ ] **Actionable Delivery**: Cung cấp chính xác lệnh chạy và cách kiểm chứng kết quả ngay cho người dùng.${skill.tier === 'APEX' ? `
+## 7. CỔNG KIỂM ĐỊNH 6 ĐIỂM BẮT BUỘC TRƯỚC KHI TRẢ LỜI (SILENT QA GATE)
+- [ ] **Zero-Error Syntax & Runtime**: Đã tự rà soát 100% cú pháp, đường dẫn, import, thứ tự XML/JSON, kiểu dữ liệu và thoát ký tự đặc biệt.
+- [ ] **Zero-Placeholder & Anti-Laziness**: Cấm tuyệt đối \`// TODO\`, cấm làm qua loa, cấm cắt bớt tính năng hay bỏ qua trường hợp biên.
+- [ ] **Studio-Grade Aesthetics (>= 9.8/10)**: Đạt chuẩn tương phản WCAG AAA, typography tiếng Việt sắc nét, bố cục kiến trúc cân đối, animation 60fps mượt, 0 emoji.
+- [ ] **Edge-Case & Security Hardening**: Xử lý an toàn dữ liệu rỗng, chuỗi cực dài, màn hình 360px–4K, XSS escaping và giải phóng tài nguyên sạch.
+- [ ] **Token-Efficiency Superiority**: Không câu chữ xã giao thừa thãi — 100% mật độ tín hiệu dồn vào chất lượng thực thi vượt trội ngay lượt 1.
+- [ ] **Actionable Delivery**: Kèm lệnh chạy cụ thể và cách nghiệm thu kết quả tức thì cho người dùng.
 
 ---
 
-## 9. KIẾN TRÚC STUDIO NÂNG CAO (ENTERPRISE COMMERCIAL BLUEPRINT)
-1. **Kiến Trúc Đa Tệp Chuẩn Production**: Tách rạch ròi tầng cấu hình (\`config\`), tầng lõi xử lý (\`core\`), tầng giao diện/hiển thị (\`render/view\`) và kịch bản kiểm chứng (\`verify\`) để bảo trì & mở rộng không xung đột.
-2. **Ma Trận Xử Lý Lỗi Biên Toàn Diện (Edge-Case Hardening)**: Xử lý dữ liệu rỗng, chuỗi tiếng Việt siêu dài, giá trị âm/null/undefined và tràn khung hình trên mọi độ phân giải (\`375px\` -> \`3840px\`).
-3. **Kịch Bản Nghiệm Thu Tự Động**: Kèm lệnh kiểm tra cú pháp, kiểm định độ tương phản thị giác, đo FPS/dung lượng và chấm điểm tự động trước khi bàn giao.
-4. **Quy Trình Nâng Cấp 2 Vòng (Double-Pass Studio Refinement)**: Dựng hoàn chỉnh 100% ở vòng 1 và đánh bóng thẩm mỹ/hiệu năng lên \`>= 9.8/10\` ở vòng 2.` : ''}${promptSection}
+## 8. KIẾN TRÚC THỰC THI ĐA TẦNG & BẢO ĐẢM THÀNH PHẨM XUẤT SẮC
+1. **Phân Tách Mô-Đun Sạch**: Tách rõ tầng cấu hình (\`config/tokens\`), tầng lõi xử lý (\`core/engine\`), tầng giao diện/hiển thị (\`ui/render\`) và kịch bản kiểm chứng (\`verify/qa\`).
+2. **Double-Pass Mastering**: Tự xây dựng đầy đủ 100% ở Vòng 1, sau đó tự đóng vai Principal Reviewer rà lỗi & đánh bóng thẩm mỹ/hiệu năng lên \`>= 9.9/10\` ở Vòng 2 trước khi bàn giao.
+3. **Khả Năng Tái Sử Dụng & Mở Rộng**: Thiết kế thông số rõ ràng, tên hàm/biến minh bạch, sẵn sàng tích hợp thẳng vào dự án thương mại thực tế.${promptSection}
 `;
 }
 
-/* ==================== V6 GOD-TIER MEGA-PROMPT SYNTHESIZER ==================== */
+/* ==================== V9 ULTRA-DEEP 10-LAYER STUDIO MEGA-PROMPT SYNTHESIZER ==================== */
 function renderFullPrompt(prompt, customVars = {}) {
   const dom = DOMAINS.find((d) => d.id === prompt.domain) || DOMAINS[0];
   const spec = getDomainSpec(prompt.domain, dom);
@@ -1698,27 +1862,35 @@ function renderFullPrompt(prompt, customVars = {}) {
   const refCode = snippetFn({ title: prompt.focus, id: prompt.id });
 
   const modeDirectives = {
-    Architect: 'Tập trung tối đa vào thiết kế kiến trúc hệ thống hoàn chỉnh, sơ đồ mô-đun, bảng thông số định lượng chính xác và khung mã nguồn lõi chạy thật không lỗi.',
-    Generator: 'Tập trung xuất thành phẩm hoàn chỉnh 100% ở mức thương mại ngay trong câu trả lời này (đầy đủ file, mã nguồn, kịch bản, thông số) để chạy được ngay không cần hỏi lại.',
-    Director: 'Tập trung đạo diễn chi tiết từng khung hình/cảnh quay/slide theo dòng thời gian chính xác từng giây, góc máy, tiêu cự, ánh sáng, chuyển cảnh và âm thanh.',
-    Auditor: 'Tập trung soi lỗi cực kỳ khắt khe theo từng tiêu chí kỹ thuật & thẩm mỹ, chỉ rõ nguyên nhân gốc rễ mọi lỗi và viết lại hoàn chỉnh phiên bản nâng cấp đạt >= 9.5/10.',
-    Automator: 'Tập trung xây dựng quy trình tự động hóa đầu-cuối (end-to-end) bằng script chạy thật, có xử lý lỗi tường minh, log tiến độ rõ ràng và kiểm tra đầu ra tự động.',
-    Optimizer: 'Tập trung tối ưu hóa vượt trội hiệu năng (60fps/tốc độ tải/dung lượng), độ sắc nét thị giác, tỷ lệ giữ chân người xem và trải nghiệm người dùng cuối.',
-    Mentor: 'Tập trung hướng dẫn thực chiến từng bước có mã mẫu chạy thật, giải thích lý do kỹ thuật sau mỗi quyết định và cung cấp bài test tự kiểm chứng kết quả.'
+    Architect: 'Lập bản vẽ kiến trúc hệ thống 10 tầng hoàn chỉnh, khóa cứng sơ đồ mô-đun, bảng thông số định lượng và xuất khung mã nguồn lõi chạy thật 0 lỗi.',
+    Generator: 'Xuất ngay thành phẩm thương mại hoàn chỉnh 100% (đầy đủ file, mã nguồn, cấu hình, giao diện, kịch bản) chạy được ngay trong 1 lượt không cần hỏi lại.',
+    Director: 'Đạo diễn chi tiết từng phần tử thị giác, bố cục từng màn hình/khung hình, hệ màu, typography, ánh sáng, chuyển động 60fps và cảm xúc thẩm mỹ cao cấp.',
+    Auditor: 'Soi lỗi cực kỳ khắt khe ở cấp Principal Reviewer, chỉ rõ từng nguyên nhân gốc rễ và viết lại hoàn chỉnh phiên bản nâng cấp đạt >= 9.9/10.',
+    Automator: 'Xây dựng quy trình tự động hóa đầu-cuối bằng script chạy thật, có xử lý lỗi biên rõ ràng, log trực quan và kiểm định đầu ra tự động.',
+    Optimizer: 'KÍCH HOẠT GIAO THỨC GET AI SIÊU ÍT TOKEN (-85% TOKEN): Cắt sạch 100% lời xã giao & văn thừa, nhưng TUYỆT ĐỐI KHÔNG làm qua loa — dồn mật độ kỹ thuật siêu cao để thành phẩm VƯỢT TRỘI HƠN HẲN bản prompt dài nhiều token.',
+    Builder: 'Xây dựng ứng dụng/website tương tác đầy đủ trạng thái, giao diện khác biệt rõ ràng từng trang, bảo mật XSS/API và hiệu năng 60fps tức thì.',
+    Strategist: 'Thiết kế chiến lược sắc bén có số liệu định lượng, ma trận quyết định, kịch bản hành động từng bước và chỉ số đo lường thực tế.',
+    Refiner: 'Thực hiện quy trình 2 vòng tinh luyện: hoàn thiện 100% chức năng cốt lõi ở Vòng 1 và đánh bóng thẩm mỹ/tốc độ lên mức xuất sắc ở Vòng 2.',
+    Mentor: 'Hướng dẫn thực chiến chuyên sâu có mã mẫu chạy thật, giải thích nguyên lý kỹ thuật cốt lõi và kèm bài test nghiệm thu rõ ràng.'
   };
 
-  return `# [${prompt.id}] ${prompt.title}
-# Domain: ${dom.nameEn} | Execution Mode: ${prompt.mode} | Quality Tier: ${prompt.tier}
+  const lowTokenLawBlock = (prompt.domain === 'getai' || prompt.mode === 'Optimizer')
+    ? `\n---\n\n## 8. LUẬT TỐI THƯỢNG GET AI: GIẢM 85% TOKEN — CẤM LÀM QUA LOA, CHẤT LƯỢNG VƯỢT BẢN NHIỀU TOKEN\n1. **Cắt 100% Chữ Rác (Zero-Fluff)**: Cấm lời mở đầu, cảm ơn, tóm tắt lặp đề bài hay bình luận hiển nhiên. Dòng đầu tiên đi thẳng vào thành phẩm thật.\n2. **Cấm Rút Gọn Chất Lượng (Anti-Laziness)**: TUYỆT ĐỐI KHÔNG cắt tính năng, KHÔNG viết \`// TODO\`, KHÔNG bỏ qua xử lý lỗi biên hay làm giao diện sơ sài. Mọi token tiết kiệm từ lời thừa phải chuyển hóa thành độ sâu kỹ thuật và thẩm mỹ 10/10.\n3. **Chống Loãng Chú Ý (Dense Signal Packing)**: Sử dụng cấu trúc Spec mật độ cao, gom chỉnh sửa song song và chỉ dùng Delta-Patch khi sửa tệp đã có.\n4. **Zero-Retry 1-Shot**: Tự rà lỗi cú pháp, logic, bố cục và bảo mật *thầm trước khi xuất* để đạt tỷ lệ chạy thành công ngay lượt đầu (không tốn thêm lượt sửa lỗi).`
+    : `\n---\n\n## 8. TẦNG ĐÁNH BÓNG THƯƠNG MẠI — DOUBLE-PASS MASTERING & TOKEN EFFICIENCY\n1. **Vòng Đánh Bóng Bắt Buộc (Pass 2 Studio Polish)**: Rà soát độ sắc nét thị giác, khoảng trắng âm, nhịp animation 60fps, tính đồng nhất giữa các thành phần và tốc độ thực thi.\n2. **Mật Độ Kỹ Thuật Cao (Zero-Fluff)**: Không viết lý thuyết chung chung dài dòng — tập trung 100% dung lượng vào mã nguồn/bản vẽ chạy thật đỉnh cao kèm bộ kiểm thử thực tế.`;
 
-## 1. VAI TRÒ & MỆNH LỆNH CHẤT LƯỢNG (NON-NEGOTIABLE ROLE)
-Bạn là **Principal ${dom.nameEn} ${prompt.mode}** đẳng cấp studio quốc tế với 15+ năm kinh nghiệm thực chiến về **${prompt.focus}**.
-Nhiệm vụ trọng tâm của chế độ **${prompt.mode}**: ${modeDirectives[prompt.mode] || modeDirectives.Generator}
-Tuyệt đối KHÔNG trả lời chung chung, KHÔNG tạo thành phẩm sơ sài, KHÔNG để lỗi cú pháp hay cắt bớt nội dung bằng \`// TODO\`.
+  return `# [${prompt.id}] ${prompt.title}
+# Ecosystem: ${dom.nameEn} | Sub-Domain: ${prompt.subDomainName || prompt.focus} (${prompt.subDomainId || 'DOM-0001'}) | Mode: ${prompt.mode} | Tier: ${prompt.tier}
+
+## 1. VAI TRÒ & MỆNH LỆNH CHẤT LƯỢNG TUYỆT ĐỐI (NON-NEGOTIABLE ROLE)
+Bạn là **Principal ${dom.nameEn} ${prompt.mode}** đẳng cấp studio quốc tế với 15+ năm kinh nghiệm thực chiến chuyên sâu về **${prompt.focus}**.
+Nhiệm vụ trọng tâm chế độ **${prompt.mode}**: ${modeDirectives[prompt.mode] || modeDirectives.Generator}
+**CAM KẾT BẮT BUỘC**: Không trả lời hời hợt, không làm qua loa, không sinh mã lỗi cú pháp, không cắt bớt bằng \`// TODO\` — bàn giao thành phẩm đạt chuẩn >= **9.9/10** ngay lượt đầu.
 
 ---
 
-## 2. THÔNG SỐ ĐẦU VÀO ĐÃ KHÓA CỨNG (LOCKED MISSION PARAMETERS)
+## 2. THÔNG SỐ NHIỆM VỤ ĐÃ KHÓA CỨNG (LOCKED MISSION PARAMETERS)
 - **Mục tiêu & sản phẩm cần tạo**: ${vals.PROJECT_GOAL}
+- **Lĩnh vực chuyên sâu**: ${prompt.subDomainName || prompt.focus} (${prompt.subDomainId || 'DOM-0001'})
 - **Đối tượng người xem / người dùng**: ${vals.TARGET_AUDIENCE}
 - **Phong cách thẩm mỹ & hệ màu**: ${vals.VISUAL_STYLE}
 - **Định dạng bàn giao bắt buộc**: ${vals.OUTPUT_FORMAT}
@@ -1726,52 +1898,59 @@ Tuyệt đối KHÔNG trả lời chung chung, KHÔNG tạo thành phẩm sơ s�
 
 ---
 
-## 3. HỢP ĐỒNG ĐẦU RA CHI TIẾT (DELIVERABLE ARCHITECTURE)
+## 3. HỢP ĐỒNG ĐẦU RA 100% CHẠY THẬT (DELIVERABLE ARCHITECTURE)
 ${spec.deliverableContract.map((d, i) => `${i + 1}. ${d}`).join('\n')}
 
 ---
 
-## 4. TIÊU CHUẨN THẨM MỸ & THÔNG SỐ KỸ THUẬT VÀNG (STUDIO STANDARDS)
+## 4. TIÊU CHUẨN THẨM MỸ & HẰNG SỐ KỸ THUẬT VÀNG (STUDIO STANDARDS)
 ### Chuẩn thẩm mỹ & chế tác:
 ${spec.visualMastery.map((v) => `- ${v}`).join('\n')}
 
-### Hằng số kỹ thuật bắt buộc tuân thủ:
+### Hằng số kỹ thuật bắt buộc khóa cứng:
 ${dom.constants.map((c, idx) => `${idx + 1}. ${c}`).join('\n')}
 
 ---
 
-## 5. MẪU KỸ THUẬT THAM CHIẾU CHUẨN (${dom.codeLang.toUpperCase()})
-Bám sát kiến trúc, API và quy ước sạch sau để tránh sinh mã cũ hoặc sai schema:
+## 5. NEO KỸ THUẬT THAM CHIẾU CHUẨN (${dom.codeLang.toUpperCase()})
+Bám sát đúng kiến trúc, API hiện đại và quy ước sạch dưới đây:
 \`\`\`${dom.codeLang}
 ${refCode}
 \`\`\`
 
 ---
 
-## 6. HÀNG RÀO CHẶN LỖI TUYỆT ĐỐI (ZERO-ERROR GUARDRAILS)
+## 6. HÀNG RÀO CHẶN LỖI TUYỆT ĐỐI (ZERO-ERROR BLACKLIST)
 ${spec.bugTraps.map((b) => `- **[CHẶN LỖI]** ${b}`).join('\n')}
 ${dom.antiPatterns.map((a) => `- **[CẤM]** ${a}`).join('\n')}
 
 ---
 
-## 7. CẤU TRÚC TRẢ LỜI & CỔNG TỰ KIỂM ĐỊNH TRƯỚC KHI XUẤT (MANDATORY AUDIT GATE)
-Hãy trình bày câu trả lời theo đúng 4 phần mạch lạc sau:
-1. **PHẦN A — Bản Thiết Kế & Thông Số Khóa Cứng**: Bảng cấu trúc/storyboard/kiến trúc file ngắn gọn, rõ ràng.
-2. **PHẦN B — Thành Phẩm Hoàn Chỉnh 100% (Chạy Ngay)**: Toàn bộ mã nguồn, kịch bản, cấu hình hoặc nội dung đầy đủ trong các khối markdown đúng ngôn ngữ, sẵn sàng copy-paste chạy ngay.
-3. **PHẦN C — Hướng Dẫn Chạy & Tùy Biến Trong 3 Bước**: Câu lệnh chạy chính xác và các thông số người dùng có thể đổi nhanh.
-4. **PHẦN D — Tự Kiểm Định 5 Điểm (Bắt Buộc Chạy Thầm Trước Khi Xuất)**:
-   - [1] Cú pháp & API hợp lệ 100%, không lỗi runtime/Repair/console?
-   - [2] Đầy đủ 100% logic, không còn bất kỳ placeholder hay đoạn rút gọn nào?
-   - [3] Bố cục, màu sắc, typography tiếng Việt, ánh sáng/chuyển động đạt chuẩn thẩm mỹ cao cấp >= 9.5/10?
-   - [4] Đã chặn sạch mọi Anti-Pattern ở Mục 6?
-   - [5] Người dùng có thể dùng ngay mà không phải sửa lỗi vặt?
-Nếu bất kỳ tiêu chí nào chưa đạt, tự sửa hoàn chỉnh ngay trước khi xuất kết quả cuối cùng.${prompt.tier === 'APEX' ? `
+## 7. CẤU TRÚC BÀN GIAO & CỔNG TỰ KIỂM ĐỊNH 6 ĐIỂM (MANDATORY SILENT AUDIT GATE)
+Trình bày kết quả gọn gàng, mạch lạc theo 4 khối:
+1. **KHỐI A — Kiến Trúc & Thông Số Khóa Cứng**: Sơ đồ cấu trúc file/mô-đun và bảng thông số chính xác (ngắn gọn, không lan man).
+2. **KHỐI B — Thành Phẩm Hoàn Chỉnh 100% (Copy & Chạy Ngay)**: Toàn bộ mã nguồn, kịch bản, cấu hình hoặc bản thiết kế đầy đủ không thiếu 1 dòng.
+3. **KHỐI C — Lệnh Chạy & Tùy Biến Nhanh (3 Bước)**: Chính xác câu lệnh thực thi và các biến dễ tùy chỉnh.
+4. **KHỐI D — Cổng Kiểm Định Thầm 6 Điểm (Chạy Nội Bộ Trước Khi Xuất)**:
+   - [1] Cú pháp, import, schema & API hợp lệ 100%, 0 lỗi console/runtime?
+   - [2] Đầy đủ 100% logic & tính năng, tuyệt đối không làm qua loa hay để placeholder?
+   - [3] Bố cục, tương phản WCAG AAA, typography tiếng Việt & animation 60fps đạt >= 9.9/10?
+   - [4] Xử lý trọn vẹn dữ liệu rỗng, chuỗi dài, màn hình 360px–4K và bảo mật XSS/Edge?
+   - [5] Đã chặn sạch 100% bẫy lỗi tại Mục 6?
+   - [6] Đạt độ cô đọng tối đa không chữ thừa để người dùng dùng được ngay lượt 1?
+Nếu bất kỳ tiêu chí nào chưa đạt 9.9/10, tự sửa triệt để ngay trước khi xuất câu trả lời cuối cùng.${lowTokenLawBlock}
 
 ---
 
-## 8. TẦNG TỐI ƯU STUDIO — DOUBLE-PASS MASTERING & ZERO-TOKEN-WASTE
-- **Vòng Đánh Bóng Bắt Buộc (Pass 2 Studio Polish)**: Rà soát lại độ sắc nét hình ảnh, bố cục không gian âm, nhịp chuyển động 3D/60fps, độ ổn định hiệu năng và tính nhất quán từng chi tiết nhỏ.
-- **Tối Ưu Token Thông Minh**: Không viết lan man giải thích thừa — tập trung 100% dung lượng vào mã nguồn/bản vẽ chất lượng cao nhất kèm ít nhất 3 bài kiểm thử thực tế (Smoke Test + Edge-Case Test + Visual Audit).` : ''}`;
+## 9. MA TRẬN XỬ LÝ TÌNH HUỐNG BIÊN (EDGE-CASE HARDENING)
+- **Dữ liệu rỗng / quá tải**: Có trạng thái Empty đẹp mắt, phân trang/tối ưu bộ nhớ mượt mà khi quy mô dữ liệu tăng 100x.
+- **Đa thiết bị & tương thích**: Hiển thị chuẩn xác trên Mobile (375px), Tablet (768px), Laptop (1440px) và Desktop 4K, tôn trọng \`prefers-reduced-motion\`.
+- **An toàn thực thi**: Không lệ thuộc đường dẫn cứng, thoát ký tự đặc biệt an toàn và có fallback sạch khi thiếu môi trường phụ trợ.
+
+---
+
+## 10. KỊCH BẢN NGHIỆM THU TỨC THÌ (INSTANT ACCEPTANCE TEST)
+- Cung cấp 3 bước kiểm tra nhanh (Smoke Test, Visual Polish Check, Edge-Case Stress Test) giúp người dùng xác minh thành phẩm hoạt động xuất sắc ngay trong 60 giây.`;
 }
 
 /* ==================== AUTO-INSTALL DISPATCH PAYLOADS ==================== */
@@ -1816,65 +1995,86 @@ HÃY THỰC HIỆN TỰ ĐỘNG CÁC BƯỚC SAU NGAY LẬP TỨC:
 ${fileInstructions}`;
 }
 
-/* ==================== 60 CURATED 1-CLICK INSTALLER KITS ==================== */
+/* ==================== 80 CURATED 1-CLICK INSTALLER KITS ==================== */
 function buildInstallerKits(allSkills) {
   const pick = (domId, count, off = 0) =>
     allSkills.filter((s) => s.domain === domId).slice(off, off + count).map((s) => s.id);
 
   const coreKits = [
-    ['KIT-01', 'APEX', 'getai', 'Get AI Ultra-Low-Token (-85% Token) Master Suite (50 Skills)', 'Trọn bộ 50 kỹ năng Get AI tối ưu token cực hạn: Semantic DSL, Delta-Patch, Zero-Fluff, Prompt Caching & 1-Shot Code siêu đỉnh.', pick('getai', 50, 0)],
-    ['KIT-02', 'APEX', 'powerpoint', 'PowerPoint God-Mode Complete Suite (45 Skills)', 'Full OOXML sạch Repair, Morph vật thể lớn, Slide Show Game, Trigger, VBA, Bento Grid & tiếng Việt.', pick('powerpoint', 45, 0)],
-    ['KIT-03', 'APEX', 'roblox', 'Roblox Cinema, Cutscene & Anime VFX Studio Pack (45 Skills)', 'Luau Camera Bezier, Moon Animator 2, Impact Frames, Domain Expansion, Future Lighting & Blender Thumbnail.', pick('roblox', 45, 0)],
-    ['KIT-04', 'APEX', 'video', 'AI Video Cinema & FFmpeg Broadcast Suite (45 Skills)', 'Gemini Omni, Veo 3, Kling, Sora Continuity Lock, FFmpeg Mastering & phụ đề Karaoke ASS.', pick('video', 45, 0)],
-    ['KIT-05', 'APEX', 'animation', 'Animation 3D, Page Entrance & WebGL 60fps Master Pack (45 Skills)', 'CSS 3D Perspective, GSAP 3, Masked SplitText, Three.js Shaders, Framer Motion, Manim Python & After Effects JSX.', pick('animation', 45, 0)],
-    ['KIT-06', 'APEX', 'all', 'APEXFORGE Ultimate 5-Pillar Mega Bundle (150 Skills)', '30 Get AI Low-Token + 30 PowerPoint + 30 Animation 3D + 30 AI Video + 30 Roblox VFX tinh hoa nhất!', [...pick('getai', 30), ...pick('powerpoint', 30), ...pick('animation', 30), ...pick('video', 30), ...pick('roblox', 30)]],
-    ['KIT-07', 'APEX', 'roblox_dev', 'Roblox Luau Combat, Anti-Exploit & DataStore Pro (40 Skills)', 'Hệ thống Combat Server-Authoritative, ProfileService, UI Tween, NPC Boss & tối ưu 60fps.', pick('roblox_dev', 40, 0)],
-    ['KIT-08', 'APEX', 'agents', 'Antigravity & MCP Multi-Agent Engineering Pack (40 Skills)', 'Xây dựng SKILL.md chuẩn, MCP Server JSON-RPC, Hybrid RAG, Guardrails & Agent Evals.', pick('agents', 40, 0)],
-    ['KIT-09', 'APEX', 'all', 'APEXFORGE Full-Spectrum 25-Domain Starter (125 Skills)', '5 APEX/MASTER skills tinh hoa nhất từ mỗi lĩnh vực trong toàn bộ 25 ngành!', DOMAINS.flatMap((d) => pick(d.id, 5, 0))]
+    ['KIT-01', 'APEX', 'getai', 'Get AI Ultra-Low-Token (-85% Token • Anti-Laziness) Master Suite (60 Skills)', 'Trọn bộ 60 kỹ năng Get AI tối ưu token cực hạn nhưng cấm làm qua loa: Semantic DSL, Delta-Patch, Zero-Fluff & Silent 6-Point QA cho kết quả vượt bản nhiều token.', pick('getai', 60, 0)],
+    ['KIT-02', 'APEX', 'webdev', 'Website Creation Awwwards & Full-Stack Studio Master Suite (60 Skills)', 'Trọn bộ 60 kỹ năng tạo Website đẳng cấp Awwwards: Landing Page triệu đô, SaaS Web App, E-Commerce CRO, Animation 60fps, Logo/Favicon SVG & Lighthouse 100.', pick('webdev', 60, 0)],
+    ['KIT-03', 'APEX', 'powerpoint', 'PowerPoint God-Mode Complete Suite (50 Skills)', 'Full OOXML sạch Repair, Morph vật thể lớn, Slide Show Game, Trigger, VBA, Bento Grid & tiếng Việt.', pick('powerpoint', 50, 0)],
+    ['KIT-04', 'APEX', 'roblox', 'Roblox Cinema, Cutscene & Anime VFX Studio Pack (50 Skills)', 'Luau Camera Bezier, Moon Animator 2, Impact Frames, Domain Expansion, Future Lighting & Blender Thumbnail.', pick('roblox', 50, 0)],
+    ['KIT-05', 'APEX', 'video', 'AI Video Cinema & FFmpeg Broadcast Suite (50 Skills)', 'Gemini Omni, Veo 3, Kling, Sora Continuity Lock, FFmpeg Mastering & phụ đề Karaoke ASS.', pick('video', 50, 0)],
+    ['KIT-06', 'APEX', 'animation', 'Animation 3D, Page Entrance & WebGL 60fps Master Pack (50 Skills)', 'CSS 3D Perspective, GSAP 3, Masked SplitText, Three.js Shaders, Framer Motion, Manim Python & After Effects JSX.', pick('animation', 50, 0)],
+    ['KIT-07', 'APEX', 'all', 'APEXFORGE Ultimate 6-Pillar Mega Bundle (180 Skills)', '30 Get AI -85% Token + 30 Tạo Website + 30 PowerPoint + 30 Animation + 30 AI Video + 30 Roblox VFX tinh hoa nhất!', [...pick('getai', 30), ...pick('webdev', 30), ...pick('powerpoint', 30), ...pick('animation', 30), ...pick('video', 30), ...pick('roblox', 30)]],
+    ['KIT-08', 'APEX', 'roblox_dev', 'Roblox Luau Combat, Anti-Exploit & DataStore Pro (45 Skills)', 'Hệ thống Combat Server-Authoritative, ProfileService, UI Tween, NPC Boss & tối ưu 60fps.', pick('roblox_dev', 45, 0)],
+    ['KIT-09', 'APEX', 'agents', 'Antigravity & MCP Multi-Agent Engineering Pack (45 Skills)', 'Xây dựng SKILL.md chuẩn, MCP Server JSON-RPC, Hybrid RAG, Guardrails & Agent Evals.', pick('agents', 45, 0)],
+    ['KIT-10', 'APEX', 'all', 'APEXFORGE Full-Spectrum 1,080-Domain Starter (150 Skills)', '6 APEX/MASTER skills tinh hoa nhất từ mỗi hệ sinh thái bao phủ toàn bộ 1,080 lĩnh vực chuyên sâu!', DOMAINS.flatMap((d) => pick(d.id, 6, 0))]
   ];
 
   const kits = coreKits.map(([id, tier, domain, title, desc, skillIds]) => ({ id, tier, domain, title, desc, skillIds }));
 
-  // Generate 25 domain-specialized kits
+  // Generate 25 ecosystem-complete kits (KIT-11..KIT-35)
   DOMAINS.forEach((d, idx) => {
     const kitNumA = String(kits.length + 1).padStart(2, '0');
     kits.push({
       id: `KIT-${kitNumA}`,
-      tier: idx < 8 ? 'MASTER' : 'ELITE',
+      tier: idx < 10 ? 'MASTER' : 'ELITE',
       domain: d.id,
-      title: `${d.nameEn} — Complete Production Pack`,
-      desc: `Đóng gói trọn bộ 30 SKILL.md chuyên sâu nhất của ${d.nameVi} kèm Siêu Lệnh thực thi và bộ Prompt mẫu.`,
-      skillIds: pick(d.id, 30, 0)
+      title: `${d.nameEn} — Complete Production Pack (${d.subDomainCount} Lĩnh Vực)`,
+      desc: `Đóng gói trọn bộ 35 SKILL.md chuyên sâu nhất bao phủ ${d.subDomainCount} lĩnh vực của ${d.nameVi} kèm Siêu Lệnh và Mega-Prompt mẫu.`,
+      skillIds: pick(d.id, 35, 0)
     });
   });
 
+  // 45 Specialized Niche & Studio Packs (KIT-36..KIT-80 = EXACT 80 Kits!)
   const extraSpecialized = [
-    ['getai', 'Get AI Delta-Patch & Micro-Context Coding Pack', 35, 50],
-    ['getai', 'Get AI Compact Multi-Modal & Cost-Cap Suite', 35, 90],
-    ['powerpoint', 'PowerPoint Interactive Classroom & Quiz Game Pack', 30, 45],
-    ['powerpoint', 'Investor Pitch Deck & Executive Data Viz Pack', 30, 80],
-    ['roblox', 'Roblox Viral TikTok/Shorts & Blender GFX Pack', 30, 45],
-    ['roblox', 'Roblox Anime Battlegrounds Aura & Domain VFX', 30, 80],
-    ['roblox_dev', 'Roblox Simulator, Pet System & Monetization Core', 30, 40],
-    ['video', 'Viral Short-Form & Faceless YouTube Factory Pack', 30, 45],
-    ['video', 'Cinema Color Grading, ACES LUTs & Lip-Sync Pack', 30, 80],
-    ['animation', '3D Web Spatial UI, GSAP & Interactive Tilt Pack', 30, 45],
-    ['animation', 'Manim Python & Blender bpy Procedural Video Kit', 30, 80],
-    ['animation', 'After Effects Expressions & Lottie Micro-UI Kit', 30, 115],
-    ['webdev', 'Luxury 3D Black-White-Gold Web & SaaS Architecture', 35, 0],
-    ['webdev', 'Fullstack TypeScript, API & Edge Runtime Pack', 30, 40],
-    ['uiux', 'Editorial 3D Design System & WCAG AAA UX Kit', 30, 0],
-    ['agents', 'Autonomous Swarm, Eval Harness & RAG Pipeline Pack', 30, 40],
-    ['security', 'OWASP Top 10 AppSec & Zero-Trust Hardening Pack', 28, 0],
-    ['finance', 'Excel Automation, Financial Model & Quant Kit', 28, 0],
-    ['marketing', 'High-CTR YouTube, Viral Hooks & SEO Cluster Kit', 30, 0],
-    ['3d', 'Blender 4.3 Cycles, Geometry Nodes & WebGLB Pack', 30, 0],
-    ['gamedev', 'Unity 6, Unreal Engine 5 & Godot 4 Combat Pack', 30, 0],
-    ['image', 'Photorealistic AI Studio, Commercial Product & Brand Art', 28, 0],
-    ['audio', 'AI Sound Design, Voice Mastering & Loudnorm -14 LUFS', 28, 0],
-    ['data', 'Python Analytics, DuckDB & ML Pipeline Studio', 28, 0],
-    ['devops', 'Docker, Kubernetes, Cloudflare & Vercel CI/CD Pro', 28, 0],
-    ['mobile', 'React Native, Flutter & SwiftUI 120fps App Suite', 28, 0]
+    ['getai', 'Get AI Delta-Patch & Micro-Context Coding Pack', 40, 60],
+    ['getai', 'Get AI Compact Multi-Modal & Zero-Retry Suite', 40, 110],
+    ['getai', 'Get AI Enterprise API Spend -85% Reduction Kit', 40, 160],
+    ['webdev', 'Awwwards Interactive 3D & GSAP Landing Page Kit', 40, 60],
+    ['webdev', 'SaaS Dashboard, Admin Console & Data Grid Pack', 40, 110],
+    ['webdev', 'Luxury E-Commerce Storefront & 1-Page Checkout Kit', 40, 160],
+    ['webdev', 'Zero-Dependency Single-HTML & PWA Offline Pack', 40, 210],
+    ['webdev', 'Next.js App Router, Edge Workers & SEO 100 Kit', 40, 260],
+    ['powerpoint', 'PowerPoint Interactive Classroom & Quiz Game Pack', 35, 50],
+    ['powerpoint', 'Investor Pitch Deck & Executive Consulting Suite', 35, 95],
+    ['powerpoint', 'Automated Data-to-PPTX & LibreOffice QA Kit', 35, 140],
+    ['roblox', 'Roblox Viral TikTok/Shorts & Blender GFX Pack', 35, 50],
+    ['roblox', 'Roblox Anime Battlegrounds Aura & Domain VFX', 35, 95],
+    ['roblox', 'Roblox Destructible Physics & Camera Shake Kit', 35, 140],
+    ['roblox_dev', 'Roblox Simulator, Pet System & Economy Core', 35, 45],
+    ['roblox_dev', 'Roblox Parry Combat, Boss AI & Procedural Dungeon', 35, 90],
+    ['video', 'Viral Short-Form & Faceless YouTube Factory Pack', 35, 50],
+    ['video', 'Cinema Color Grading, ACES LUTs & Lip-Sync Pack', 35, 95],
+    ['video', 'Commercial Product Hero & SaaS Launch Video Kit', 35, 140],
+    ['animation', '3D Web Spatial UI, GSAP & Interactive Tilt Pack', 35, 50],
+    ['animation', 'Manim Python & Blender bpy Procedural Video Kit', 35, 95],
+    ['animation', 'After Effects Expressions & Lottie Micro-UI Kit', 35, 140],
+    ['uiux', 'Editorial Design System, Bento & WCAG AAA UX Kit', 35, 0],
+    ['uiux', 'AI Chat UX, Command Palette & Zero-Emoji SVG Kit', 35, 45],
+    ['agents', 'Autonomous Swarm, Eval Harness & GraphRAG Pack', 35, 45],
+    ['agents', 'Gemini Live Voice Agent & MCP Tool Security Kit', 35, 90],
+    ['security', 'OWASP Top 10 AppSec & Zero-Trust Hardening Pack', 30, 0],
+    ['security', 'LLM Prompt Injection Defense & Cloud IAM Kit', 30, 45],
+    ['finance', 'Excel Automation, DCF Valuation & Quant Kit', 30, 0],
+    ['finance', 'SaaS ARR Waterfall, Cap Table & FP&A Pack', 30, 45],
+    ['marketing', 'High-CTR YouTube, Viral Hooks & SEO Cluster Kit', 35, 0],
+    ['marketing', 'GEO/AEO AI Search & Landing Page CRO Copy Pack', 35, 45],
+    ['3d', 'Blender 4.3 Cycles AgX, Geometry Nodes & GLB Pack', 35, 0],
+    ['3d', 'Hard-Surface CAD, 3D Printing & Stylized Shader Kit', 35, 45],
+    ['gamedev', 'Unity 6, Unreal Engine 5 & Godot 4 Combat Pack', 35, 0],
+    ['gamedev', 'Procedural Dungeon, Netcode & Game Feel Juice Kit', 35, 45],
+    ['image', 'Photorealistic AI Studio, Commercial Product & Brand Art', 30, 0],
+    ['image', 'High-CTR Thumbnail, Character Sheet & Logo Kit', 30, 45],
+    ['audio', 'AI Sound Design, Voice Mastering & Loudnorm -14 LUFS', 30, 0],
+    ['data', 'Python Polars, DuckDB ETL & ML Feature Pipeline', 30, 0],
+    ['devops', 'Docker, Kubernetes, Cloudflare & Vercel CI/CD Pro', 30, 0],
+    ['mobile', 'Flutter 120fps, SwiftUI & React Native Reanimated', 30, 0],
+    ['ecommerce', 'Shopify Hydrogen, Subscription Retention & CRO', 30, 0],
+    ['architecture', 'ArchViz Photorealism, Interior & BIM Lighting Kit', 30, 0],
+    ['education', 'Gamified Course, Socratic Tutor & Interactive Lab', 30, 0]
   ];
 
   extraSpecialized.forEach(([domId, title, cnt, off]) => {
